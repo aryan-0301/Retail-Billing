@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Redirecting to PayU</title>
+</head>
+
+<body onload="document.forms[0].submit()">
+
+    <form method="post" action="https://test.payu.in/_payment">
+
+        <input type="hidden" name="key" value="stCtgX">
+        <input type="hidden" name="txnid" value="fd2cd9d5cbdb4578bdd3b99354a670ea">
+        <input type="hidden" name="amount" value="500">
+        <input type="hidden" name="productinfo" value="WALLET_TOPUP">
+        <input type="hidden" name="firstname" value="User">
+        <input type="hidden" name="email" value="adityakale1755@gmail.com">
+
+        <input type="hidden" name="udf1" value="3">
+
+        <input type="hidden" name="surl" value="http://localhost:8082/payu/success">
+        <input type="hidden" name="furl" value="http://localhost:8082/payu/failure">
+
+        <input type="hidden" name="hash"
+            value="a67ba9c1498dfa1967bdffabd20a0444cdf322c777c089919f3d9224fdcf0b34929527b8e82576423a08397d0989c6956d8ca8b9c7d0bed5060626561424c9b7">
+
+        <noscript>
+            <button type="submit">Pay ₹500</button>
+        </noscript>
+
+    </form>
+
+    <p>Redirecting to PayU payment gateway...</p>
+
+</body>

@@ -1,0 +1,114 @@
+# ===============================
+# DEVELOPMENT Configuration
+# ===============================
+# This file is for local development
+# Copy this file to .env.local and modify as needed
+
+# ===============================
+# Server Configuration
+# ===============================
+SERVER_PORT=8082
+
+# ===============================
+# HTTPS/SSL Configuration
+# ===============================
+SSL_ENABLED=false
+
+# ===============================
+# Database Configuration (Postgres)
+# ===============================
+DB_URL=jdbc:postgresql://localhost:5432/wallet_db
+DB_USERNAME=postgres
+DB_PASSWORD=root
+DB_DRIVER=org.postgresql.Driver
+
+# Connection Pool Settings
+HIKARI_MAX_POOL_SIZE=2
+HIKARI_MIN_IDLE=0
+HIKARI_IDLE_TIMEOUT=10000
+HIKARI_MAX_LIFETIME=30000
+HIKARI_KEEPALIVE_TIME=15000
+HIKARI_CONNECTION_TIMEOUT=30000
+
+# ===============================
+# JPA / Hibernate settings
+# ===============================
+JPA_DDL_AUTO=none
+JPA_SHOW_SQL=true
+HIBERNATE_DIALECT=org.hibernate.dialect.PostgreSQLDialect
+
+# ===============================
+# Flyway Configuration
+# ===============================
+FLYWAY_ENABLED=true
+FLYWAY_LOCATIONS=classpath:db/migration
+FLYWAY_BASELINE_ON_MIGRATE=true
+FLYWAY_BASELINE_VERSION=0
+FLYWAY_ENCODING=UTF-8
+FLYWAY_VALIDATE_ON_MIGRATE=true
+
+# ===============================
+# JWT Configuration
+# ===============================
+JWT_SECRET=Z7N4rFp4mX9yQ8LtW2G6OBfI1VjEKuHs
+JWT_EXPIRATION=86400000
+
+# ===============================
+# Logging Configuration
+# ===============================
+LOG_LEVEL_SPRING=INFO
+LOG_LEVEL_APP=DEBUG
+
+# ===============================
+# Spring Security Settings
+# ===============================
+SECURITY_USER_NAME=admin
+SECURITY_USER_PASSWORD=adminpassword
+
+# ===============================
+# Spring Mail Configuration
+# ===============================
+MAIL_HOST=smtpout.secureserver.net
+MAIL_PORT=587
+MAIL_USERNAME=support@retailbilling.ltd
+MAIL_PASSWORD=Thynktech@2025
+MAIL_SMTP_AUTH=true
+MAIL_SMTP_STARTTLS_ENABLE=true
+MAIL_SMTP_STARTTLS_REQUIRED=true
+MAIL_SMTP_CONNECTION_TIMEOUT=5000
+MAIL_SMTP_TIMEOUT=5000
+MAIL_SMTP_WRITE_TIMEOUT=5000
+MAIL_DEBUG=false
+
+# ===============================
+# Frontend URL
+# ===============================
+FRONTEND_BASE_URL=http://localhost:8081
+
+# ===============================
+# Business Configuration
+# ===============================
+COMMISSION_RATE=0.5
+
+# ===============================
+# Email Rate Limiting Configuration
+# ===============================
+EMAIL_RATE_LIMIT_HOURLY=10
+EMAIL_RATE_LIMIT_DAILY=50
+
+# ===============================
+# PayU Configuration
+# ===============================
+PAYU_KEY=stCtgX
+PAYU_SALT=krHhr0cCidyogyirz16mQw0UdmY0oHnp
+PAYU_PAYMENT_URL=https://test.payu.in/_payment
+PAYU_SUCCESS_URL=https://emerie-pretorial-asymmetrically.ngrok-free.dev/payu/success
+PAYU_FAILURE_URL=https://emerie-pretorial-asymmetrically.ngrok-free.dev/payu/failure
+
+# ===============================
+# Eureka Configuration
+# ===============================
+EUREKA_DEFAULT_ZONE=http://localhost:8761/eureka
+EUREKA_REGISTER_WITH_EUREKA=false
+EUREKA_FETCH_REGISTRY=false
+EUREKA_PREFER_IP_ADDRESS=true

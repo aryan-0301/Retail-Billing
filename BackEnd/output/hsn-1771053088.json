@@ -1,0 +1,5113 @@
+[ {
+  "hsn" : "1",
+  "description" : "0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210",
+  "cgst" : "All goods [other than fresh or chilled] pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "2",
+  "description" : "0303, 0304,0305, 0306, 0307, 0308, 0309",
+  "cgst" : "All goods [other than fresh or chilled] pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "3",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "4",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "5",
+  "description" : "",
+  "cgst" : "[Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "6",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "7",
+  "description" : "0401",
+  "cgst" : "Ultra High Temperature (UHT) milk",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "8",
+  "description" : "0402",
+  "cgst" : "Milk and cream, concentrated or containing added sugar or other sweetening matter, including skimmed milk powder, milk food for babies [other than condensed milk]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "9",
+  "description" : "0403",
+  "cgst" : "Yoghurt; Cream, kephir and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavored or containing added fruit, nuts or cocoa",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "9A",
+  "description" : "0403",
+  "cgst" : "Curd, Lassi, Butter milk, pre-packaged and labelled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "10",
+  "description" : "0404",
+  "cgst" : "Whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "11",
+  "description" : "0406",
+  "cgst" : "Chena or paneer pre-packaged and labelled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "12",
+  "description" : "0408",
+  "cgst" : "Birds' eggs, not in shell, and egg yolks, fresh, dried, cooked by steaming or by boiling in water, moulded, frozen or otherwise preserved, whether or not containing added sugar or other sweetening matter.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "13",
+  "description" : "0409",
+  "cgst" : "Natural honey pre-packaged and labelled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "14",
+  "description" : "0410",
+  "cgst" : "Insects and other edible products of animal origin, not elsewhere specified or included",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "15",
+  "description" : "0502",
+  "cgst" : "Pigs', hogs' or boars' bristles and hair; badger hair and other brush making hair; waste of such bristles or hair.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "16",
+  "description" : "0504",
+  "cgst" : "All goods [other than fresh or chilled] pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "17",
+  "description" : "0505",
+  "cgst" : "Skins and other parts of birds, with their feathers or down, feathers and parts of feathers (whether or not with trimmed edges) and down, not further worked than cleaned, disinfected or treated for preservation; powder and waste of feathers or parts of feathers",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "18",
+  "description" : "0507 [Except 050790]",
+  "cgst" : "Ivory, tortoise-shell, whalebone and whalebone hair, horns, unworked or simply prepared but not cut to shape; powder and waste of these products.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "19",
+  "description" : "0508",
+  "cgst" : "Coral and similar materials, unworked or simply prepared but not otherwise worked; shells of molluscs, crustaceans or echinoderms and cuttle-bone, unworked or simply prepared but not cut to shape, powder and waste thereof.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "20",
+  "description" : "0510",
+  "cgst" : "Ambergris, castoreum, civet and musk; cantharides; bile, whether or not dried; glands and other animal products used in the preparation of pharmaceutical products, fresh, chilled, frozen or otherwise provisionally preserved.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "21",
+  "description" : "0511",
+  "cgst" : "Animal products not elsewhere specified or included; dead animals of Chapter 1 or 3, unfit for human consumption, other than semen including frozen semen.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "22",
+  "description" : "7",
+  "cgst" : "Herb, bark, dry plant, dry root, commonly known as jaribooti and dry flower",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "23",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "24",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "25",
+  "description" : "0713",
+  "cgst" : "Dried leguminous vegetables, shelled, whether or not skinned or split pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "26",
+  "description" : "0714",
+  "cgst" : "Manioc, arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, frozen, whether or not sliced or in the form of pellets pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "27",
+  "description" : "0801",
+  "cgst" : "Cashew nuts, whether or not shelled or peeled, desiccated coconuts",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "28",
+  "description" : "0802",
+  "cgst" : "Dried areca nuts, whether or not shelled or peeled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "29",
+  "description" : "0802, 0813",
+  "cgst" : "Dried chestnuts (singhada), whether or not shelled or peeled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "29A",
+  "description" : "0802",
+  "cgst" : "Walnuts, whether or not shelled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "30",
+  "description" : "08",
+  "cgst" : "Dried makhana, whether or not shelled or peeled pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "30A",
+  "description" : "0804",
+  "cgst" : "Mangoes sliced, dried",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "31",
+  "description" : "0806",
+  "cgst" : "Grapes, dried, and raisins",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "32",
+  "description" : "0811",
+  "cgst" : "Fruit and nuts, uncooked or cooked by steaming or boiling in water, frozen, whether or not containing added sugar or other sweetening matter",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "33",
+  "description" : "0812",
+  "cgst" : "Fruit and nuts, provisionally preserved (for example, by sulphur dioxide gas, in brine, in sulphur water or in other preservative solutions), but unsuitable in that state for immediate consumption",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "33A",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "34",
+  "description" : "0814",
+  "cgst" : "Peel of citrus fruit or melons (including watermelons), frozen, dried or provisionally preserved in brine, in sulphur water or in other preservative solutions",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "35",
+  "description" : "0901",
+  "cgst" : "Coffee roasted, whether or not decaffeinated coffee husks and skins; coffee substitutes containing coffee in any proportion [other than coffee beans not roasted]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "36",
+  "description" : "0902",
+  "cgst" : "Tea, whether or not flavoured [other than unprocessed green leaves of tea",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "37",
+  "description" : "0903",
+  "cgst" : "Maté",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "38",
+  "description" : "0904",
+  "cgst" : "Pepper of the genus Piper; dried or crushed or ground fruits of the genus Capsicum or of the genus Pimenta",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "39",
+  "description" : "0905",
+  "cgst" : "Vanilla",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "40",
+  "description" : "0906",
+  "cgst" : "Cinnamon and cinnamon-tree flowers",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "41",
+  "description" : "0907",
+  "cgst" : "Cloves (whole fruit, cloves and stems)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "42",
+  "description" : "0908",
+  "cgst" : "Nutmeg, mace and cardamoms",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "43",
+  "description" : "0909",
+  "cgst" : "Seeds of anise, badian, fennel, coriander, cumin or caraway; juniper berries [other than of seed quality]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "44",
+  "description" : "0910 [other than 0910 11 10, 0910 30 10]",
+  "cgst" : "Ginger other than fresh ginger, saffron, turmeric (curcuma) other than fresh turmeric, thyme, bay leaves, curry and other spices",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "45",
+  "description" : "10",
+  "cgst" : "All goods i.e. cereals pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "46",
+  "description" : "1001",
+  "cgst" : "Wheat and meslin pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "47",
+  "description" : "1002",
+  "cgst" : "Rye pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "48",
+  "description" : "1003",
+  "cgst" : "Barley pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "49",
+  "description" : "1004",
+  "cgst" : "Oats pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "50",
+  "description" : "1005",
+  "cgst" : "Maize (corn) pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "51",
+  "description" : "1006",
+  "cgst" : "Rice pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "52",
+  "description" : "1007",
+  "cgst" : "Grain sorghum pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "53",
+  "description" : "1008",
+  "cgst" : "Buckwheat, millet and canary seed; other cereals such as Jawar, Bajra, Ragi pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "54",
+  "description" : "1101",
+  "cgst" : "Wheat or meslin flour pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "55",
+  "description" : "1102",
+  "cgst" : "Cereal flours other than of wheat or meslin i.e. maize (corn) flour, Rye flour, etc. pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "56",
+  "description" : "1103",
+  "cgst" : "Cereal groats, meal and pellets, including suji and dalia pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "57",
+  "description" : "1104",
+  "cgst" : "Cereal grains otherwise worked (for example, rolled, flaked, pearled, sliced or kibbled), except rice of heading 1006; germ of cereals, whole, rolled, flaked or ground [other than hulled cereal grains]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "58",
+  "description" : "1105",
+  "cgst" : "Meal, powder, Flour flakes, granules and pellets of potatoes pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "59",
+  "description" : "1106",
+  "cgst" : "Meal and powder of the dried leguminous vegetables of heading 0713 (pulses) [other than guar meal 1106 10 10 and guar gum refined split {0713}], of sago or of roots or tubers of heading 0714 or of the products of Chapter 8 pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "60",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "61",
+  "description" : "0713",
+  "cgst" : "Guar gum refined split",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "62",
+  "description" : "1109 00 00",
+  "cgst" : "Wheat gluten, whether or not dried",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "63",
+  "description" : "12",
+  "cgst" : "All goods other than of seed quality",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "64",
+  "description" : "1201",
+  "cgst" : "Soya beans, whether or not broken other than of seed quality.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "65",
+  "description" : "1202",
+  "cgst" : "Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken other than of seed quality.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "66",
+  "description" : "1203",
+  "cgst" : "Copra",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "67",
+  "description" : "1204",
+  "cgst" : "Linseed, whether or not broken other than of seed quality.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "68",
+  "description" : "1205",
+  "cgst" : "Rape or colza seeds, whether or not broken other than of seed quality.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "69",
+  "description" : "1206",
+  "cgst" : "Sunflower seeds, whether or not broken other than of seed quality",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "70",
+  "description" : "1207",
+  "cgst" : "Other oil seeds and oleaginous fruits (i.e. Palm nuts and kernels, cotton seeds, Castor oil seeds, Sesamum seeds, Mustard seeds, Saffower (Carthamustinctorius) seeds, Melon seeds, Poppy seeds, Ajams, Mango kernel, Niger seed, Kokam) whether or not broken, other than of seed quality",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "71",
+  "description" : "1208",
+  "cgst" : "Flour and meals of oil seeds or oleaginous fruits, other than those of mustard",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "71A",
+  "description" : "1209",
+  "cgst" : "Tamarind seeds meant for any use other than sowing",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "72",
+  "description" : "1210 20 00",
+  "cgst" : "Hop cones, ground, powdered or in the form of pellets; lupulin",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "73",
+  "description" : "1211",
+  "cgst" : "Plants and parts of plants (including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purpose, frozen or dried, whether or not cut, crushed or powdered",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "74",
+  "description" : "1212",
+  "cgst" : "Locust beans, seaweeds and other algae, sugar beet and sugar cane, frozen or dried, whether or not ground; fruit stones and kernels and other vegetable products (including unroasted chicory roots of the variety Cichoriumintybussativum) of a kind used primarily for human consumption, not elsewhere specified or included",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "75",
+  "description" : "1301",
+  "cgst" : "Natural gums, resins, gum-resins and oleoresins (for example, balsams) [other than lac and shellac]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "76",
+  "description" : "1301",
+  "cgst" : "Compounded asafoetida commonly known as heeng",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "76A",
+  "description" : "13",
+  "cgst" : "Tamarind Kernel powder",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "77",
+  "description" : "1401",
+  "cgst" : "Vegetable materials of a kind used primarily for plaiting (for example, bamboos, rattans, reeds, rushes, osier, raffia, cleaned, bleached or dyed cereal straw, and lime bark)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "78",
+  "description" : "1404 [other than 1404 90 10, 1404 90 40, 1404 90 50] [1404 90 60",
+  "cgst" : "Vegetable products not elsewhere specified or included such as, Cotton linters, Soap nuts, Hard seeds, pips, hulls and nuts, of a kind used primarily for carving, Rudraksha seeds [other than bidi wrapper leaves (tendu), betel leaves, Indian katha, coconut shell, unworked",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "78A",
+  "description" : "1404 or 3305",
+  "cgst" : "Mehendi paste in cones",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "79",
+  "description" : "1507",
+  "cgst" : "Soya-bean oil and its fractions, whether or not refined, but not chemically modified",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "80",
+  "description" : "1508",
+  "cgst" : "Ground-nut oil and its fractions, whether or not refined, but not chemically modified.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "81",
+  "description" : "1509",
+  "cgst" : "Olive oil and its fractions, whether or not refined, but not chemically modified.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "82",
+  "description" : "1510",
+  "cgst" : "Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends of these oils or fractions with oils or fractions of heading 1509",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "83",
+  "description" : "1511",
+  "cgst" : "Palm oil and its fractions, whether or not refined, but not chemically modified.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "84",
+  "description" : "1512",
+  "cgst" : "Sunflower-seed, safflower or cotton-seed oil and fractions thereof, whether or not refined, but not chemically modified.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "85",
+  "description" : "1513",
+  "cgst" : "Coconut (copra), palm kernel or babassu oil and fractions thereof, whether or not refined, but not chemically modified.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "86",
+  "description" : "1514",
+  "cgst" : "Rape, colza or mustard oil and fractions thereof, whether or not refined, but not chemically modified.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "87",
+  "description" : "1515",
+  "cgst" : "Other fixed vegetable or microbial fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemically modified",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "88",
+  "description" : "1516",
+  "cgst" : "Vegetable fats and oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or elaidinised, whether or not refined, but not further prepared.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "89",
+  "description" : "1517",
+  "cgst" : "Edible mixtures or preparations of vegetable fats or vegetable oils or of fractions of different vegetable fats or vegetable oils of this Chapter, other than edible fats or oils or their fractions of heading 1516",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "90",
+  "description" : "1518",
+  "cgst" : "Vegetable fats and oils and their fractions, boiled, oxidised, dehydrated, sulphurised, blown, polymerised by heat in vacuum or in inert gas or otherwise chemically modified, excluding those of heading 1516",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "91",
+  "description" : "1701",
+  "cgst" : "Beet sugar, cane sugar",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "91A",
+  "description" : "1701 or 1702",
+  "cgst" : "Jaggery of all types including Cane Jaggery (gur), Palmyra Jaggery, pre-packaged and labelled; Khandsari Sugar, pre-packaged and labelled; Rab, pre-packaged and labelled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "92",
+  "description" : "1702 or 1704",
+  "cgst" : "Palmyra sugar, mishri, batasha, bura, sakar, khadi sakar, harda, sakariya, gatta, kuliya, elaichidana, lukumdana, chikkis like puffed rice chikki, peanut chikki, sesame chikki, til chikki, til patti, til revdi, sugar makhana, groundnut sweets, gajak, khaja, khajuli, anarsa",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "93",
+  "description" : "1801",
+  "cgst" : "Cocoa beans whole or broken, raw or roasted",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "94",
+  "description" : "1802",
+  "cgst" : "Cocoa shells, husks, skins and other cocoa waste",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "95",
+  "description" : "1803",
+  "cgst" : "Cocoa paste whether or not de-fatted",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "96",
+  "description" : "1901 20 00",
+  "cgst" : "Mixes and doughs for the preparation of bread, pastry and other baker's wares",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "97",
+  "description" : "1902",
+  "cgst" : "Seviyan (vermicelli)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "98",
+  "description" : "1903",
+  "cgst" : "Tapioca and substitutes therefor prepared from starch, in the form of flakes, grains, pearls, siftings or in similar forms. (sabudana)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "98A",
+  "description" : "1904",
+  "cgst" : "Puffed rice, commonly known as Muri, flattened or beaten rice, commonly known as Chira, parched rice, commonly known as khoi, parched paddy or rice coated with sugar or gur, commonly known as Murki, pre-packaged and labelled”;",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "99",
+  "description" : "1905",
+  "cgst" : "Pizza bread",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "99A",
+  "description" : "1905 or 2106",
+  "cgst" : "Khakhra, Plain chapatti or roti",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "100",
+  "description" : "1905 40 00",
+  "cgst" : "Rusks, toasted bread and similar toasted products",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "100A",
+  "description" : "2106",
+  "cgst" : "Roasted Gram, idli/dosa batter, chutney powder",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "101",
+  "description" : "2106 90",
+  "cgst" : "Sweetmeats",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "101A",
+  "description" : "2106 90",
+  "cgst" : "Namkeens, bhujia, mixture, chabena and similar edible preparations in ready for consumption form, other than those pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "102",
+  "description" : "2201 90 10",
+  "cgst" : "Ice and snow",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "102A",
+  "description" : "2207",
+  "cgst" : "Ethyl alcohol supplied to Oil Marketing Companies or Petroleum refineries for blending with motor spirit (petrol)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "103",
+  "description" : "2301",
+  "cgst" : "Flours, meals and pellets, of meat or meat offal, of fish or of crustaceans, molluscs or other aquatic invertebrates, unfit for human consumption; greaves",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "103A",
+  "description" : "2302",
+  "cgst" : "Bran, sharps and other residues, whether or not in the form of pellets, derived from the sifting, milling or other working of cereals or of leguminous plants [other than aquatic feed including shrimp feed and prawn feed, poultry feed and cattle feed, including grass, hay and straw, supplement and additives, husk of pulses including chilka, concentrates including chuni or churi, khanda, wheat bran, de-oiled cake",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "103B",
+  "description" : "2302",
+  "cgst" : "Rice bran (other than de-oiled rice bran)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "104",
+  "description" : "2303",
+  "cgst" : "Residues of starch manufacture and similar residues, beet- pulp, bagasse and other waste of sugar manufacture,brewing or distilling dregs and waste, whether or not in the form of pellets",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "105",
+  "description" : "2304",
+  "cgst" : "Oil-cake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of soyabean oil",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "106",
+  "description" : "2305",
+  "cgst" : "Oil-cake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of ground-nut oil.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "107",
+  "description" : "2306",
+  "cgst" : "Oil-cake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of vegetable or microbial fats or oils, other than those of heading 2304 or 2305 other than cottonseed oil cake",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "108",
+  "description" : "2307",
+  "cgst" : "Wine lees; argol",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "109",
+  "description" : "2401",
+  "cgst" : "Tobacco leaves",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "110",
+  "description" : "2502",
+  "cgst" : "Unroasted iron pyrites.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "111",
+  "description" : "2503",
+  "cgst" : "Sulphur of all kinds, other than sublimed sulphur, precipitated sulphur and colloidal sulphur",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "112",
+  "description" : "2504",
+  "cgst" : "Natural graphite.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "113",
+  "description" : "2505",
+  "cgst" : "Natural sands of all kinds, whether or not coloured, other than metal bearing sands of Chapter 26.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "114",
+  "description" : "2506",
+  "cgst" : "Quartz (other than natural sands); quartzite, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "115",
+  "description" : "2507",
+  "cgst" : "Kaolin and other kaolinic clays, whether or not calcined.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "116",
+  "description" : "2508",
+  "cgst" : "Other clays (not including expanded clays of heading 6806), andalusite, kyanite and sillimanite, whether or not calcined; mullite; chamotte or dinas earths.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "117",
+  "description" : "2509",
+  "cgst" : "Chalk.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "118",
+  "description" : "2510",
+  "cgst" : "Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "119",
+  "description" : "2511",
+  "cgst" : "Natural barium sulphate (barytes); natural barium carbonate (witherite), whether or not calcined, other than barium oxide of heading 2816.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "120",
+  "description" : "2512",
+  "cgst" : "Siliceous fossil meals (for example, kieselguhr, tripolite and diatomite) and similar siliceous earths, whether or not calcined, of an apparent specific gravity of 1 or less.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "121",
+  "description" : "2513",
+  "cgst" : "Pumice stone; emery; natural corundum, natural garnet and other natural abrasives, whether or not heat-treated.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "122",
+  "description" : "2514",
+  "cgst" : "Slate, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "123",
+  "description" : "[2515 (Except 2515 12 10, 2515 12 20, 2515 12 90) or 6802",
+  "cgst" : "Ecaussine and other calcareous monumental or building stone alabaster [other than marble and travertine], other than mirror polished stone which is ready to use",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "123A",
+  "description" : "2515 11 00",
+  "cgst" : "Marble and travertine, crude or roughly trimmed",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "124",
+  "description" : "2516 [Except 2516 11 00, 2516 12 00]",
+  "cgst" : "Porphyry, basalt, sandstone and other monumental or building stone, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "125",
+  "description" : "2516 11 00",
+  "cgst" : "Granite crude or roughly trimmed",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "126",
+  "description" : "2517",
+  "cgst" : "Pebbles, gravel, broken or crushed stone, of a kind commonly used for concrete aggregates, for road metalling or for railway or other ballast, shingle and flint, whether or not heat-treated; macadam of slag, dross or similar industrial waste, whether or not incorporating the materials cited in the first part of the heading; tarred macadam; grenules cheeping and powder of stones heading 2515 or 2516 whether or not heat treated.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "127",
+  "description" : "2518",
+  "cgst" : "Dolomite, whether or not calcined or sintered, including dolomite roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape; 2518 10 dolomite, Not calcined or sintered",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "128",
+  "description" : "2519",
+  "cgst" : "Natural magnesium carbonate (magnesite); fused magnesia; dead-burned (sintered) magnesia, whether or not containing small quantities of other oxides added before sintering; other magnesium oxide, whether or not pure.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "129",
+  "description" : "2520",
+  "cgst" : "Gypsum; anhydrite; plasters (consisting of calcined gypsum or calcium sulphate) whether or not coloured, with or without small quantities of accelerators or retarders.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "130",
+  "description" : "2521",
+  "cgst" : "Limestone flux; limestone and other calcareous stone, of a kind used for the manufacture of lime or cement.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "131",
+  "description" : "2522",
+  "cgst" : "Quicklime, slaked lime and hydraulic lime, other than calcium oxide and hydroxide of heading 2825.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "132",
+  "description" : "2524",
+  "cgst" : "Asbestos",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "133",
+  "description" : "2525",
+  "cgst" : "Mica, including splitting; mica waste.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "134",
+  "description" : "2526",
+  "cgst" : "Natural steatite, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape; talc.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "135",
+  "description" : "2528",
+  "cgst" : "Natural borates and concentrates thereof (whether or not calcined), but not including borates separated from natural brine; natural boric acid containing not more than 85% of H3BO3 (claculated on dry weight)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "136",
+  "description" : "2529",
+  "cgst" : "Feldspar; leucite, nepheline and nepheline syenite; fluorspar.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "137",
+  "description" : "2530",
+  "cgst" : "Mineral substances not elsewhere specified or included.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "138",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "139",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "140",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "141",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "142",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "143",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "144",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "145",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "146",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "147",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "148",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "149",
+  "description" : "2611",
+  "cgst" : "Tungsten ores and concentrates.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "150",
+  "description" : "2612",
+  "cgst" : "Uranium or thorium ores and concentrates.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "151",
+  "description" : "2613",
+  "cgst" : "Molybdenum ores and concentrates.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "152",
+  "description" : "2614",
+  "cgst" : "Titanium ores and concentrates.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "153",
+  "description" : "2615",
+  "cgst" : "Niobium, tantalum, vanadium or zirconium ores and concentrates.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "154",
+  "description" : "2616",
+  "cgst" : "Precious metal ores and concentrates.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "155",
+  "description" : "2617",
+  "cgst" : "Other ores and concentrates",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "156",
+  "description" : "2618",
+  "cgst" : "Granulated slag (slag sand) from the manufacture of iron or steel",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "156A",
+  "description" : "2621",
+  "cgst" : "Fly Ash",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "157",
+  "description" : "27",
+  "cgst" : "Bio-gas",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "158",
+  "description" : "2701",
+  "cgst" : "Coal; briquettes, ovoids and similar solid fuels manufactured from coal",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "159",
+  "description" : "2702",
+  "cgst" : "Lignite, whether or not agglomerated, excluding jet",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "160",
+  "description" : "2703",
+  "cgst" : "Peat (including peat litter), whether or not agglomerated",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "161",
+  "description" : "2704",
+  "cgst" : "Coke and semi coke of coal, of lignite or of peat, whether or not agglomerated; retort carbon",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "162",
+  "description" : "2705",
+  "cgst" : "Coal gas, water gas, producer gas and similar gases, other than petroleum gases and other gaseous hydrocarbons",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "163",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "164",
+  "description" : "2710",
+  "cgst" : "(a) kerosene oil PDS, (b) The following bunker fuels for use in ships or vessels, namely, i. IFO 180 CST ii. IFO 380 CST iii.Marine Fuel 0.5% (FO)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "165",
+  "description" : "2711 12 00, 2711 13 00, 2711 19 00",
+  "cgst" : "Liquefied Propane and Butane mixture, Liquefied Propane, Liquefied Butane and Liquefied Petroleum Gases (LPG) for supply to non- domestic exempted category (NDEC) customers by the Indian Oil Corporation Limited, Hindustan petroleum Corporation Limited or Bharat Petroleum Corporation Limited.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "165A",
+  "description" : "2711 12 00 2711 13 00, 2711 19 00",
+  "cgst" : "Liquefied Propane and Butane mixture, Liquefied Propane, Liquefied Butane and Liquefied Petroleum Gases (LPG) for supply to household domestic consumers”;",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "166",
+  "description" : "28",
+  "cgst" : "Thorium oxalate",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "167",
+  "description" : "28",
+  "cgst" : "Enriched KBF4 (enriched potassium fluroborate)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "168",
+  "description" : "28",
+  "cgst" : "Enriched elemental boron",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "169",
+  "description" : "28",
+  "cgst" : "Nuclear fuel",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "170",
+  "description" : "2805 11",
+  "cgst" : "Nuclear grade sodium",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "170A",
+  "description" : "2809",
+  "cgst" : "Fertilizer grade phosphoric acid",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "171",
+  "description" : "2845",
+  "cgst" : "Heavy water and other nuclear fuels",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "172",
+  "description" : "2853",
+  "cgst" : "Compressed air",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "173",
+  "description" : "30",
+  "cgst" : "Insulin",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "174",
+  "description" : "3002, 3006",
+  "cgst" : "Animal or Human Blood Vaccines",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "175",
+  "description" : "30",
+  "cgst" : "Diagnostic kits for detection of all types of hepatitis",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "176",
+  "description" : "30",
+  "cgst" : "Desferrioxamine injection or deferiprone",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "177",
+  "description" : "30",
+  "cgst" : "Cyclosporin",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "178",
+  "description" : "30",
+  "cgst" : "Medicaments (including veterinary medicaments) used in bio-chemic systems and not bearing a brand name",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "179",
+  "description" : "30",
+  "cgst" : "Oral re-hydration salts",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "180",
+  "description" : "30 or any Chapter",
+  "cgst" : "Drugs or medicines including their salts and esters and diagnostic test kits, specified in List 1 appended to this Schedule",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "181",
+  "description" : "30",
+  "cgst" : "Formulations manufactured from the bulk drugs specified in List 2 appended to this Schedule",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "181A",
+  "description" : "30",
+  "cgst" : "Medicaments (including those used in Ayurvedic, Unani, Siddha, Homeopathic or Bio-chemic systems), manufactured exclusively in accordance with the formulae described in the authoritative books specified in the First Schedule to the Drugs and Cosmetics Act, 1940 (23 of 1940) or Homeopathic Pharmacopoeia of India or the United States of America or the United Kingdom or the German Homeopathic Pharmacopoeia, as the case may be, and sold under the name as specified in such books or pharmacopoeia",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "181B",
+  "description" : "3006",
+  "cgst" : "Ostomy appliances including pouch or flange, stoma adhesive paste, barrier cream, irrigator kit, sleeves, belt, micro-pore tapes",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "182",
+  "description" : "3101",
+  "cgst" : "All goods i.e. animal or vegetable fertilisers or organic fertilisers pre-packaged and labelled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "182A",
+  "description" : "3102",
+  "cgst" : "Mineral or chemical fertilisers, nitrogenous, other than those which are clearly not to be used as fertilizers",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "182B",
+  "description" : "3103",
+  "cgst" : "Mineral or chemical fertilisers, phosphatic, other than those which are clearly not to be used as fertilizers",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "182C",
+  "description" : "3104",
+  "cgst" : "Mineral or chemical fertilisers, potassic, other than those which are clearly not to be used as fertilizers",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "182D",
+  "description" : "3105",
+  "cgst" : "Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this Chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg; other than those which are clearly not to be used as fertilizers”;",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "183",
+  "description" : "32",
+  "cgst" : "Wattle extract, quebracho extract, chestnut extract",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "184",
+  "description" : "3202",
+  "cgst" : "Enzymatic preparations for pre-tanning",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "185",
+  "description" : "3307 41 00",
+  "cgst" : "Agarbatti, lobhan, dhoop batti, dhoop, sambraani",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "186",
+  "description" : "3402",
+  "cgst" : "Sulphonated castor oil, fish oil or sperm oil",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "186A",
+  "description" : "3816",
+  "cgst" : "Dolomite ramming mix",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "186B",
+  "description" : "386",
+  "cgst" : "Bio-diesel supplied to Oil Marketing Companies for blending with High Speed Diesel",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "187",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "188",
+  "description" : "4001",
+  "cgst" : "Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "188A",
+  "description" : "4004 00 00",
+  "cgst" : "Waste, parings or scrap of rubber (other than hard rubber)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "189",
+  "description" : "4011 30 00",
+  "cgst" : "New pneumatic tyres, of rubber of a kind used on aircraft",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "190",
+  "description" : "4011, 4013",
+  "cgst" : "Pneumatic tyres or inner tubes, of rubber, of a kind used on / in bicycles, cycle -rickshaws and three wheeled powered cycle rickshaws",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "191",
+  "description" : "4016",
+  "cgst" : "Erasers",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "191A",
+  "description" : "4017",
+  "cgst" : "Waste or scrap of hard rubber",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "192",
+  "description" : "4101",
+  "cgst" : "Raw hides and skins of bovine (including buffalo) or equine animals (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "193",
+  "description" : "4102",
+  "cgst" : "Raw skins of sheep or lambs (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not with wool on or split",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "194",
+  "description" : "4103",
+  "cgst" : "Other raw hides and skins (fresh, or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "195",
+  "description" : "4104",
+  "cgst" : "Tanned or crust hides and skins of bovine (including buffalo) or equine animals, without hair on, whether or not split, but not further prepared",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "196",
+  "description" : "4105",
+  "cgst" : "Tanned or crust skins of sheep or lambs, without wool on, whether or not split, but not further prepared",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "197",
+  "description" : "4106",
+  "cgst" : "Tanned or crust hides and skins of other animals, without wool or hair on, whether or not split, but not further prepared",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "197A",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "197B",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "197C",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "197D",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "197E",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "198",
+  "description" : "4401",
+  "cgst" : "Wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "198A",
+  "description" : "4501",
+  "cgst" : "Natural cork, raw or simply prepared",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "198A A",
+  "description" : "4601, 4602",
+  "cgst" : "Manufactures of straw, of esparto or of other plaiting materials; basketware and wickerwork",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "198B",
+  "description" : "4707",
+  "cgst" : "Recovered waste or scrap of paper or paperboard]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "199",
+  "description" : "4801",
+  "cgst" : "Newsprint, in rolls or sheets",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "200",
+  "description" : "4823",
+  "cgst" : "Kites, Paper mache articles",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "201",
+  "description" : "4901",
+  "cgst" : "Brochures, leaflets and similar printed matter, whether or not in single sheets",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "202",
+  "description" : "5004 to 5006",
+  "cgst" : "Silk yarn",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "203",
+  "description" : "5007",
+  "cgst" : "Woven fabrics of silk or of silk waste",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "204",
+  "description" : "5104",
+  "cgst" : "Garneted stock of wool or of fine or coarse animal hair, shoddy wool",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "205",
+  "description" : "5105",
+  "cgst" : "Wool and fine or coarse animal hair, carded or combed",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "206",
+  "description" : "5106 to 5110",
+  "cgst" : "Yarn of wool or of animal hair",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "207",
+  "description" : "5111 to 5113",
+  "cgst" : "Woven fabrics of wool or of animal hair",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "208",
+  "description" : "5201 to 5203",
+  "cgst" : "Cotton and Cotton waste",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "209",
+  "description" : "5204",
+  "cgst" : "Cotton sewing thread, whether or not put up for retail sale",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "210",
+  "description" : "5205 to 5207",
+  "cgst" : "Cotton yarn [other than khadi yarn]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "211",
+  "description" : "5208 to 5212",
+  "cgst" : "Woven fabrics of cotton",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "212",
+  "description" : "5301",
+  "cgst" : "All goods i.e. flax, raw or processed but not spun; flax tow and waste (including yarn waste and garneted stock)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "213",
+  "description" : "5302",
+  "cgst" : "True hemp (Cannabis sativa L), raw or processed but not spun; tow and waste of true hemp (including yarn waste and garneted stock)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "214",
+  "description" : "5303",
+  "cgst" : "All goods i.e. textile bast fibres [other than jute fibres, raw or processed but not spun]; tow and waste of these fibres (including yarn waste and garneted stock)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "215",
+  "description" : "5305 to 5308",
+  "cgst" : "All goods other than coconut coir fibre] including yarn of flax, jute, other textile bast fibres, other vegetable textile fibres; paper yarn, [including coir pith compost pre-packaged and labelled.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "216",
+  "description" : "5309 to 5311",
+  "cgst" : "Woven fabrics of other vegetable textile fibres, paper yarn",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "217",
+  "description" : "5407, 5408",
+  "cgst" : "Woven fabrics of manmade textile materials",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "218",
+  "description" : "5512 to 5516",
+  "cgst" : "Woven fabrics of manmade staple fibres",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "218A",
+  "description" : "5605 00 10",
+  "cgst" : "Real zari thread (gold) and silver thread, combined with textile thread",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "218B",
+  "description" : "5607",
+  "cgst" : "Jute twine, coir cordage or ropes",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "218C",
+  "description" : "5608",
+  "cgst" : "Knotted netting of twine, cordage or rope; made up fishing nets and other made up nets, of textile materials",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "218D",
+  "description" : "5609",
+  "cgst" : "Products of coir",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "219",
+  "description" : "5702, 5703, 5705",
+  "cgst" : "Coir mats, matting, floor covering and handloom durries",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "219A",
+  "description" : "5801",
+  "cgst" : "All goods",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "219A A",
+  "description" : "5806",
+  "cgst" : "Narrow woven fabrics, other than goods of heading 5807; narrow fabrics consisting of warp without weft assembled by means of an adhesive (bolducs)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "219B",
+  "description" : "5808",
+  "cgst" : "Saree fall",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "220",
+  "description" : "5809, 5810",
+  "cgst" : "Embroidery or zari articles, that is to say,- imi, zari, kasab, salma, dabka, chumki, gota, sitara, naqsi, kora, glass beads, badla, gizai",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "221",
+  "description" : "60",
+  "cgst" : "Knitted or crocheted fabrics [All goods]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "222",
+  "description" : "61 or 6501 or 6505",
+  "cgst" : "Article of apparel and clothing accessories or cap/topi, knitted or crocheted, of sale value not exceeding Rs 1000 per piece",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "223",
+  "description" : "62",
+  "cgst" : "Articles of apparel and clothing accessories, not knitted or crocheted, of sale value not exceeding Rs. 1000 per piece",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "224",
+  "description" : "63 [other than 6305 32 00, 6309]",
+  "cgst" : "Other made up textile articles, sets, of sale value not exceeding Rs. 1000 per piece",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "224A",
+  "description" : "6309 or 6310",
+  "cgst" : "Worn clothing and other worn articles; rags",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "225",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "225A",
+  "description" : "6602 00 00",
+  "cgst" : "Walking-sticks including seat sticks",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "228A",
+  "description" : "7001",
+  "cgst" : "Cullet or other waste or scrap of glass",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "229",
+  "description" : "7018",
+  "cgst" : "Glass beads.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "230",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "230A",
+  "description" : "8407 10 00, 8411",
+  "cgst" : "Aircraft engines",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "231",
+  "description" : "8413, 8413 91",
+  "cgst" : "Hand pumps and parts thereof",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "232",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "233",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "234",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "234A",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "234B",
+  "description" : "8504",
+  "cgst" : "Charger or charging station for Electrically operated vehicles",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "234C",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "235",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "236",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "237",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "238",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "239",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "240",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "241",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "242",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "242A",
+  "description" : "87",
+  "cgst" : "Electrically operated vehicles, including two and three wheeled electric vehicles. Explanation .- For the purposes of this entry, “Electrically operated vehicles” means vehicles which are run solely on electrical energy derived from an external source or from one or more electrical batteries fitted to such road vehicles and shall include E- bicycles.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "243",
+  "description" : "8713",
+  "cgst" : "Carriages for disabled persons, whether or not motorised or otherwise mechanically propelled",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "243A",
+  "description" : "8714 20",
+  "cgst" : "Parts and accessories of carriage for disabled persons]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "243B",
+  "description" : "88 or Any other chapter",
+  "cgst" : "Scientific and technical instruments, apparatus, equipment, accessories, parts, components, spares, tools, mock ups and modules, raw material and consumables required for launch vehicles and satellites and payloads",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "244",
+  "description" : "8802 or 8806",
+  "cgst" : "Other aircraft (for example, helicopters, aeroplanes) except the items covered in Sl. No. 383 in Schedule III, other than for personal use",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "245",
+  "description" : "8807",
+  "cgst" : "Parts of goods of heading 8802 or 8806 (except parts of items covered in Sl. No. 383 in Schedule III)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "246",
+  "description" : "8901",
+  "cgst" : "Cruise ships, excursion boats, ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "247",
+  "description" : "8902",
+  "cgst" : "Fishing vessels; factory ships and other vessels for processing or preserving fishery products",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "248",
+  "description" : "8904",
+  "cgst" : "Tugs and pusher craft",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "249",
+  "description" : "8905",
+  "cgst" : "Light-vessels, fire-floats, dredgers, floating cranes and other vessels the navigability of which is subsidiary to their main function; floating docks; floating or submersible drilling or production platforms",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "250",
+  "description" : "8906",
+  "cgst" : "Other vessels, including warships and lifeboats other than rowing boats",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "251",
+  "description" : "8907",
+  "cgst" : "Other floating structures (for example, rafts, tanks, coffer- dams, landing-stages, buoys and beacons)",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "252",
+  "description" : "Any chapter",
+  "cgst" : "Parts of goods of headings 8901, 8902, 8904, 8905, 8906, 8907",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "253",
+  "description" : "90",
+  "cgst" : "Coronary stents and coronary stent systems for use with cardiac catheters",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "254",
+  "description" : "90 or any other Chapter",
+  "cgst" : "Artificial kidney",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "255",
+  "description" : "90 or 84",
+  "cgst" : "Disposable sterilized dialyzer or micro barrier of artificial kidney",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "255A",
+  "description" : "9021",
+  "cgst" : "Orthopaedic appliances, such as crutches, surgical belts, and trusses; Splints and other fracture appliances; artificial parts of the body; other appliances which are worn or carried, or implanted in the body, to compensate for a defect or disability; intraocular lens [other than hearing aids]”;",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "256",
+  "description" : "90 or any other Chapter",
+  "cgst" : "Parts of the following goods, namely:- (i) Crutches; (ii) Wheel chairs; (iii) Walking frames; (iv) Tricycles; (v) Braillers; and (vi) Artificial limbs",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "257",
+  "description" : "90 or any other Chapter",
+  "cgst" : "Assistive devices, rehabilitation aids and other goods for disabled, specified in List 3 appended to this Schedule",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "257A",
+  "description" : "9404",
+  "cgst" : "Cotton quilts of sale value not exceeding Rs. 1000 per piece",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "257B",
+  "description" : "9401 10 00",
+  "cgst" : "Aircraft seats",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "258",
+  "description" : "9405",
+  "cgst" : "Kerosene pressure lantern",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "259",
+  "description" : "9405 91 00, 9405 92 00 or 9405 99 00",
+  "cgst" : "Parts of kerosene pressure lanterns including gas mantles",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "259A",
+  "description" : "9503",
+  "cgst" : "Toy ballons made of natural rubber latex]",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "259B",
+  "description" : "9507",
+  "cgst" : "Fishing hooks",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "259C",
+  "description" : "9601",
+  "cgst" : "Worked corals other than articles of coral",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "260",
+  "description" : "9603 other than 9603 10 00",
+  "cgst" : "Broomsticks [other than brooms consisting of twigs or other vegetable materials bound together, with or without handles",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "261",
+  "description" : "9704",
+  "cgst" : "Postage or revenue stamps, stamp-postmarks, first-day covers, postal stationery (stamped paper), and the like, used or unused, other than those of heading 4907",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "262",
+  "description" : "9705",
+  "cgst" : "Numismatic coins",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "263",
+  "description" : "9804",
+  "cgst" : "Drugs or medicines including their salts and esters and diagnostic test kits specified at S.No.180 above and Formulations specified at S.No.181 above, intended for personal use.",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "263A",
+  "description" : "Any Chapter",
+  "cgst" : "Rosaries, prayer beads or Hawan samagri",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "264",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "7*",
+  "description" : "4601 and 4602",
+  "cgst" : "Mats, matting and screens of vegetable material, basketwork, wickerwork and other articles of vegetable materials or other plaiting material, articles of loofah (including of bamboo, rattan, canes and other natural fibres, dry flowers (naturally dried), articles thereof, ringal, raambaan article, shola items, Kouna/chumthang (water reeds) crafts, articles of Water hyacinth, korai mat]",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "8*",
+  "description" : "4823",
+  "cgst" : "Articles made of paper mache",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "9*",
+  "description" : "5607, 5609",
+  "cgst" : "Coir articles",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "10*",
+  "description" : "5609 00 20, 5609 00 90",
+  "cgst" : "Toran, Doorway Decoration made from cotton yarn or woollen yarn and aabhala (mirror) with or without hanging flaps",
+  "sgst" : "2.5%",
+  "igst" : "2.5%"
+}, {
+  "hsn" : "11*",
+  "description" : "57",
+  "cgst" : "Handmade carpets and other handmade textile floor coverings (including namda/gabba)",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "12*",
+  "description" : "5804 30 00",
+  "cgst" : "Handmade lace",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "13*",
+  "description" : "5805",
+  "cgst" : "Hand-woven tapestries",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "14*",
+  "description" : "5808 10",
+  "cgst" : "Hand-made braids and ornamental trimming in the piece",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "15*",
+  "description" : "5810",
+  "cgst" : "Hand embroidered articles",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "16*",
+  "description" : "6117, 6214",
+  "cgst" : "Handmade/hand embroidered shawls of sale value not exceeding Rs. 1000 per piece",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "23*",
+  "description" : "7018 10",
+  "cgst" : "Bangles, beads and small ware",
+  "sgst" : "2.5 %",
+  "igst" : "2.5 %"
+}, {
+  "hsn" : "16A",
+  "description" : "0805",
+  "cgst" : "Citrus fruit, such as Oranges, Mandarins (including tangerines and satsumas); clementines, wilkings and similar citrus hybrids, Grapefruit, including pomelos, Lemons (Citrus limon, Citrus limonum) and limes (Citrus aurantifolia, Citrus latifolia), dried”;",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "32A",
+  "description" : "1701 91 , 1701 99",
+  "cgst" : "All goods, including refined sugar containing added flavouring or colouring matter, sugar cubes (other than those which attract 5% or nil GST)",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "32AA",
+  "description" : "1704",
+  "cgst" : "Sugar boiled confectionery",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "32B",
+  "description" : "1902",
+  "cgst" : "Pasta, whether or not cooked or stuffed (with meat or other substances) or otherwise prepared, such as spaghetti, macaroni, noodles, lasagne, gnocchi, ravioli, cannelloni; couscous, whether or not prepared]",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "41A",
+  "description" : "2009 89 90",
+  "cgst" : "Tender coconut water pre-packaged and labelled.",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "46A",
+  "description" : "2106 90 91",
+  "cgst" : "Diabetic foods",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "46B",
+  "description" : "2201",
+  "cgst" : "Drinking water packed in 20 litre bottles",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "57A",
+  "description" : "2804 40 10",
+  "cgst" : "Medical grade oxygen",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "57B",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "75A",
+  "description" : "3605 00 10",
+  "cgst" : "All goods",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "80A",
+  "description" : "3826",
+  "cgst" : "Bio-diesel (other than bio-diesel supplied to Oil Marketing Companies for blending with High Speed Diesel)",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "80AA",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "85A",
+  "description" : "4016",
+  "cgst" : "Rubber bands",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "85B",
+  "description" : "4107",
+  "cgst" : "Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of heading 4114",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "85C",
+  "description" : "4112",
+  "cgst" : "Leather further prepared after tanning or crusting, including parchment-dressed leather, of sheep or lamb, without wool on, whether or not split, other than leather of heading 4114",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "85D",
+  "description" : "4113",
+  "cgst" : "Leather further prepared after tanning or crusting, including parchment-dressed leather, of other animals, without wool or hair on, whether or not split, other than leather of heading 4114",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "85E",
+  "description" : "4114",
+  "cgst" : "Chamois (including combination chamois) leather; patent leather and patent laminated leather; metallised leather",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "85F",
+  "description" : "4115",
+  "cgst" : "Composition leather with a basis of leather or leather fibre, in slabs, sheets or strip, whether or not in rolls; parings and other waste of leather or of composition leather, not suitable for the manufacture of leather articles; leather dust, powder and flour”",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "92A",
+  "description" : "44, 68, 83",
+  "cgst" : "Idols of wood, stone [including marble] and metals [other than those made of precious metals",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "96A",
+  "description" : "4409",
+  "cgst" : "Bamboo flooring",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "99B",
+  "description" : "4419",
+  "cgst" : "Tableware and Kitchenware of wood]",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "101B",
+  "description" : "4503",
+  "cgst" : "Articles of natural cork such as Corks and Stoppers, Shuttlecock cork bottom",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "101C",
+  "description" : "4504",
+  "cgst" : "Agglomerated cork (with or without a binding substance) and articles of agglomerated cork",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "125A",
+  "description" : "4905",
+  "cgst" : "Maps and hydrographic or similar charts of all kinds, including atlases, wall maps, topographical plans and globes, printed.",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "[132A",
+  "description" : "5401",
+  "cgst" : "Sewing thread of manmade filaments, whether or not put up for retail sale",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "132B",
+  "description" : "5402, 5403, 5404, 5405, 5406",
+  "cgst" : "Synthetic or artificial filament yarns",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "132C",
+  "description" : "5508",
+  "cgst" : "Sewing thread of manmade staple fibres",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "132D",
+  "description" : "5509, 5510, 5511",
+  "cgst" : "Yarn of manmade staple fibres",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "171A",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "171A1",
+  "description" : "64",
+  "cgst" : "Footwear of sale value not exceeding Rs.1000 per pair",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "171AA",
+  "description" : "6501",
+  "cgst" : "Textile caps",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "171B",
+  "description" : "6505",
+  "cgst" : "Hats (knitted/crocheted) or made up from lace or other textile fabrics]",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "176A",
+  "description" : "6802",
+  "cgst" : "Statues, statuettes, pedestals; high or low reliefs, crosses, figures of animals, bowls, vases, cups, cachou boxes, writing sets, ashtrays, paper weights, artificial fruit and foliage, etc.; other ornamental goods essentially of stone”;]",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "176B",
+  "description" : "6815",
+  "cgst" : "Fly ash bricks; Fly ash aggregates; Fly ash blocks",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "176C",
+  "description" : "6901 00 10",
+  "cgst" : "Bricks of fossil meals or similar siliceous earths",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "176D",
+  "description" : "6904 10 00",
+  "cgst" : "Building bricks",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "176E",
+  "description" : "6905 10 00",
+  "cgst" : "Earthen or roofing tiles",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "177A",
+  "description" : "6909",
+  "cgst" : "Pots, jars and similar articles of a kind used for the conveyance and packing of goods of ceramic",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "177B",
+  "description" : "6911",
+  "cgst" : "Tableware, kitchenware, other household articles and toilet articles, of porcelain or china",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "177C",
+  "description" : "6912",
+  "cgst" : "Tableware, kitchenware, other household articles and toilet articles, other than of porcelain or china",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "177D",
+  "description" : "6913",
+  "cgst" : "Statues and other ornamental articles",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "185A",
+  "description" : "7419 80 30",
+  "cgst" : "Brass Kerosene Pressure Stove",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "189A",
+  "description" : "8306",
+  "cgst" : "Bells, gongs and the like, non-electric, of base metal; statuettes and other ornaments, of base metal; photograph, picture or similar frames, of base metal;mirrors of base metal; metal bidriware”;",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "194A",
+  "description" : "8419 12",
+  "cgst" : "Solar water heater and system",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "195A",
+  "description" : "8420",
+  "cgst" : "Hand operated rubber roller",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "195AA",
+  "description" : "8424",
+  "cgst" : "Nozzles for drip irrigation equipment or nozzles for sprinklers",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "195B",
+  "description" : "8424",
+  "cgst" : "Sprinklers; drip irrigation system including laterals; mechanical sprayers",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "201A",
+  "description" : "84, 85 or 94",
+  "cgst" : "Following renewable energy devices and parts for their manufacture:- (a) Bio-gas plant; (b) Solar power based devices; (c) Solar power generator; (d) Wind mills, Wind Operated Electricity Generator (WOEG); (e) Waste to energy plants / devices; (f) Solar lantern / solar lamp; (g) Ocean waves/tidal waves energy devices/plants; (h) Photo voltaic cells, whether or not assembled in modules or made up into panels. Explanation:- If the goods specified in this entry are supplied, by a supplier, along with supplies of other goods and services, one of which being a taxable service specified in the entry at S. No. 38 of the Table mentioned in the notification No. 11/2017-Central Tax (Rate), dated 28th June, 2017 [G.S.R. 690(E)], the value of supply of goods for the purposes of this entry shall be deemed as seventy per cent. of the gross consideration charged for all such supplies, and the remaining thirty per cent. of the gross consideration charged shall be deemed as value of the said taxable service.",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "206A",
+  "description" : "87",
+  "cgst" : "Fuel Cell Motor Vehicles",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "207A",
+  "description" : "8710",
+  "cgst" : "Tanks and other armoured fighting vehicles, motorised, whether or not fitted with weapons, and parts of such vehicles",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "222A",
+  "description" : "9403",
+  "cgst" : "Furniture wholly made of bamboo, cane or rattan",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "226",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "227",
+  "description" : "",
+  "cgst" : "Omitted",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "228",
+  "description" : "9503",
+  "cgst" : "Toys like tricycles, scooters, pedal cars etc. (including parts and accessories thereof) [other than electronic toys]",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "231A",
+  "description" : "9601",
+  "cgst" : "Worked ivory, bone, tortoise shell, horn, antlers, mother of pearl, and other animal carving material and articles of these materials, articles of coral (including articles obtained by moulding)”;]",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "231B",
+  "description" : "9607",
+  "cgst" : "Slide fasteners and parts thereof",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "1*",
+  "description" : "3406",
+  "cgst" : "Handcrafted candles",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "2*",
+  "description" : "4202 22, 4202 29, 4202 31 10, 4202 31 90, 4202 32, 4202 39",
+  "cgst" : "Handbags including pouches and purses; jewellery box",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "3*",
+  "description" : "4416, 4421 99 90",
+  "cgst" : "Carved wood products, art ware/decorative articles of wood (including inlay work, casks, barrel, vats)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "4*",
+  "description" : "4414",
+  "cgst" : "Wooden frames for painting, photographs, mirrors etc",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "5*",
+  "description" : "4420",
+  "cgst" : "Statuettes &amp; other ornaments of wood, wood marquetry &amp; inlaid, jewellery box, wood lathe and lacquer work [including lathe and lacquer work, ambadi sisal craft]",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "6*",
+  "description" : "4503 90 90 4504 90",
+  "cgst" : "Art ware of cork [including articles of sholapith]",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "17*",
+  "description" : "6117, 6214",
+  "cgst" : "Handmade/hand embroidered shawls of sale value exceeding Rs. 1000 per piece",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "18*",
+  "description" : "6802",
+  "cgst" : "Carved stone products (e.g., statues, statuettes, figures of animals, writing sets, ashtray, candle stand)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "19*",
+  "description" : "6815 99 90",
+  "cgst" : "Stone art ware, stone inlay work",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "20*",
+  "description" : "6912 00 10 6912 00 20",
+  "cgst" : "Tableware and kitchenware of clay and terracotta, other clay articles",
+  "sgst" : "6%",
+  "igst" : "6%"
+}, {
+  "hsn" : "21*",
+  "description" : "6913 90 00",
+  "cgst" : "Statuettes &amp; other ornamental ceramic articles (incl blue potteries)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "22*",
+  "description" : "7009 92 00",
+  "cgst" : "Ornamental framed mirrors",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "24*",
+  "description" : "7018 90 10",
+  "cgst" : "Glass statues [other than those of crystal]",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "25*",
+  "description" : "7020 00 90",
+  "cgst" : "Glass art ware [ incl. pots, jars, votive, cask, cake cover, tulip bottle, vase ]",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "28*",
+  "description" : "7326 90 99",
+  "cgst" : "Art ware of iron",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "29*",
+  "description" : "7419 80",
+  "cgst" : "Art ware of brass, copper/ copper alloys, electro plated with nickel/silver",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "30*",
+  "description" : "7616 99 90",
+  "cgst" : "Aluminium art ware",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "31*",
+  "description" : "8306",
+  "cgst" : "Bells, gongs and like, non-electric, of base metal; statuettes, and other ornaments, of base metal; photograph, picture or similar frames, of base metal; mirrors of base metal; (including Bidriware, Panchloga artware, idol, Swamimalai bronze icons, dhokra jaali)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "32*",
+  "description" : "9405 10",
+  "cgst" : "Handcrafted lamps (including panchloga lamp)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "33*",
+  "description" : "9401 50, 9403 80",
+  "cgst" : "Furniture of bamboo, rattan and cane",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "34*",
+  "description" : "9503",
+  "cgst" : "Dolls or other toys made of wood or metal or textile material [incl wooden toys of sawantwadi, Channapatna toys, Thanjavur doll)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "35*",
+  "description" : "9504",
+  "cgst" : "Ganjifa card",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "36*",
+  "description" : "9601",
+  "cgst" : "Worked articles of ivory, bone, tortoise shell, horn, antlers, coral, mother of pearl, seashell other animal carving material",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "37*",
+  "description" : "9602",
+  "cgst" : "Worked vegetable or mineral carving, articles thereof, articles of wax, of stearin, of natural gums or natural resins or of modelling pastes etc, (including articles of lac, shellac)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "38*",
+  "description" : "9701",
+  "cgst" : "Hand paintings drawings and pastels (incl Mysore painting, Rajasthan painting, Tanjore painting, Palm leaf painting, basoli etc)",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "39*",
+  "description" : "9703",
+  "cgst" : "Original sculptures and statuary, in metal, stone or any other material",
+  "sgst" : "6 %",
+  "igst" : "6 %"
+}, {
+  "hsn" : "12A",
+  "description" : "1804",
+  "cgst" : "Cocoa butter, fat and oil",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "12B",
+  "description" : "1805",
+  "cgst" : "Cocoa powder, not containing added sugar or sweetening matter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "12C",
+  "description" : "1806",
+  "cgst" : "Chocolates and other food preparations containing cocoa",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "24A",
+  "description" : "2202 91 00, 2202 99 90",
+  "cgst" : "Other non-alcoholic beverages [other than tender coconut water and caffeinated beverages",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26A",
+  "description" : "2404 12 00",
+  "cgst" : "Products containing nicotine and intended for inhalation without combustion",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26B",
+  "description" : "2404 91 00, 2404 92 00, 2404 99 00",
+  "cgst" : "Products for oral application or transdermal application or for application otherwise than orally or transdermally, containing nicotine and intended to assist tobacco use cessation",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26C",
+  "description" : "2515 12 20, 2515 12 90",
+  "cgst" : "Marble and travertine, other than blocks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26D",
+  "description" : "2516 12 00",
+  "cgst" : "Granite, other than blocks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26E",
+  "description" : "2601",
+  "cgst" : "Iron ores and concentrates, including roasted iron pyrites",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26F",
+  "description" : "2602",
+  "cgst" : "Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26G",
+  "description" : "2603",
+  "cgst" : "Copper ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26H",
+  "description" : "2604",
+  "cgst" : "Nickel ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26I",
+  "description" : "2605",
+  "cgst" : "Cobalt ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26J",
+  "description" : "2606",
+  "cgst" : "Aluminium ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26K",
+  "description" : "2607",
+  "cgst" : "Lead ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26L",
+  "description" : "2608",
+  "cgst" : "Zinc ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26M",
+  "description" : "2609",
+  "cgst" : "Tin ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "26N",
+  "description" : "2610",
+  "cgst" : "Chromium ores and concentrates",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "27.",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "28.",
+  "description" : "2619",
+  "cgst" : "Slag, dross (other than granulated slag), scalings and other waste from the manufacture of iron or steel",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "29.",
+  "description" : "2620",
+  "cgst" : "Slag, ash and residues (other than from the manufacture of iron or steel) containing metals, arsenic or their compounds",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "30.",
+  "description" : "2621",
+  "cgst" : "Other slag and ash, including seaweed ash (kelp); ash and residues from the incineration of municipal waste [other than fly ash]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "31.",
+  "description" : "2707",
+  "cgst" : "Oils and other products of the distillation of high temperature coal tar; similar products in which the weight of the aromatic constituents exceeds that of the non-aromatic constituents, such as Benzole (benzene), Toluole (toluene), Xylole (xylenes), Naphthelene",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "32.",
+  "description" : "2708",
+  "cgst" : "Pitch and pitch coke, obtained from coal tar or from other mineral tars",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "33.",
+  "description" : "2710",
+  "cgst" : "Petroleum oils and oils obtained from bituminous minerals, other than petroleum crude; preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils; Avgas [other than kerosene PDS, petrol, diesel and ATF, not in GST",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "52A",
+  "description" : "3208",
+  "cgst" : "Paints and varnishes (including enamels and lacquers) based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in a non-aqueous medium; solutions as defined in Note 4 to this Chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "52B",
+  "description" : "3209",
+  "cgst" : "Paints and varnishes (including enamels and lacquers) based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in an aqueous medium",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "52C",
+  "description" : "3210",
+  "cgst" : "Other paints and varnishes (including enamels, lacquers and distempers); prepared water pigments of a kind used for finishing leather",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "54A",
+  "description" : "3213",
+  "cgst" : "Artists’, students’ or signboard painters’ colours, modifying tints, amusement colours and the like, in tablets, tubes, jars, bottles, pans or in similar forms or packings",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "54B",
+  "description" : "3214",
+  "cgst" : "Glaziers’ putty, grafting putty, resin cements, caulking compounds and other mastics; painters’ fillings; non- refractory surfacing preparations for facades, indoor walls, floors, ceilings or the like",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "54C",
+  "description" : "3215",
+  "cgst" : "All Goods, including printing ink, writing or drawing ink and other inks, whether or not concentrated or solid, fountain pen ink, ball pen ink",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "60A",
+  "description" : "3307",
+  "cgst" : "Pre-shave, shaving or after-shave preparations, personal deodorants, bath preparations, depilatories and other perfumery, cosmetic or toilet preparations, not elsewhere specified or included; prepared room deodorisers, whether or not perfumed or having disinfectant properties [other than odoriferous preparations which operate by burning, agarbattis, lobhan, dhoop batti, dhoop, sambhrani]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "61A",
+  "description" : "3402",
+  "cgst" : "Organic surface-active agents (other than soap); surface-active preparations, washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading 3401 [other than Sulphonated castor oil, fish oil or sperm oil]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "61B",
+  "description" : "3403",
+  "cgst" : "Lubricating preparations (including cutting-oil preparations, 13 bolt or nut release preparations, anti-rust or anti- corrosion preparations and mould release preparations, based on lubricants) and preparations of a kind used for the oil or grease treatment of textile materials, leather, furskins or other materials, but excluding preparations containing, as basic constituents, 70% or more by weight of petroleum oils or of oils obtained from bituminous minerals",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "62A",
+  "description" : "3405",
+  "cgst" : "Polishes and creams, for footwear, furniture, floors, coachwork, glass or metal, scouring pastes and powders and similar preparations (whether or not in the form of paper, wadding, felt, nonwovens, cellular plastics or cellular rubber, impregnated, coated or covered with such preparations), excluding waxes of heading 3404",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "72A",
+  "description" : "3604",
+  "cgst" : "Fireworks, signalling flares, rain rockets, fog signals and other pyrotechnic articles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "73A",
+  "description" : "3606",
+  "cgst" : "Ferro-cerium and other pyrophoric alloys in all forms; articles of combustible materials as specified in Note 2 to this Chapter; such as liquid or liquefied-gas fuels in containers of a kind used for filling or refilling cigarette or similar lighters",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "89A",
+  "description" : "3811",
+  "cgst" : "Anti-knock preparations, oxidation inhibitors, gum inhibitors, viscosity improvers, anti-corrosive preparations and other prepared additives, for mineral oils (including gasoline) or for other liquids used for the same purposes as mineral oils”",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "90A",
+  "description" : "3813",
+  "cgst" : "Preparations and charges for fire- extinguishers; charged fire extinguishing grenades",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "90B",
+  "description" : "3814",
+  "cgst" : "Organic composite solvents and thinners, not elsewhere specified or included; prepared paint or varnish removers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "94A",
+  "description" : "3819",
+  "cgst" : "Hydraulic brake fluids and other prepared liquids for hydraulic transmission, not containing or containing less than 70% by weight of petroleum oils or oils obtained from bituminous minerals",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "94B",
+  "description" : "3820",
+  "cgst" : "Anti-freezing preparations and prepared de-icing fluids",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "104A",
+  "description" : "3918",
+  "cgst" : "Floor coverings of plastics, whether or not self-adhesive, in rolls or in form of tiles; wall or ceiling coverings of plastics",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "107A",
+  "description" : "3922",
+  "cgst" : "Baths, shower baths, sinks, wash basins, bidets, lavatory pans, seats and covers, flushing cisterns and similar sanitary ware of plastics",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "121A",
+  "description" : "4012",
+  "cgst" : "Retreaded or used pneumatic tyres of rubber; solid or cushion tyres, tyre treads and tyre flaps, of rubber",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "121B",
+  "description" : "4013",
+  "cgst" : "Inner tubes of rubber [other than of a kind used on/in bicycles, cycle-rickshaws and three wheeled powered cycle rickshaws; and Rear Tractor tyre tubes]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "123B",
+  "description" : "4017",
+  "cgst" : "Hard rubber (for example ebonite) in all forms, other than waste and scrap; articles of hard rubber",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "123C",
+  "description" : "4201",
+  "cgst" : "Saddlery and harness for any animal (including traces, leads, knee pads, muzzles, saddle cloths, saddle bags, dog coats and the like), of any material",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "124A",
+  "description" : "4203",
+  "cgst" : "Articles of apparel and clothing accessories, of leather or of composition leather [other than gloves specially designed for use in sports]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "124B",
+  "description" : "4205",
+  "cgst" : "Other articles of leather or of composition leather",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "124C",
+  "description" : "4206",
+  "cgst" : "Articles of gut (other than silk-worm gut), of goldbeater's skin, of bladders or of tendons",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "132A",
+  "description" : "4303",
+  "cgst" : "Articles of apparel, clothing accessories and other articles of furskin",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "137A",
+  "description" : "4410",
+  "cgst" : "Particle board, Oriented Strand Board and similar board (for example, wafer board) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances, other than specified boards",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "137B",
+  "description" : "4411",
+  "cgst" : "Fibre board of wood or other ligneous materials, whether or not bonded with resins or other organic substances, other than specified boards",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "137C",
+  "description" : "4412",
+  "cgst" : "Plywood, veneered panels and similar laminated wood",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "137D",
+  "description" : "4413",
+  "cgst" : "Densified wood, in blocks, plates, strips, or profile shapes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "137E",
+  "description" : "4414",
+  "cgst" : "Wooden frames for paintings, photographs, mirrors or similar objects",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "137F",
+  "description" : "4418",
+  "cgst" : "Builders’ joinery and carpentry of wood, including cellular wood panels, assembled flooring panels, shingles and shakes other than bamboo wood building joinery",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "137G",
+  "description" : "4421",
+  "cgst" : "Wood paving blocks, articles of densified wood not elsewhere included or specified, Parts of domestic decorative articles used as tableware and kitchenware",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "150A",
+  "description" : "4814",
+  "cgst" : "Wall paper and similar wall coverings; window transparencies of paper",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "153A",
+  "description" : "4819",
+  "cgst" : "Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibres; box files, letter trays, and similar articles, of paper or paperboard of a kind used in offices, shops or the like",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "155.",
+  "description" : "4821",
+  "cgst" : "Paper or paperboard labels of all kinds, whether or not printed",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "156.",
+  "description" : "4822",
+  "cgst" : "Bobbins, spools, cops and similar supports of paper pulp, paper or paperboard (whether or not perforated or hardened)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "157.",
+  "description" : "4823",
+  "cgst" : "Other paper, paperboard, cellulose wadding and webs of cellulose fibres, cut to size or shape; other articles of paper pulp, paper, paperboard, cellulose wadding or webs of cellulose fibres other than paper pulp moulded trays, “Braille paper, Kites, Paper mache articles”",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "157A",
+  "description" : "4906 00 00",
+  "cgst" : "Plans and drawings for architectural, engineering, industrial, commercial, topographical or similar purposes, being originals drawn by hand; hand-written texts; photographic reproductions on sensitised paper and carbon copies of the foregoing.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "157B",
+  "description" : "4907",
+  "cgst" : "Unused postage, revenue or similar stamps of current or new issue in the country in which they have, or will have, a recognised face value; stamp-impressed paper; banknotes; cheque forms; stock, share or bond certificates and similar documents of title (other than Duty Credit Scrips ) ; Cheques, loose or in book form",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "157C",
+  "description" : "4908",
+  "cgst" : "Transfers (decalcomanias).",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "157D",
+  "description" : "4909",
+  "cgst" : "Printed or illustrated postcards; printed cards bearing personal greetings, messages or announcements, whether or not illustrated, with or without envelopes or trimmings.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "157E",
+  "description" : "4910",
+  "cgst" : "Calendars of any kind, printed, including calendar blocks.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "157F",
+  "description" : "4911",
+  "cgst" : "Other printed matter, including printed pictures and photographs; such as Trade advertising material, Commercial catalogues and the like, printed Posters, Commercial catalogues, Printed inlay cards, Pictures, designs and photographs, Plan and drawings for architectural engineering, industrial, commercial, topographical or similar purposes reproduced with the aid of computer or any other devices.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "163A",
+  "description" : "56012200",
+  "cgst" : "Cigarette Filter rods",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "163B",
+  "description" : "3923 or 6305",
+  "cgst" : "Woven and non-woven bags and sacks of polyethylene or polypropylene strips or the like, whether or not laminated, of a kind used for packing of goods",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "163C",
+  "description" : "6305 32 00",
+  "cgst" : "Flexible intermediate bulk containers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "177E",
+  "description" : "6802",
+  "cgst" : "Worked monumental or building stone (except slate) and 17 articles thereof, other than goods of heading 6801; mosaic cubes and the like, of natural stone (including slate), whether or not on a backing; artificially coloured granules, chippings and power, of natural stone (including slate) [other than statues, statuettes, pedestals; high or low reliefs, crosses, figures of animals, bowls, vases, cups, cachou boxes, writing sets, ashtrays, paper weights, artificial fruit and foliage, etc.; other ornamental goods essentially of stone ][except the items covered in Sl. No. 123 in Schedule I]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "177F",
+  "description" : "6803",
+  "cgst" : "Worked slate and articles of slate or of agglomerated slate",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "[180A",
+  "description" : "6807",
+  "cgst" : "Articles of asphalt or of similar material (for example, petroleum bitumen or coal tar pitch)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "180B",
+  "description" : "6808",
+  "cgst" : "Panels, boards, tiles, blocks and similar articles of vegetable fibre, of straw or of shavings, chips, particles, sawdust or other waste, of wood, agglomerated with cement, plaster or other mineral binders",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "180C",
+  "description" : "6809",
+  "cgst" : "Articles of plaster or of compositions based on plaster; such as Boards, sheets, panels, tiles and similar articles, not ornamented",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "181.",
+  "description" : "6810",
+  "cgst" : "Articles of cement, of concrete or of artificial stone, whether or not reinforced",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "182.",
+  "description" : "6811",
+  "cgst" : "Articles of asbestos-cement, of cellulose fibre-cement or the like",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "182E",
+  "description" : "6901",
+  "cgst" : "Blocks, tiles and other ceramic goods of siliceous fossil meals (for example, kieselguhr, tripolite or diatomite) or of similar siliceous earths",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "184A",
+  "description" : "6904",
+  "cgst" : "Ceramic flooring blocks, support or filler tiles and the like",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "184B",
+  "description" : "6905",
+  "cgst" : "Chimney-pots, cowls, chimney liners, architectural ornaments and other ceramic constructional goods",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "185B",
+  "description" : "6909",
+  "cgst" : "Ceramic wares for laboratory, chemical or other technical uses; ceramic troughs, tubs and similar receptacles of a kind used in agriculture; ceramic pots, jars and similar articles of a kind used for the conveyance or packing of goods",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "185C",
+  "description" : "6910",
+  "cgst" : "Ceramic sinks, wash basins, wash basin pedestals, baths, bidets, water closet pans, flushing cisterns, urinals and similar sanitary fixtures",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "185D",
+  "description" : "6914",
+  "cgst" : "Other ceramic articles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "189B",
+  "description" : "7004",
+  "cgst" : "Drawn glass and blown glass, in sheets, whether or not having an absorbent, reflecting or non-reflecting layer, but not otherwise worked",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "189C",
+  "description" : "7005",
+  "cgst" : "Float glass and surface ground or polished glass, in sheets, whether or not having an absorbent, reflecting or non-reflecting layer, but not otherwise worked",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "189D",
+  "description" : "7006 00 00",
+  "cgst" : "Glass of heading 7003, 7004 or 7005, bent, edge-worked, engraved, drilled, enamelled or otherwise worked, but not framed or fitted with other materials",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "189E",
+  "description" : "7007",
+  "cgst" : "Safety glass, consisting of toughened (tempered) or 19 laminated glass",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "189F",
+  "description" : "7008",
+  "cgst" : "Multiple-walled insulating units of glass",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "189G",
+  "description" : "7009",
+  "cgst" : "Glass mirrors, whether or not framed, including rear-view mirrors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "190A",
+  "description" : "7011",
+  "cgst" : "Glass envelopes (including bulbs and tubes), open, and glass parts thereof, without fittings, for electric lamps and light sources, cathode ray tube or the like",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "191.",
+  "description" : "7013",
+  "cgst" : "Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that of heading 7010 or 7018)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "192.",
+  "description" : "7015",
+  "cgst" : "Clock or watch glasses and similar glasses, glasses for non-corrective spectacles, curved, bent, hollowed or the like, not optically worked; hollow glass spheres and their segments, for the manufacture of such glasses",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "192A",
+  "description" : "7016",
+  "cgst" : "Paving blocks, slabs, bricks, squares, tiles and other articles of pressed or moulded glass, whether or not wired, of a kind used for building or construction purposes; glass cubes and other glass small wares, whether or not on a backing, for mosaics or similar decorative purposes; leaded lights and the like; multi-cellular or foam glass in blocks, panels, plates,shells or similar forms",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "235A",
+  "description" : "7322",
+  "cgst" : "Radiators for central heating, not electrically heated, and parts thereof, of iron or steel; air heaters and hot air 20 distributors (including distributors which can also distribute fresh or conditioned air), not electrically heated, incorporating a motor-driven fan or blower, and parts thereof, of iron or steel",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "236A",
+  "description" : "7323 9410",
+  "cgst" : "Ghamella",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "236B",
+  "description" : "7324",
+  "cgst" : "Sanitary ware and parts thereof, of iron and steel",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "252A",
+  "description" : "7418",
+  "cgst" : "All goods [other than table, kitchen or other household articles of copper; Utensils]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "265",
+  "description" : "7604",
+  "cgst" : "Aluminium bars, rods and profiles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "266",
+  "description" : "7605",
+  "cgst" : "Aluminium wire",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "267",
+  "description" : "7606",
+  "cgst" : "Aluminium plates, sheets and strip, of a thickness exceeding 0.2 mm",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "268",
+  "description" : "7607",
+  "cgst" : "Aluminium foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials) of a thickness (excluding any backing) not exceeding 0.2 mm",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "269",
+  "description" : "7608",
+  "cgst" : "Aluminium tubes and pipes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "270",
+  "description" : "7609",
+  "cgst" : "Aluminium tube or pipe fittings (for example, couplings, elbows, sleeves)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "271",
+  "description" : "7610",
+  "cgst" : "Aluminium structures (excluding prefabricated buildings of heading 9406) and parts of structures (for example, bridges and bridge-sections, towers, lattice masts, roofs, roofing frameworks, balustrades, pillars and columns); aluminium plates, rods, profiles, tubes and the like, prepared for use in structures",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "272",
+  "description" : "7611",
+  "cgst" : "Aluminium reservoirs, tanks, vats and similar containers, for any material (other than compressed or liquefied gas), of a capacity exceeding 300 l, whether or not lined or heat-insulated, but not fitted with mechanical or thermal equipment",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "273",
+  "description" : "7612",
+  "cgst" : "Aluminium casks, drums, cans, boxes, etc.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "274",
+  "description" : "7613",
+  "cgst" : "Aluminium containers for compressed or liquefied gas",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "275",
+  "description" : "7614",
+  "cgst" : "Stranded wires, cables, plaited bands and the like, of aluminium, not electrically insulated",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "275A",
+  "description" : "7615",
+  "cgst" : "All goods [other than table, kitchen or other household articles, of aluminium; Utensils]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "276",
+  "description" : "7616",
+  "cgst" : "Other articles of aluminium",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "277",
+  "description" : "7801",
+  "cgst" : "Unwrought lead",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "278",
+  "description" : "7802",
+  "cgst" : "Lead waste and scrap",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "279",
+  "description" : "7804",
+  "cgst" : "Lead plates, sheets, strip and foil; lead powders and flakes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "280",
+  "description" : "7806",
+  "cgst" : "Other articles of lead (including sanitary fixtures and Indian lead seals)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "281",
+  "description" : "7901",
+  "cgst" : "Unwrought zinc",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "282",
+  "description" : "7902",
+  "cgst" : "Zinc waste and scrap",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "283",
+  "description" : "7903",
+  "cgst" : "Zinc dust, powders and flakes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "284",
+  "description" : "7904",
+  "cgst" : "Zinc bars, rods, profiles and wire",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "285",
+  "description" : "7905",
+  "cgst" : "Zinc plates, sheets, strip and foil",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "286",
+  "description" : "7907",
+  "cgst" : "Other articles of zinc including sanitary fixtures",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "287",
+  "description" : "8001",
+  "cgst" : "Unwrought tin",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "288",
+  "description" : "8002",
+  "cgst" : "Tin waste and scrap",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "289",
+  "description" : "8003",
+  "cgst" : "Tin bars, rods, profiles and wire",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "290",
+  "description" : "8007",
+  "cgst" : "Other articles of tin",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "291",
+  "description" : "8101 to 8112",
+  "cgst" : "Other base metals, namely, Tungsten, Molybdenum, Tantalum, Magnesium, Cobalt mattes, and other intermediate products of cobalt metallurgy, Bismuth, Cadmium, Titanium, Zirconium, Antimony, Manganese, Beryllium, chromium, germanium, vanadium, gallium, hafnium, indium, niobium (columbium), rhenium and thallium, and articles thereof, including waste and scrap",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "292",
+  "description" : "8113",
+  "cgst" : "Cermets and articles thereof, including waste and scrap",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "293",
+  "description" : "8202",
+  "cgst" : "Hand saws; blades for saws of all kinds (including slitting, slotting or toothless saw blades)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "294",
+  "description" : "8203",
+  "cgst" : "Files, rasps, pliers (including cutting pliers), pincers, tweezers, metal cutting shears, pipe-cutters, bolt croppers, perforating punches and similar hand tools",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "295",
+  "description" : "8204",
+  "cgst" : "Hand-operated spanners and wrenches (including torque meter wrenches but not including tap wrenches); interchangeable spanner sockets, with or without handles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "296",
+  "description" : "8205",
+  "cgst" : "Hand tools (including glaziers' diamonds), not elsewhere specified or included; blow lamps; vices, clamps and the like, other than accessories for and parts of, machine- tools or water-jet cutting machines; anvils; portable forges; hand or pedal-operated grinding wheels with frameworks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "297",
+  "description" : "8206",
+  "cgst" : "Tools of two or more of the headings 8202 to 8205, put up in sets for retail sale",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "298",
+  "description" : "8207",
+  "cgst" : "Interchangeable tools for hand tools, whether or not power-operated, or for machine-tools (for example, for pressing, stamping, punching, tapping, threading, drilling, boring, broaching, milling, turning or screw driving), including dies for drawing or extruding metal, and rock drilling or earth boring tools",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "299",
+  "description" : "8208",
+  "cgst" : "Knives and cutting blades, for machines or for mechanical appliances",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "300",
+  "description" : "8209",
+  "cgst" : "Plates, sticks, tips and the like for tools, unmounted, of cermets",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "301",
+  "description" : "8210 00 00",
+  "cgst" : "Hand-operated mechanical appliances, weighing 10 kg or less, used in the preparation, conditioning or serving of food or drink",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "301A",
+  "description" : "8211",
+  "cgst" : "Knives with cutting blades, serrated or not (including pruning knives), other than knives of heading 8208, and blades therefor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "301AA",
+  "description" : "8212",
+  "cgst" : "Razors and razor blades (including razor blade blanks in strips)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "302",
+  "description" : "8213 00 00",
+  "cgst" : "Scissors, tailors' shears and similar shears, and blades therefor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "302A",
+  "description" : "8214",
+  "cgst" : "Other articles of cutlery (for example, hair clippers, butchers' or kitchen cleavers, choppers and mincing knives,); manicure or pedicure sets and instruments (including nail files) [other than pencil sharpeners]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "302B",
+  "description" : "8215",
+  "cgst" : "Spoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "303",
+  "description" : "8301",
+  "cgst" : "Padlocks and locks (key, combination or electrically operated), of base metal; clasps and frames with clasps, incorporating locks, of base metal; keys for any of the foregoing articles, of base metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "303A",
+  "description" : "8302",
+  "cgst" : "Base metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base metal hatracks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "303B",
+  "description" : "8303",
+  "cgst" : "Armoured or reinforced safes, strong- boxes and doors and safe deposit lockers for strong-rooms, cash or deed boxes and the like, of base metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "303C",
+  "description" : "8304",
+  "cgst" : "Filing cabinets, card-index cabinets, paper trays, paper rests, pen trays, office-stamp stands and similar office or desk equipment, of base metal, other than office furniture of heading 9403",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "303D",
+  "description" : "8305",
+  "cgst" : "Fittings for loose-leaf binders or files, letter clips, letter corners, paper clips, indexing tags and similar office articles, of base metal; staples in strips (for example, for offices, upholstery, packaging), of base metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "305",
+  "description" : "8307",
+  "cgst" : "Flexible tubing of base metal, with or without fittings",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "306",
+  "description" : "8308",
+  "cgst" : "Clasps, frames with clasps, buckles, buckle-clasps, hooks, eyes, eyelets and the like, of base metal, of a kind used for clothing or clothing accessories, footwear, jewellery, wrist watches, books, awnings, leather goods, travel goods or saddlery or for other made up articles; tubular or bifurcated rivets, of base metal; beads and spangles, of base metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "307",
+  "description" : "8309",
+  "cgst" : "Stoppers, caps and lids (including crown corks, screw caps and pouring stoppers), capsules for bottles, threaded bungs, bung covers, seals and other packing accessories, of base metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "307A",
+  "description" : "8310",
+  "cgst" : "Sign-plates, name-plates, address-plates and similar plates, numbers, letters and other symbols, of base metal, excluding those of heading 9405",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "308",
+  "description" : "8311",
+  "cgst" : "Wire, rods, tubes, plates, electrodes and similar products, of base metal or of metal carbides, coated or cored with flux material, of a kind used for soldering, brazing, welding or deposition of metal or of metal carbides; wire and rods, of agglomerated base metal powder, used for metal spraying",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "308A",
+  "description" : "84",
+  "cgst" : "Parts suitable for use solely or principally with fixed Speed Diesel Engines of power not exceeding 15HP",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "308B",
+  "description" : "84 or 85",
+  "cgst" : "Parts suitable for use solely or principally with power driven pumps primarily designed for handling water, namely, centrifugal pumps( horizontal and vertical), deep tube-well turbine pumps, submersible pumps, axial flow and mixed flow vertical pumps",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "309",
+  "description" : "8401",
+  "cgst" : "Nuclear reactors; machinery and apparatus for isotopes separation",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "310",
+  "description" : "8402",
+  "cgst" : "Steam or other vapour generating boilers (other than central heating hot water boilers capable also of producing low pressure steam); super-heated water boilers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "311",
+  "description" : "8403",
+  "cgst" : "Central heating boilers other than those of heading 8402",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "312",
+  "description" : "8404",
+  "cgst" : "Auxiliary plant for use with boilers of heading 8402 or 8403 (for example, economisers, super-heaters, soot removers, gas recoverers); condensers for steam or other vapour power units",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "313",
+  "description" : "8405",
+  "cgst" : "Producer gas or water gas generators, with or without their purifiers; acetylene gas generators and similar water process gas generators, with or without their purifiers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "314",
+  "description" : "8406",
+  "cgst" : "Steam turbines and other vapour turbines",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "315",
+  "description" : "8410",
+  "cgst" : "Hydraulic turbines, water wheels, and regulators therefor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "316",
+  "description" : "8411",
+  "cgst" : "Turbo-jets, turbo-propellers and other gas turbines [other than aircraft engines]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "317",
+  "description" : "8412",
+  "cgst" : "Other engines and motors (Reaction engines other than turbo jets, Hydraulic power engines and motors, Pneumatic power engines and motors, other, parts) [other than wind turbine or engine]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "317A",
+  "description" : "8413",
+  "cgst" : "“(a) Concrete pumps [8413 40 00]; (b) other rotary positive displacement pumps [8413 60]; (c) Power driven pumps primarily designed for handling water, namely, centrifugal pumps (horizontal and vertical), deep tube-well turbine pumps, submersible pumps, axial flow and mixed flow vertical pumps",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "317B",
+  "description" : "8414",
+  "cgst" : "Air or vacuum pumps, air or other gas compressors and fans; ventilating or recycling hoods incorporating a fan, whether or not fitted with filters; Gas-tight biological safety cabinets, whether or not fitted with filters [other than bicycle pumps, other hand pumps and parts of air or vacuum pumps and compressors of bicycle pumps",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "317C",
+  "description" : "8414 20 10",
+  "cgst" : "Bicycle pumps",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "317D",
+  "description" : "8414 90 12",
+  "cgst" : "Parts of air or vacuum pumps and compressors of bicycle pumps",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "318",
+  "description" : "8416",
+  "cgst" : "Furnace burners for liquid fuel, for pulverised solid fuel or for gas; mechanical stokers, including their mechanical grates, mechanical ash dischargers and similar appliances",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "319",
+  "description" : "8417",
+  "cgst" : "Industrial or laboratory furnaces and ovens, including incinerators, non-electric",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "319A",
+  "description" : "8418",
+  "cgst" : "Refrigerators, freezers and other refrigerating or freezing equipment, electric or other; heat pumps other than air conditioning machines of heading 8415",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "320",
+  "description" : "8419 other than 8419 12",
+  "cgst" : "Machinery, plant or laboratory equipment, whether or not electrically heated (excluding furnaces, ovens and other equipment of heading 8514), for the treatment of materials by a process involving a change of temperature such as heating, cooking, roasting, distilling, rectifying, sterilising, pasteurising, steaming, drying, evaporating, vaporising, condensing or cooling, other than machinery or plant of a kind used for domestic purposes; instantaneous or storage water heaters, non-electric [other than Solar water heater and system]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "321",
+  "description" : "8420",
+  "cgst" : "Calendering or other rolling machines, other than for metals or glass, and cylinders therefor [other than Hand operated rubber roller]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "322",
+  "description" : "8421",
+  "cgst" : "Centrifuges, including centrifugal dryers; filtering or purifying machinery and apparatus, for liquids or gases",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "323",
+  "description" : "8422 20 00, 8422 30 00, 8422 40 00, 842290 other than 8422 11 00,8422 19 00",
+  "cgst" : "Machinery for cleaning or drying bottles or other containers; machinery for filling, closing, sealing or labelling bottles, cans, boxes, bags or other containers; machinery for capsuling bottles, jars, tubes and similar containers; other packing or wrapping machinery (including heat- shrink wrapping machinery); machinery for aerating beverages [other than dish washing machines]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "324",
+  "description" : "8423",
+  "cgst" : "Weighing machinery (excluding balances of a sensitivity of 5 centigrams or better), including weight operated counting or checking machines; weighing machine weights of all kinds",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "325",
+  "description" : "8424",
+  "cgst" : "Mechanical appliances (whether or not hand-operated) for projecting, dispersing or spraying liquids or powders; fire extinguishers, whether or not charged; spray guns and similar appliances; steam or sand blasting machines and similar jet projecting machines [other than sprinklers; drip irrigation systems including laterals; mechanical sprayer; nozzles for drip irrigation equipment or nozzles for sprinklers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "326",
+  "description" : "8425",
+  "cgst" : "Pulley tackle and hoists other than skip hoists; winches and capstans; jacks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "327",
+  "description" : "8426",
+  "cgst" : "Ship’s derricks; cranes including cable cranes; mobile lifting frames, straddle carriers and works trucks fitted with a crane",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "327A",
+  "description" : "8427",
+  "cgst" : "Fork-lift trucks; other works trucks fitted with lifting or handling equipment",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "327B",
+  "description" : "8428",
+  "cgst" : "Other lifting, handling, loading or unloading machinery (for example, lifts, escalators, conveyors, teleferics)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "327C",
+  "description" : "8429",
+  "cgst" : "Self-propelled bulldozers, angledozers, graders, levellers, scrapers, mechanical shovels, excavators, shovel loaders, tamping machines and road rollers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "327D",
+  "description" : "8430",
+  "cgst" : "Other moving, grading, levelling, scraping, excavating, tamping, compacting, extracting or boring machinery, for earth, minerals or ores; piledrivers and pile- extractors; snow-ploughs and snowblowers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "328",
+  "description" : "8431",
+  "cgst" : "Parts suitable for use solely or principally with the machinery of headings 8425 to 8430",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "328A",
+  "description" : "8433",
+  "cgst" : "Machines for cleaning, sorting or grading eggs, fruit or other agricultural produce, other than machinery of heading 8437; parts thereof [8433 90 00]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "328B",
+  "description" : "8434",
+  "cgst" : "Milking machines and dairy machinery”;",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "329",
+  "description" : "8435",
+  "cgst" : "Presses, crushers and similar machinery used in the manufacture of wine, cider, fruit juices or similar beverages",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "329A",
+  "description" : "8437",
+  "cgst" : "Machines for cleaning, sorting or grading, seed, grain or dried leguminous vegetables; machinery used in milling industry or for the working of cereals or dried leguminous vegetables other than farm type machinery and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "330",
+  "description" : "8438",
+  "cgst" : "Machinery, not specified or included elsewhere in this Chapter, for the industrial preparation or manufacture of food or drink, other than machinery for the extraction or preparation of animal or fixed vegetable or microbial fats or oils",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "331",
+  "description" : "8439",
+  "cgst" : "Machinery for making pulp of fibrous cellulosic material or for making or finishing paper or paperboard",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "332",
+  "description" : "8440",
+  "cgst" : "Book-binding machinery, including book- sewing machines",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "333",
+  "description" : "8441",
+  "cgst" : "Other machinery for making up paper pulp, paper or paperboard, including cutting machines of all kinds",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "334",
+  "description" : "8442",
+  "cgst" : "Machinery, apparatus and equipment (other than the machines of headings 8456 to 8465) for preparing or making plates, printing components; plates, cylinders and lithographic stones, prepared for printing purposes (for example, planed, grained or polished)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "335",
+  "description" : "8443",
+  "cgst" : "Printing machinery used for printing by means of plates, cylinders and other printing components of heading 8442; other printers, copying machines and facsimile machines, whether or not combined; parts and accessories thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "336",
+  "description" : "8444",
+  "cgst" : "Machines for extruding, drawing, texturing or cutting man-made textile materials",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "337",
+  "description" : "8445",
+  "cgst" : "Machines for preparing textile fibres; spinning, doubling or twisting machines and other machinery for producing textile yarns; textile reeling or winding (including weft-winding) machines and machines for preparing textile yarns for use on the machines of heading 8446 or 8447",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "338",
+  "description" : "8446",
+  "cgst" : "Weaving machines (looms)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "339",
+  "description" : "8447",
+  "cgst" : "Knitting machines, stitch-bonding machines and machines for making gimped yarn, tulle, lace, embroidery, trimmings, braid or net and machines for tufting",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "340",
+  "description" : "8448",
+  "cgst" : "Auxiliary machinery for use with machines of heading 84.44, 84.45, 84.46 or 84.47 (for example, dobbies, Jacquards, automatic stop motions, shuttle changing mechanisms); parts and accessories suitable for use solely or principally with the machines of this heading or of heading 8444, 8445,8446 or 8447 (for example, spindles and spindles flyers, card clothing, combs, extruding nipples, shuttles, healds and heald frames, hosiery needles)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "341",
+  "description" : "8449",
+  "cgst" : "Machinery for the manufacture or finishing of felt or nonwovens in the piece or in shapes, including machinery for making felt hats; blocks for making hats",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "341A",
+  "description" : "8450",
+  "cgst" : "Household or laundry-type washing machines, including machines which both wash and dry",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "342",
+  "description" : "8451",
+  "cgst" : "Machinery (other than machines of heading 8450) for washing, cleaning, wringing, drying, ironing, pressing (including fusing presses), bleaching, dyeing, dressing, finishing, coating or impregnating textile yarns, fabrics or made up textile articles and machines for applying the paste to the base fabric or other support used in the manufacture of floor covering such as linoleum; machines for reeling, unreeling, folding, cutting or pinking textile fabrics",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "343",
+  "description" : "8453",
+  "cgst" : "Machinery for preparing, tanning or working hides, skins or leather or for making or repairing footwear or other articles of hides, skins or leather, other than sewing machines",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "344",
+  "description" : "8454",
+  "cgst" : "Converters, ladles, ingot moulds and casting machines, of a kind used in metallurgy or in metal foundries",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "345",
+  "description" : "8455",
+  "cgst" : "Metal-rolling mills and rolls therefor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "346",
+  "description" : "8456",
+  "cgst" : "Machine-tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro- discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "347",
+  "description" : "8457",
+  "cgst" : "Machining centres, unit construction machines (single station) and multi-station transfer machines, for working metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "348",
+  "description" : "8458",
+  "cgst" : "Lathes (including turning centres) for removing metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "349",
+  "description" : "8459",
+  "cgst" : "Machine-tools (including way-type unit head machines) for drilling, boring, milling, threading or tapping by removing metal, other than lathes (including turning centres) of heading 8458",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "350",
+  "description" : "8460",
+  "cgst" : "Machine-tools for deburring, sharpening, grinding, honing, lapping, polishing or otherwise finishing metal, or cermets by means of grinding stones, abrasives or polishing products, other than gear cutting, gear grinding or gear finishing machines of heading 8461",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "351",
+  "description" : "8461",
+  "cgst" : "Machine-tools for planing, shaping, slotting, broaching, gear cutting, gear grinding or gear finishing, sawing, cutting-off and other machine-tools working by removing metal or cermets, not elsewhere specified or included",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "352",
+  "description" : "8462",
+  "cgst" : "Machine-Tools (Including Presses) For Working Metal by Forging, Hammering or Die Forging (Excluding Rolling Mills); Machine-Tools (Including Presses, Slitting Lines and Cut-To-Length Lines) For Working Metal by Bending, Folding, Straightening, Flattening, Shearing, Punching, Notching or Nibbling (Excluding Draw-Benches); Presses for Working Metal or Metal Carbides, Not Specified Above",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "353",
+  "description" : "8463",
+  "cgst" : "Other machine-tools for working metal, or cermets, without removing material",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "354",
+  "description" : "8464",
+  "cgst" : "Machine-tools for working stone, ceramics, concrete, asbestos-cement or like mineral materials or for cold working glass",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "355",
+  "description" : "8465",
+  "cgst" : "Machine-tools (including machines for nailing, stapling, glueing or otherwise assembling) for working wood, cork, bone, hard rubber, hard plastics or similar hard materials",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "356",
+  "description" : "8466",
+  "cgst" : "Parts and accessories suitable for use solely or principally with the machines of headings 8456 to 8465 including work or tool holders, self-opening dieheads, dividing heads and other special attachments for the machines; tool holders for any type of tool, for working in the hand",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "357",
+  "description" : "8467",
+  "cgst" : "Tools for working in the hand, pneumatic, hydraulic or with self-contained electric or non-electric motor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "358",
+  "description" : "8468",
+  "cgst" : "Machinery and apparatus for soldering, brazing or welding, whether or not capable of cutting, other than those of heading 8512.5; gas-operated surface tempering machines and appliances",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "359",
+  "description" : "8470",
+  "cgst" : "Calculating machines and pocket-size data recording, reproducing and displaying machines with calculating functions; accounting machines, postage-franking machines, ticket-issuing machines and similar machines, incorporating a calculating device; cash registers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "360",
+  "description" : "8471",
+  "cgst" : "Automatic data processing machines and units thereof; magnetic or optical readers, machines for transcribing data onto data media in coded form and machines for processing such data, not elsewhere specified or included",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "361",
+  "description" : "8472",
+  "cgst" : "Other office machines (for example, hectograph or stencil duplicating machines, addressing machines, automatic banknote dispensers, coin sorting machines, coin counting or wrapping machines, pencil sharpening machines, perforating or stapling machines) [other than Braille typewriters, electric or non- electric]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "362",
+  "description" : "8473",
+  "cgst" : "Parts and accessories (other than covers, carrying cases and the like) suitable for use solely or principally with machines of headings 8470 to 8472",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "363",
+  "description" : "8474",
+  "cgst" : "Machinery for sorting, screening, separating, washing, crushing, grinding, mixing or kneading earth, stone, ores or other mineral substances, in solid (including powder or paste) form; machinery for agglomerating, shaping or moulding solid mineral fuels, ceramic paste, unhardened cements, plastering materials or other mineral products in powder or paste form; machines for forming foundry moulds of sand",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "364",
+  "description" : "8475",
+  "cgst" : "Machines for assembling electric or electronic lamps, tubes or valves or flashbulbs, in glass envelopes; machines for manufacturing or hot working glass or glassware",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "364A",
+  "description" : "8476",
+  "cgst" : "Automatic goods-vending machines (for example, postage stamps, cigarette, food or beverage machines), including money changing machines",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "365",
+  "description" : "8477",
+  "cgst" : "Machinery for working rubber or plastics or for the manufacture of products from these materials, not specified or included elsewhere in this Chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "365A",
+  "description" : "8478",
+  "cgst" : "Machinery for preparing or making up tobacco, not specified or included elsewhere in this chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "366",
+  "description" : "8479",
+  "cgst" : "Machines and mechanical appliances having individual functions, not specified or included elsewhere in this Chapter [other than Composting Machines]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "367",
+  "description" : "8480",
+  "cgst" : "Moulding boxes for metal foundry; mould bases; moulding patterns; moulds for metal (other than ingot moulds), metal carbides, glass, mineral materials, rubber or plastics",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "368",
+  "description" : "8481",
+  "cgst" : "Taps, cocks, valves and similar appliances for pipes, boiler shells, tanks, vats or the like, including pressure-reducing valves and thermostatically controlled valves",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "369",
+  "description" : "8482",
+  "cgst" : "Ball bearing, Roller Bearings",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "369A",
+  "description" : "8483",
+  "cgst" : "Transmission shafts (including cam shafts and crank shafts) and cranks; bearing housings and plain shaft bearings; gears and gearing; ball or roller screws; gear boxes and other speed changers, including torque converters; flywheels and pulleys, including pulley blocks; clutches and shaft couplings (including universal joints)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "369B",
+  "description" : "8484",
+  "cgst" : "Gaskets and similar joints of metal sheeting combined with other material or of two or more layers of metal; sets or assortments of gaskets and similar joints, dissimilar in composition, put up in pouches, envelopes or similar packings; mechanical seals",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "369C",
+  "description" : "8485",
+  "cgst" : "Machines for Additive Manufacturing",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "370",
+  "description" : "8486",
+  "cgst" : "Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays; machines and apparatus specified in Note 9 (C) to this Chapter; parts and accessories",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "371",
+  "description" : "8487",
+  "cgst" : "Machinery parts, not containing electrical connectors, insulators, coils, contacts or other electrical features not specified or included elsewhere in this chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "371A",
+  "description" : "84 or 85",
+  "cgst" : "E-waste Explanation.- For the purpose of this entry, E-waste means electrical and electronic equipment listed in Schedule I of the E-Waste (Management) Rules, 2016 (published in the Gazette of India vide G.S.R. 338 (E) dated the 23rd March, 2016), whole or in part if discarded as waste by the consumer or bulk consumer”;",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "372",
+  "description" : "8501",
+  "cgst" : "Electric motors and generators (excluding generating sets)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "373",
+  "description" : "8502",
+  "cgst" : "Electric generating sets and rotary converters",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "374",
+  "description" : "8503",
+  "cgst" : "Parts suitable for use solely or principally with the machines of heading 8501 or 8502",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "375",
+  "description" : "8504",
+  "cgst" : "Electrical transformers, static converters (for example, rectifiers) and inductors]426 [other than charger or charging station for Electrically operated vehicles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376",
+  "description" : "8505",
+  "cgst" : "Electro-magnets; permanent magnets and articles intended to become permanent magnets after magnetisation; electro- magnetic or permanent magnet chucks, clamps and similar holding devices; electro-magnetic couplings, clutches and brakes; electro-magnetic lifting heads",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376A",
+  "description" : "8506",
+  "cgst" : "Primary cells and primary batteries",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376AA",
+  "description" : "8507 60 00",
+  "cgst" : "Lithium-ion Batteries",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376AAA",
+  "description" : "8507",
+  "cgst" : "Lithium-ion accumulators (other than battery) including lithium-ion power bank",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376AB",
+  "description" : "8508",
+  "cgst" : "Vacuum cleaners",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376AC",
+  "description" : "8509",
+  "cgst" : "Electro-mechanical domestic appliances, with self-contained electric motor, other than vacuum cleaners of heading 8508",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376AD",
+  "description" : "8510",
+  "cgst" : "Shavers, hair clippers and hair-removing appliances, with self-contained electric motor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376B",
+  "description" : "8512",
+  "cgst" : "Electrical lighting or signalling equipment (excluding articles of heading 8539), windscreen wipers, defrosters and demisters, of a kind used for cycles or motor vehicles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "376C",
+  "description" : "8513",
+  "cgst" : "Portable electric lamps designed to function by their own source of energy (for example, dry batteries, accumulators, magnetos), other than lighting equipment of heading 8512",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "377",
+  "description" : "8514",
+  "cgst" : "Industrial or laboratory electric furnaces and ovens (including those functioning by induction or dielectric loss); other industrial or laboratory equipment for the heat treatment of materials by induction or dielectric loss",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "378",
+  "description" : "8515",
+  "cgst" : "Electric (including electrically heated gas), laser or other light or photo beam, ultrasonic, electron beam, magnetic pulse or plasma arc soldering, brazing or welding machines and apparatus, whether or not capable of cutting; electric machines and apparatus for hot spraying of metals or cermets",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "378A",
+  "description" : "8516",
+  "cgst" : "Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electro thermic hairdressing apparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric smoothing irons; other electro-thermic appliances of a kind used for domestic purposes; electric heating resistors, other than those of heading 8545",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "379",
+  "description" : "8517",
+  "cgst" : "All goods",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "380",
+  "description" : "8518",
+  "cgst" : "Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers; audio-frequency electric amplifiers; electric sound amplifier set",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "380A",
+  "description" : "8519",
+  "cgst" : "Sound recording or reproducing apparatus",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "381",
+  "description" : "8521",
+  "cgst" : "Video recording or reproducing apparatus, whether or not incorporating a video tuner",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "381A",
+  "description" : "8522",
+  "cgst" : "Parts and accessories suitable for use solely or principally with the apparatus of headings 8519 or 8521",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "382",
+  "description" : "8523",
+  "cgst" : "Discs, tapes, solid-state non-volatile storage devices, \"smart cards\" and other media for the recording of sound or of other phenomena, whether or not recorded, including matrices and masters for the production of discs, but excluding products of Chapter 37",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "382A",
+  "description" : "8524",
+  "cgst" : "Flat Panel Display Modules, Whether or Not Incorporating Touch-Sensitive Screens",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "383",
+  "description" : "8525 or 8806",
+  "cgst" : "Closed-circuit television (CCTV), transmission apparatus for radio- broadcasting or television, whether or not incorporating reception apparatus or sound recording or reproducing apparatus; television cameras, digital cameras and video camera recorders including goods in the form of unmanned aircraft falling under 8806 [other than two-way radio (Walkie talkie) used by defence, police and paramilitary forces, etc.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "383A",
+  "description" : "8526",
+  "cgst" : "Radar apparatus, radio navigational aid apparatus and radio remote control apparatus",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "383B",
+  "description" : "8527",
+  "cgst" : "Reception apparatus for radio- broadcasting, whether or not combined, in the same housing, with sound recording or reproducing apparatus or a clock",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "383C",
+  "description" : "8528",
+  "cgst" : "Television set (including LCD or LED television of screen size not exceeding [32 inches",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "384",
+  "description" : "8528",
+  "cgst" : "Computer monitors not exceeding 32 inches, Set top Box for Television (TV)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "384A",
+  "description" : "8529",
+  "cgst" : "Parts suitable for use solely or principally with the apparatus of headings 8525 to 8528",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "384B",
+  "description" : "8530",
+  "cgst" : "Electrical signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields (other than those of heading 8608)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "384C",
+  "description" : "8531",
+  "cgst" : "Electric sound or visual signalling apparatus (for example, bells, sirens, indicator panels, burglar or fire alarms), other than those of heading 8512 or 8530",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "385",
+  "description" : "8532",
+  "cgst" : "Electrical capacitors, fixed, variable or adjustable (pre-set)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "386",
+  "description" : "8533",
+  "cgst" : "Electrical resistors (including rheostats and potentiometers), other than heating resistors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "387",
+  "description" : "8534 00 00",
+  "cgst" : "Printed Circuits",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "388",
+  "description" : "8535",
+  "cgst" : "Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, fuses, lightning arresters, voltage limiters, surge suppressors, plugs and other connectors, junction boxes), for a voltage exceeding 1,000 volts",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "388A",
+  "description" : "8536",
+  "cgst" : "Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, relays, fuses, surge suppressors, plugs, sockets, lamp holders, and other connectors, junction boxes), for a voltage not exceeding 1,000 volts : connectors for 26 optical fibres, optical fibre bundles or cables",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "388B",
+  "description" : "8537",
+  "cgst" : "Boards, panels, consoles, desks, cabinets and other bases, equipped with two or more apparatus of heading 8535 or 8536, for electric control or the distribution of electricity, including those incorporating instruments or apparatus of chapter 90, and numerical control apparatus, other than switching apparatus of heading 8517",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "389",
+  "description" : "8538",
+  "cgst" : "Parts suitable for use solely or principally with the apparatus of heading 8535, 8536 or 8537",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "390",
+  "description" : "8539",
+  "cgst" : "Electrical Filament or discharge lamps including sealed beam lamp units and ultra-violet or infrared lamps; arc lamps",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "391",
+  "description" : "8540",
+  "cgst" : "Thermionic, cold cathode or photo-cathode valves and tubes (for example, vacuum or vapour or gas filled valves and tubes, mercury arc rectifying valves and tubes, cathode-ray tubes, television camera tubes)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "392",
+  "description" : "8541",
+  "cgst" : "Semiconductor Devices (for example, Diodes, Transistors, Semiconductor Based Transducers); Photosensitive Semiconductor devices; Light-Emitting Diodes (LED), whether or not assembled with other Light-Emitting Diodes (LED); Mounted Piezo-Electric crystals",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "393",
+  "description" : "8542",
+  "cgst" : "Electronic integrated circuits",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "394",
+  "description" : "8543",
+  "cgst" : "Electrical machines and apparatus, having individual functions, not specified or included elsewhere in this Chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "395",
+  "description" : "8544",
+  "cgst" : "Insulated (including enamelled or anodised) wire, cable (including co-axial cable) and other insulated electric conductors, whether or not fitted with connectors; optical fibre cables, made up of individually sheathed fibres, whether or not assembled with electric conductors or fitted with connectors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "396",
+  "description" : "8545",
+  "cgst" : "Carbon electrodes, carbon brushes, Lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "397.",
+  "description" : "8546",
+  "cgst" : "Electrical insulators of any material",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "397A",
+  "description" : "8547",
+  "cgst" : "Insulating fittings for electrical machines, appliances or equipment, being fittings wholly of insulating material apart from any minor components of metal (for example, threaded sockets) incorporated during moulding solely for the purposes of assembly, other than insulators of heading 8546; electrical conduit tubing and joints therefor, of base metal lined with insulating material",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398.",
+  "description" : "8548 or 8549",
+  "cgst" : "Waste and scrap of primary cells, primary batteries and electric accumulators; spent primary cells, spent primary batteries and spent electric accumulators; electrical parts of machinery or apparatus, not specified or included elsewhere in this Chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398A",
+  "description" : "8601",
+  "cgst" : "Rail locomotives powered from an external source of electricity or by electric accumulators.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398B",
+  "description" : "8602",
+  "cgst" : "Other rail locomotives; locomotive tenders; such as Diesel electric locomotives, Steam locomotives and tenders thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398C",
+  "description" : "8603",
+  "cgst" : "Self-propelled railway or tramway coaches, vans and trucks, other than those of heading8604.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398D",
+  "description" : "8604",
+  "cgst" : "Railway or tramway maintenance or service vehicles, whether or not self- propelled (for example, workshops, cranes, ballast tampers, track liners, testing coaches and track inspection vehicles)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398E",
+  "description" : "8605",
+  "cgst" : "Railway or tramway passenger coaches, not self-propelled; luggage vans, post office coaches and other special purpose railway or tramway coaches, not self- propelled (excluding those of heading 8604)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398F",
+  "description" : "8606",
+  "cgst" : "Railway or tramway goods vans and wagons, not self-propelled",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398G",
+  "description" : "8607",
+  "cgst" : "Parts of railway or tramway locomotives or rolling-stock; such as Bogies, bissel- bogies, axles and wheels, and parts thereof.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "398H",
+  "description" : "8608",
+  "cgst" : "Railway or tramway track fixtures and fittings; mechanical (including electro- mechanical) signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields; parts of the foregoing.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "399",
+  "description" : "8609",
+  "cgst" : "Containers (including containers for the transport of fluids) specially designed and equipped for carriage by one or more modes of transport [including refrigerated containers]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "399A",
+  "description" : "8702",
+  "cgst" : "Buses for use in public transport which exclusively run on Bio-fuels",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "400",
+  "description" : "8703",
+  "cgst" : "Following motor vehicles of length not exceeding 4000 mm, namely: - (a) Petrol, Liquefied petroleum gases (LPG) or compressed natural gas (CNG) driven vehicles of engine capacity not exceeding 1200cc; and (b) Diesel driven vehicles of engine capacity not exceeding 1500 cc for persons with orthopedic physical disability, subject to the condition that an officer not below the rank of Deputy Secretary to the Government of India in the Department of Heavy Industries certifies that the said goods shall be used by the persons with orthopedic physical disability in accordance with the guidelines issued by the said Department",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "401",
+  "description" : "8704",
+  "cgst" : "Refrigerated motor vehicles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "401A",
+  "description" : "8705",
+  "cgst" : "Special purpose motor vehicles, other than those principally designed for the transport of persons or goods (for example, breakdown lorries, crane lorries, fire fighting vehicles, concrete-mixer lorries, road sweeper lorries, spraying lorries, mobile workshops, mobile radiological unit)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "402",
+  "description" : "8708",
+  "cgst" : "Following parts of tractors namely: a. Rear Tractor wheel rim, b. tractor centre housing, c. tractor housing transmission, d. tractor support front axle",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "402A",
+  "description" : "8709",
+  "cgst" : "Works trucks, self-propelled, not fitted with lifting or handling equipment, of the type used in factories, warehouses, dock areas or airports for short distance transport of goods; tractors of the type used on railway station platforms; parts of the foregoing vehicles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "403",
+  "description" : "8715",
+  "cgst" : "Baby carriages and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "403A",
+  "description" : "8716",
+  "cgst" : "Trailers and semi-trailers; other vehicles, not mechanically propelled; parts thereof [other than Self-loading or self-unloading trailers for agricultural purposes, and Hand propelled vehicles (e.g. hand carts, rickshaws and the like); animal drawn vehicles]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "404",
+  "description" : "8801",
+  "cgst" : "Balloons and dirigibles, gliders and other non-powered aircraft",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "405",
+  "description" : "8804",
+  "cgst" : "Parachutes (including dirigible parachutes and paragliders) and rotochutes; parts thereof and accessories thereto and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "406",
+  "description" : "8805",
+  "cgst" : "Aircraft launching gear, deck arrestor or similar gear; ground flying trainers and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "406A",
+  "description" : "8807",
+  "cgst" : "Parts of goods of heading 8801”;",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "407",
+  "description" : "8908 00 00",
+  "cgst" : "Vessels and other floating structures for breaking up",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "408",
+  "description" : "9001",
+  "cgst" : "Optical fibres and optical fibre bundles; optical fibre cables other than those of heading 8544; sheets and plates of polarising material; prisms, mirrors and other optical elements, of any material, unmounted, other than such elements of glass not optically worked",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "409.",
+  "description" : "9002",
+  "cgst" : "Lenses, prisms, mirrors and other optical elements, of any material, mounted, being parts of or fittings for instruments or apparatus, other than such elements of glass not optically worked [other than intraocular lens]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "410.",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "411.",
+  "description" : "9004",
+  "cgst" : "Spectacles [other than corrective]; goggles including those for correcting vision",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411A",
+  "description" : "9005",
+  "cgst" : "Binoculars, monoculars, other optical telescopes, and 27 mountings therefor; other astronomical instruments and mountings therefor, but not including instruments for radio-astronomy",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411B",
+  "description" : "9006",
+  "cgst" : "Photographic (other than cinematographic) cameras; photographic flashlight apparatus and flashbulbs other than discharge lamps of heading 8539",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411C",
+  "description" : "9007",
+  "cgst" : "Cinematographic cameras and projectors, whether or not incorporating sound recording or reproducing apparatus",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411D",
+  "description" : "9008",
+  "cgst" : "Image projectors, other than cinematographic; photographic (other than cinematographic) enlargers and reducers",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411E",
+  "description" : "9010",
+  "cgst" : "Apparatus and equipment for photographic (including cinematographic) laboratories, not specified or included elsewhere in this Chapter; negatoscopes; projection screens",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411F",
+  "description" : "9011",
+  "cgst" : "Compound optical microscopes, including those for photomicrography cinephotomicrography or microprojection",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411G",
+  "description" : "9012",
+  "cgst" : "Microscopes other than optical microscopes; diffraction apparatus",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411H",
+  "description" : "9013",
+  "cgst" : "Lasers, other than Laser Diodes; other Optical Appliances and Instruments, not specified or included elsewhere in this Chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411I",
+  "description" : "9014",
+  "cgst" : "Direction finding compasses; other navigational instruments and appliances",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "411J",
+  "description" : "9015",
+  "cgst" : "Surveying (including photogrammetrical surveying), hydrographic, oceanographic, hydrological, meteorological or geophysical instruments and appliances, excluding compasses; rangefinders",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "412",
+  "description" : "9016",
+  "cgst" : "Balances of a sensitivity of 5 cg or better, with or without weights",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "413",
+  "description" : "9017",
+  "cgst" : "Drawing, marking-out or mathematical calculating instruments (for example, drafting machines, pantographs, protractors, drawing sets, slide rules, disc calculators); instruments for measuring length, for use in the hand (for example, measuring rods and tapes, micrometers, callipers), not specified or included elsewhere in this chapter",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "413A",
+  "description" : "9022",
+  "cgst" : "Apparatus based on the use of X-rays or of alpha, beta, gamma or other ionizing radiations [other than those for medical, surgical, dental or veterinary uses], including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, control panels and desks, screens, 28 examinations or treatment tables, chairs and the like",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "413B",
+  "description" : "9023",
+  "cgst" : "Instruments, apparatus and models, designed for demonstrational purposes (for example, in education or exhibitions), unsuitable for other uses",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "414",
+  "description" : "9024",
+  "cgst" : "Machines and appliances for testing the hardness, strength, compressibility, elasticity or other mechanical properties of materials (for example, metals, wood, textiles, paper, plastics)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "415",
+  "description" : "9025",
+  "cgst" : "Hydrometers and similar floating instruments, thermometers, pyrometers, barometers, hygrometers and psychrometers, recording or not, and any combination of these instruments",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "416",
+  "description" : "9026",
+  "cgst" : "Instruments and apparatus for measuring or checking the flow, level, pressure or other variables of liquids or gases (for example, flow meters, level gauges,manometers, heat meters), excluding instruments and apparatus of heading 9014, 9015, 9028 or 9032",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "417",
+  "description" : "9027",
+  "cgst" : "Instruments and apparatus for physical or chemical analysis (for example, polarimeters, refractometers, spectrometers, gas or smoke analysis apparatus); instruments and apparatus for measuring or checking viscosity, porosity, expansion, surface tension or the like; instruments and appratus for measuring or checking quantities of heat, sound or light (including exposure meters); microtomes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "418",
+  "description" : "9028",
+  "cgst" : "Gas, liquid or electricity supply or production meters, including calibrating meters therefor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "419",
+  "description" : "9029",
+  "cgst" : "Revolution counters, production counters, taximeters, mileometers, pedometers and the like; speed indicators and tachometers, other than those of heading 9014 or 9015; stroboscopes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "420",
+  "description" : "9030",
+  "cgst" : "Oscilloscopes, spectrum analysers and other instruments and apparatus for measuring or checking electrical quantities, excluding meters of heading 90.28; instruments and apparatus for measuring or detecting alpha, beta, gamma, X‑ray, cosmic or other ionising radiations",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "421",
+  "description" : "9031",
+  "cgst" : "Measuring or checking instruments, appliances and machines, not specified or included elsewhere in this Chapter; profile projectors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "422",
+  "description" : "9032",
+  "cgst" : "Automatic regulating or controlling instruments and apparatus",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "423",
+  "description" : "9033",
+  "cgst" : "Parts and accessories (not specified or included elsewhere in this Chapter) for machines, appliances, instruments or apparatus of Chapter 90",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "423A",
+  "description" : "9101",
+  "cgst" : "Wrist-watches, pocket-watches and other watches, including stop-watches, with case of precious metal or of metal clad with precious metal",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "423B",
+  "description" : "9102",
+  "cgst" : "Wrist-watches, pocket-watches and other watches, including stop watches, other than those of heading 9101",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "424",
+  "description" : "9103",
+  "cgst" : "Clocks with watch movements, excluding clocks of heading 9104",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "424A",
+  "description" : "9104",
+  "cgst" : "Instrument panel clocks and clocks of a similar type for vehicles, aircraft, spacecraft or vessels",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "425",
+  "description" : "9105",
+  "cgst" : "Other clocks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "425A",
+  "description" : "9106",
+  "cgst" : "Time of day recording apparatus and apparatus for measuring, recording or otherwise indicating intervals of time, with clock or watch movement or with synchronous motor (for example, time- registers, time-recorders)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "425B",
+  "description" : "9107",
+  "cgst" : "Time switches with clock or watch movement or with synchronous motor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "425C",
+  "description" : "9108",
+  "cgst" : "Watch movements, complete and assembled",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "426",
+  "description" : "9109",
+  "cgst" : "Clock movements, complete and assembled",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "427",
+  "description" : "9114",
+  "cgst" : "Other clock or watch parts",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "428",
+  "description" : "9110",
+  "cgst" : "Complete watch or clock movements, unassembled or partly assembled (movement sets); incomplete watch or clock movements, assembled; rough watch or clock movements",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "428A",
+  "description" : "9111",
+  "cgst" : "Watch cases and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429",
+  "description" : "9112",
+  "cgst" : "Clock cases and cases of a similar type for other goods of this chapter, and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429A",
+  "description" : "9113",
+  "cgst" : "Watch straps, watch bands and watch bracelets, and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429B",
+  "description" : "9201",
+  "cgst" : "Pianos, including automatic pianos; harpsi- chords and other keyboard stringed instruments",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429C",
+  "description" : "9202",
+  "cgst" : "Other string musical instruments (for example, guitars, violins, harps)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429D",
+  "description" : "9205",
+  "cgst" : "Wind musical instruments (for example, keyboard pipe organs, accordions, clarinets, trumpets, bagpipes), other than fairground organs and mechanical street organs",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429E",
+  "description" : "9206 00 00",
+  "cgst" : "Percussion musical instruments (for example, drums, xylophones, cymbols, castanets, maracas)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429F",
+  "description" : "9207",
+  "cgst" : "Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429G",
+  "description" : "9208",
+  "cgst" : "Musical boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this chapter; decoy calls of all kinds; whistles, call horns and other mouth-blown sound signalling instruments",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "429H",
+  "description" : "9209",
+  "cgst" : "Parts (for example, mechanisms for musical boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning forks and pitch pipes of all kinds",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "430",
+  "description" : "9301",
+  "cgst" : "Military weapons other than revolvers, pistols",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "431",
+  "description" : "9303",
+  "cgst" : "Other firearms and similar devices which operate by the firing of an explosive charge (for example, sporting shotguns and rifles, muzzle-loading firearms, very pistols and other devices designed to project only signal flares, pistols and revolvers for firing blank ammunition, captive-bolt humane killers, line-throwing guns)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "432",
+  "description" : "9304",
+  "cgst" : "Other arms (for example, spring, air or gas guns and pistols, truncheons), excluding those of heading 9307",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "433",
+  "description" : "9305",
+  "cgst" : "Parts and accessories of articles of headings 9301 to 9304",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "434",
+  "description" : "9306",
+  "cgst" : "Bombs, grenades, torpedoes, mines, missiles, and similar munitions of war and parts thereof; cartridges and other ammunition and projectiles and parts thereof, including shot and cartridge wads",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "435",
+  "description" : "9307",
+  "cgst" : "Swords, cut lasses, bayonets, lances and similar arms and parts thereof and scabbards and sheaths therefor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "435A",
+  "description" : "9401 [other than 9401 10 00]",
+  "cgst" : "Seats (other than those of heading 9402), whether or not convertible into beds, and parts thereof [other than seats of a kind used for aircraft]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "436",
+  "description" : "9402",
+  "cgst" : "Medical, surgical, dental or veterinary furniture (for example, operating tables, examination tables, hospital beds with mechanical fittings, dentists' chairs); barbers' chairs and similar chairs, having rotating as well as both reclining and elevating movements; parts of the foregoing articles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "437",
+  "description" : "9403",
+  "cgst" : "Other furniture [other than furniture wholly made of bamboo, cane or rattan] and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "438",
+  "description" : "9404",
+  "cgst" : "Mattress supports; articles of bedding and similar furnishing (for example, mattresses, quilts, eiderdowns, cushions, pouffes and pillows) fitted with springs or stuffed or internally fitted with any material or of cellular rubber or plastics, whether or not covered [other than coir products (except coir mattresses), products wholly made of quilted textile materials and cotton quilts",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "438A",
+  "description" : "9405",
+  "cgst" : "Luminaires and lighting fittings including searchlights and spotlights and parts thereof, not elsewhere specified or included; illuminated signs, illuminated nameplates and the like, having a permanently fixed light source, and parts thereof not elsewhere specified or included [other than kerosene pressure lantern and parts thereof including gas mantles; hurricane lanterns, kerosene lamp, petromax, glass chimney, and parts thereof.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "439",
+  "description" : "9406",
+  "cgst" : "Prefabricated buildings",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "440",
+  "description" : "9503",
+  "cgst" : "Electronic Toys like tricycles, scooters, pedal cars etc. (including parts and accessories thereof)",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "440A",
+  "description" : "9504",
+  "cgst" : "Video game consoles and machines, articles of funfair, table or parlour games, including pintables, billiards, special tables for casino games and automatic bowling alley equipment [other than playing cards, ganjifa card, chess board, carom board and other board games of 9504 90 90 like ludo, etc.]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "440B",
+  "description" : "9505",
+  "cgst" : "Festive, carnival or other entertainment articles, including conjuring tricks and novelty jokes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "441",
+  "description" : "9506",
+  "cgst" : "Articles and equipment for general physical exercise, gymnastics, athletics, swimming pools and padding pools other than sports goods",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "441A",
+  "description" : "9508",
+  "cgst" : "Travelling Circuses and Travelling Menageries; Amusement Park Rides and Water Part Amusements; Fairground Amusements, including Shooting Galleries; Travelling Theatres",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "441B",
+  "description" : "9602",
+  "cgst" : "Worked vegetable or mineral carving material and articles of these materials moulded or carved articles of wax, of stearin, of natural gums or natural resins or of modelling pastes, and other moulded or carved articles, not elsewhere specified or included; worked, unhardened gelatin (except gelatin of heading 3503) and articles of unhardened gelatin",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "442",
+  "description" : "9606 21 00, 9606 22 00, 9606 29, 9606 30",
+  "cgst" : "Buttons, of plastics not covered with the textile material, of base metals, buttons of coconut shell, button blanks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "443",
+  "description" : "9603 [other than 9603 10 00]",
+  "cgst" : "Brushes (including brushes constituting parts of machines, appliances or vehicles), hand operated mechanical floor sweepers, not motorised, mops and feather dusters; prepared knots and tufts for broom or brush making; paint pads and rollers; squeegees (other than roller squeegees) [other than brooms and brushes, consisting of twigs or other vegetable materials bound together, with or without handles]",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "444",
+  "description" : "9604 00 00",
+  "cgst" : "Hand sieves and hand riddles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "445",
+  "description" : "9605",
+  "cgst" : "Travel sets for personal toilet, sewing or shoe or clothes cleaning",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "446",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "447",
+  "description" : "9608",
+  "cgst" : "Ball point pens; felt tipped and other porous-tipped pens and markers; fountain pens; stylograph pens and other pens; duplicating stylos; pen holders, pencil holders and similar holders; parts (including caps and clips) of the foregoing articles, other than those of heading 9609",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "448",
+  "description" : "9610 00 00",
+  "cgst" : "Boards, with writing or drawing surface, whether or not framed",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "448A",
+  "description" : "9611",
+  "cgst" : "Date, sealing or numbering stamps, and the like (including devices for printing or embossing labels), designed for operating in the hand; hand-operated composing sticks and hand printing sets incorporating such composing sticks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "449",
+  "description" : "9612",
+  "cgst" : "Typewriter or similar ribbons, inked or otherwise prepared for giving impressions, whether or not on spools or in cartridges; ink-pads, whether or not inked, with or without boxes",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "449A",
+  "description" : "9613",
+  "cgst" : "Cigarette lighters and other lighters, whether or not mechanical or electrical, and parts thereof other than flints or wicks",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "449AA",
+  "description" : "9616",
+  "cgst" : "Scent sprays and similar toilet sprays, and mounts and heads therefor; powder-puffs and pads for the application of cosmetics or toilet preparations",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "449B",
+  "description" : "9617",
+  "cgst" : "Vacuum flasks and other vacuum vessels, Complete; parts thereof other than glass inners",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "449C",
+  "description" : "9618",
+  "cgst" : "Tailors' dummies and other lay figures; automata and other animated displays, used for shop window dressing",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "450",
+  "description" : "9620 00 00",
+  "cgst" : "Monopods, bipods, tripods and similar articles",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "451",
+  "description" : "9801",
+  "cgst" : "All items of machinery including prime movers, instruments, apparatus and appliances, control gear and transmission equipment, auxiliary equipment (including those required for research and development purposes, testing and quality control), as well as all components (whether finished or not) or raw materials for the manufacture of the aforesaid items and their components, required for the initial setting up of a unit, or the substantial expansion of an existing unit, of a specified: (1) industrial plant, (2) irrigation project, (3) power project, (4) mining project, (5) project for the exploration for oil or other minerals, and (6) such other projects as the Central Government may, having regard to the economic development of the country notify in the Official Gazette in this behalf; and spare parts, other raw materials (including semi-finished materials of consumable stores) not exceeding 10% of the value of the goods specified above, provided that such spare parts, raw materials or consumable stores are essential for the maintenance of the plant or project mentioned in (1) to (6) above.",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452.",
+  "description" : "9802",
+  "cgst" : "Laboratory chemicals",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452A",
+  "description" : "4011 70 00",
+  "cgst" : "Tyre for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452B",
+  "description" : "4013 90 49",
+  "cgst" : "Tube for tractor tyres",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452C",
+  "description" : "8408 20 20",
+  "cgst" : "Agricultural Diesel Engine of cylinder capacity exceeding 250 cc for Tractor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452D",
+  "description" : "8413 81 90",
+  "cgst" : "Hydraulic Pumps for Tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452E",
+  "description" : "8708 10 10",
+  "cgst" : "Bumpers and parts thereof for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452F",
+  "description" : "8708 30 00",
+  "cgst" : "Brakes assembly and its parts thereof for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452G",
+  "description" : "8708 40 00",
+  "cgst" : "Gear boxes and parts thereof for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452H",
+  "description" : "8708 50 00",
+  "cgst" : "Transaxles and its parts thereof for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452I",
+  "description" : "8708 70 00",
+  "cgst" : "Road wheels and parts and accessories thereof for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452J",
+  "description" : "8708 91 00",
+  "cgst" : "(i) Radiator assembly for tractors and parts thereof (ii) Cooling system for tractor engine and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452K",
+  "description" : "8708 92 00",
+  "cgst" : "Silencer assembly for tractors and parts thereof",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452L",
+  "description" : "8708 93 00",
+  "cgst" : "Clutch assembly and its parts thereof for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452M",
+  "description" : "8708 94 00",
+  "cgst" : "Steering wheels and its parts thereof for tractor",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452N",
+  "description" : "8708 99 00",
+  "cgst" : "Hydraulic and its parts thereof for tractors",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452O",
+  "description" : "8708 99 00",
+  "cgst" : "Fender, Hood, wrapper, Grill, Side Panel, Extension Plates, Fuel Tank and parts thereof for tractors”",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452P",
+  "description" : "Any Chapter",
+  "cgst" : "Permanent transfer of Intellectual Property (IP) right",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "452Q",
+  "description" : "Any Chapter",
+  "cgst" : "Supply of any goods other than capital goods and cement falling under chapter heading 2523 in the first schedule to the Customs Tariff Act, 1975 (51 of 1975), by an unregistered person to a promoter for construction of the project on which tax is payable by the promoter as recipient of goods under sub- section 4 of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017), as prescribed in notification No. 07 / 2019- Central Tax (Rate), dated 29th March, 2019, published in Gazette of India vide G.S.R. No. _, dated 29th March, 2019 Explanation. For the purpose of this entry,– (i) the term “promoter” shall have the same meaning as assigned to it in in clause (zk) of section 2 of the Real Estate (Regulation and Development) Act, 2016 (16 of 2016). (ii) “project” shall mean a Real Estate Project (REP) or a Residential Real Estate Project (RREP). (iii) the term “Real Estate Project (REP)” shall have the same meaning as assigned to it in in clause (zn) of section 2 of the Real Estate (Regulation and Development) Act, 2016 (16 of 2016). (iv) “Residential Real Estate Project (RREP)” shall mean a REP in which the carpet area of the commercial apartments is not more than 15 per cent. of the total carpet area of all the apartments in the REP. (v) This entry is to be taken to apply to all goods which satisfy the conditions prescribed herein, even though they may be covered by a more specific chapter/ heading/ sub heading or tariff item elsewhere in this notification",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "453",
+  "description" : "Any Chapter",
+  "cgst" : "Goods which are not specified in Schedule I, II, IV, V or VI",
+  "sgst" : "9%",
+  "igst" : "9%"
+}, {
+  "hsn" : "15A",
+  "description" : "2404 11 00",
+  "cgst" : "Products containing tobacco or reconstituted tobacco and intended for inhalation without combustion",
+  "sgst" : "14%",
+  "igst" : "14%"
+}, {
+  "hsn" : "15B",
+  "description" : "2404 19 00",
+  "cgst" : "Products containing tobacco or nicotine substitutes and intended for inhalation without combustion",
+  "sgst" : "14%",
+  "igst" : "14%"
+}, {
+  "hsn" : "26*",
+  "description" : "7113 11 10",
+  "cgst" : "Silver filigree work",
+  "sgst" : "1.5%",
+  "igst" : "1.5%"
+}, {
+  "hsn" : "27*",
+  "description" : "7117",
+  "cgst" : "Handmade imitation jewellery (including natural seeds, beads jewelry, cardamom garland)",
+  "sgst" : "1.5%",
+  "igst" : "1.5%"
+}, {
+  "hsn" : "2A",
+  "description" : "",
+  "cgst" : "[Omitted]",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "30B",
+  "description" : "0504",
+  "cgst" : "All goods [other than fresh or chilled] other than pre-packaged and labelled.",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "43A",
+  "description" : "0710",
+  "cgst" : "Vegetables (uncooked or cooked by steaming or boiling in water), frozen",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "43B",
+  "description" : "0711",
+  "cgst" : "Vegetables provisionally preserved, but unsuitable in that state for immediate consumption",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "87A",
+  "description" : "1210 10 00",
+  "cgst" : "Hop cones, neither ground nor powdered nor in the form of pellets",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "93A",
+  "description" : "1404 90 60",
+  "cgst" : "Coconut shell, unworked",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "93B",
+  "description" : "1404 90 90",
+  "cgst" : "Vegetable materials, for manufacture of jhadoo or broom sticks",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "97A",
+  "description" : "2009 89 90",
+  "cgst" : "Tender coconut water other than pre-packaged and labelled.",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "102B",
+  "description" : "2306",
+  "cgst" : "Cotton seed oil cake",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "102C",
+  "description" : "2302,2309",
+  "cgst" : "Husk of pulses including Chilka, Concentrates including chuni or churi, Khanda”.",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "[103A",
+  "description" : "26",
+  "cgst" : "Uranium Ore concentrate",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "114A",
+  "description" : "44 or 68",
+  "cgst" : "Deities made of stone, marble or wood",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "114B",
+  "description" : "46",
+  "cgst" : "Khali Dona; Goods made of sal leaves, siali leaves, sisal leaves, sabai grass, including sabai grass rope",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "114C",
+  "description" : "46",
+  "cgst" : "Plates and cups made up of all kinds of leaves/ flowers/bark",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "122A",
+  "description" : "4907",
+  "cgst" : "Duty Credit Scrips",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "130A",
+  "description" : "50 to 55",
+  "cgst" : "Khadi fabric, sold through Khadi and Village Industries Commission(KVIC) and KVIC certified institutions / outlets",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "135A",
+  "description" : "69",
+  "cgst" : "Idols made of clay",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "136A",
+  "description" : "7117",
+  "cgst" : "Bangles of lac/shellac",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "146A",
+  "description" : "96190010 or 96190020",
+  "cgst" : "Sanitary towels (pads) or sanitary napkins; tampons",
+  "sgst" : "0",
+  "igst" : "0"
+}, {
+  "hsn" : "4A",
+  "description" : "2202 99 90",
+  "cgst" : "Caffeinated Beverages",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "4B",
+  "description" : "2202",
+  "cgst" : "Carbonated Beverages of Fruit Drink or Carbonated Beverages with Fruit Juice.",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "36A",
+  "description" : "2403 99 90",
+  "cgst" : "All goods, other than pan masala containing tobacco 'gutkha', bearing a brand name",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "36B",
+  "description" : "2403 99 90",
+  "cgst" : "All goods, other than pan masala containing tobacco 'gutkha', not bearing a brand name",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "42A",
+  "description" : "87",
+  "cgst" : "All old and used motor vehicles Explanation: Nothing contained in this entry shall apply if the supplier of such goods has availed input tax credit as defined in clause (63) of section 2 of the Central Goods and Services Tax Act, 2017, CENVAT credit as defined in CENVAT Credit Rules, 2004, or the input tax credit of Value Added Tax or any other taxes paid on such vehicles",
+  "sgst" : "",
+  "igst" : ""
+}, {
+  "hsn" : "42B",
+  "description" : "87",
+  "cgst" : "Fuel Cell Motor Vehicles",
+  "sgst" : "",
+  "igst" : ""
+} ]

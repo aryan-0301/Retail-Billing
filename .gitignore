@@ -1,0 +1,67 @@
+# Environment Files
+.env
+.env.local
+.env.production
+.env.*.local
+backend-prod.env
+**/.env
+**/.env.local
+**/.env.production
+**/application-local.properties
+**/application-secret.properties
+
+# Keep .env.example files (safe to commit)
+!.env.example
+!**/.env.example
+
+# Backend
+BackEnd/target/
+BackEnd/.mvn/
+BackEnd/clear_aadhaar*.sql
+BackEnd/clear_kyc*.sql
+
+# Frontend
+FrontEnd/node_modules/
+FrontEnd/.expo/
+FrontEnd/dist/
+FrontEnd/web-build/
+
+# Admin Panel
+Admin-Panel/node_modules/
+Admin-Panel/dist/
+
+# AI
+ai/__pycache__/
+ai/*.pyc
+ai/.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation - Ignore all .md files except listed below
+*.md
+!NGINX_AUDIO_CONFIG.md
+!AI_DEPLOYMENT.md
+!USER_MANUAL_EN.md
+!USER_MANUAL_HI.md
+!USER_MANUAL_MR.md
+
+# Agent / skills - do not track
+AGENT.md
+SKILLS_AND_AGENT_GUIDE.md
+.cursor/skills/
+
+verify_migration.sql
