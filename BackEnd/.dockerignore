@@ -1,0 +1,15 @@
+target/
+.git/
+.gitignore
+*.md
+*.txt
+.env.example
+.env.local
+docker-compose.yml
+output/
+server_log.txt
+server_log_utf8.txt
+package-lock.json
+.mvn/
+mvnw
+mvnw.cmd

@@ -1,0 +1,242 @@
+# =============================================
+# Retail Billing System - Docker Compose
+# =============================================
+# Usage:
+#   docker compose build              (build all images)
+#   docker compose up -d              (start in background)
+#   docker compose down               (stop all)
+#   docker compose logs -f backend    (follow logs)
+# =============================================
+
+services:
+
+  # =============================================
+  # Eureka Server - Service Discovery
+  # =============================================
+  eureka-server:
+    build:
+      context: ./eureka-server
+      dockerfile: Dockerfile
+    container_name: eureka-server
+    ports:
+      - "${EUREKA_SERVER_PORT}:8761"
+    environment:
+      - SERVER_PORT=8761
+      - APP_NAME=${EUREKA_APP_NAME}
+      - EUREKA_REGISTER_WITH_EUREKA=${EUREKA_REGISTER_WITH_EUREKA}
+      - EUREKA_FETCH_REGISTRY=${EUREKA_FETCH_REGISTRY}
+      - SERVICE_REGISTRY_AUTO_REGISTRATION=${EUREKA_SERVICE_REGISTRY_AUTO_REGISTRATION}
+      - LOG_LEVEL_EUREKA=${EUREKA_LOG_LEVEL_EUREKA}
+      - LOG_LEVEL_DISCOVERY=${EUREKA_LOG_LEVEL_DISCOVERY}
+      - EUREKA_SERVICE_URL=${EUREKA_SERVICE_URL}
+      - EUREKA_PREFER_IP_ADDRESS=${EUREKA_PREFER_IP_ADDRESS}
+      - FEIGN_HYSTRIX_ENABLED=${EUREKA_FEIGN_HYSTRIX_ENABLED}
+      - FEIGN_CONNECT_TIMEOUT=${EUREKA_FEIGN_CONNECT_TIMEOUT}
+      - FEIGN_READ_TIMEOUT=${EUREKA_FEIGN_READ_TIMEOUT}
+      - LOG_LEVEL_WALLET_CLIENT=${EUREKA_LOG_LEVEL_WALLET_CLIENT}
+      - FEIGN_LOGGER_LEVEL=${EUREKA_FEIGN_LOGGER_LEVEL}
+      - SLEUTH_ASYNC_ENABLED=${EUREKA_SLEUTH_ASYNC_ENABLED}
+      - HYSTRIX_SHARE_SECURITY_CONTEXT=${EUREKA_HYSTRIX_SHARE_SECURITY_CONTEXT}
+    networks:
+      - retail-network
+    restart: unless-stopped
+
+  # =============================================
+  # Main Backend - Core API
+  # =============================================
+  backend:
+    build:
+      context: ./BackEnd
+      dockerfile: Dockerfile
+    container_name: retail-backend
+    ports:
+      - "${BACKEND_SERVER_PORT}:9090"
+    environment:
+      - SPRING_PROFILES_ACTIVE=${SPRING_PROFILES_ACTIVE}
+      - SERVER_PORT=9090
+      - SSL_ENABLED=${BACKEND_SSL_ENABLED}
+      - DB_URL=${BACKEND_DB_URL}
+      - DB_USERNAME=${BACKEND_DB_USERNAME}
+      - DB_PASSWORD=${BACKEND_DB_PASSWORD}
+      - DB_DRIVER=${BACKEND_DB_DRIVER}
+      - DB_POOL_MAX_SIZE=${BACKEND_DB_POOL_MAX_SIZE}
+      - DB_POOL_MIN_IDLE=${BACKEND_DB_POOL_MIN_IDLE}
+      - DB_POOL_IDLE_TIMEOUT=${BACKEND_DB_POOL_IDLE_TIMEOUT}
+      - DB_POOL_MAX_LIFETIME=${BACKEND_DB_POOL_MAX_LIFETIME}
+      - DB_POOL_KEEPALIVE_TIME=${BACKEND_DB_POOL_KEEPALIVE_TIME}
+      - DB_POOL_CONNECTION_TIMEOUT=${BACKEND_DB_POOL_CONNECTION_TIMEOUT}
+      - JPA_DDL_AUTO=${BACKEND_JPA_DDL_AUTO}
+      - JPA_SHOW_SQL=${BACKEND_JPA_SHOW_SQL}
+      - JPA_FORMAT_SQL=${BACKEND_JPA_FORMAT_SQL}
+      - JPA_USE_SQL_COMMENTS=${BACKEND_JPA_USE_SQL_COMMENTS}
+      - FLYWAY_ENABLED=${BACKEND_FLYWAY_ENABLED}
+      - FLYWAY_LOCATIONS=${BACKEND_FLYWAY_LOCATIONS}
+      - FLYWAY_BASELINE_ON_MIGRATE=${BACKEND_FLYWAY_BASELINE_ON_MIGRATE}
+      - FLYWAY_ENCODING=${BACKEND_FLYWAY_ENCODING}
+      - FLYWAY_BASELINE_VERSION=${BACKEND_FLYWAY_BASELINE_VERSION}
+      - JWT_SECRET=${BACKEND_JWT_SECRET}
+      - JWT_EXPIRATION=${BACKEND_JWT_EXPIRATION}
+      - LOG_LEVEL_SPRING=${BACKEND_LOG_LEVEL_SPRING}
+      - LOG_LEVEL_APP=${BACKEND_LOG_LEVEL_APP}
+      - SECURITY_USER_NAME=${BACKEND_SECURITY_USER_NAME}
+      - SECURITY_USER_PASSWORD=${BACKEND_SECURITY_USER_PASSWORD}
+      - EUREKA_SERVICE_URL=${BACKEND_EUREKA_SERVICE_URL}
+      - EUREKA_REGISTER_WITH_EUREKA=${BACKEND_EUREKA_REGISTER_WITH_EUREKA}
+      - EUREKA_FETCH_REGISTRY=${BACKEND_EUREKA_FETCH_REGISTRY}
+      - EUREKA_PREFER_IP_ADDRESS=${BACKEND_EUREKA_PREFER_IP_ADDRESS}
+      - MAIL_HOST=${BACKEND_MAIL_HOST}
+      - MAIL_PORT=${BACKEND_MAIL_PORT}
+      - MAIL_USERNAME=${BACKEND_MAIL_USERNAME}
+      - MAIL_PASSWORD=${BACKEND_MAIL_PASSWORD}
+      - MAIL_SMTP_AUTH=${BACKEND_MAIL_SMTP_AUTH}
+      - MAIL_SMTP_STARTTLS_ENABLE=${BACKEND_MAIL_SMTP_STARTTLS_ENABLE}
+      - MAIL_SMTP_STARTTLS_REQUIRED=${BACKEND_MAIL_SMTP_STARTTLS_REQUIRED}
+      - MAIL_SMTP_CONNECTION_TIMEOUT=${BACKEND_MAIL_SMTP_CONNECTION_TIMEOUT}
+      - MAIL_SMTP_TIMEOUT=${BACKEND_MAIL_SMTP_TIMEOUT}
+      - MAIL_SMTP_WRITE_TIMEOUT=${BACKEND_MAIL_SMTP_WRITE_TIMEOUT}
+      - MAIL_DEBUG=${BACKEND_MAIL_DEBUG}
+      - APP_FRONTEND_BASE_URL=${BACKEND_APP_FRONTEND_BASE_URL}
+      - APP_COMMISSION_RATE=${BACKEND_APP_COMMISSION_RATE}
+      - APP_EMAIL_RATE_LIMIT_HOURLY=${BACKEND_APP_EMAIL_RATE_LIMIT_HOURLY}
+      - APP_EMAIL_RATE_LIMIT_DAILY=${BACKEND_APP_EMAIL_RATE_LIMIT_DAILY}
+      - QUICKKYC_API_URL=${BACKEND_QUICKKYC_API_URL}
+      - QUICKKYC_API_KEY=${BACKEND_QUICKKYC_API_KEY}
+      - WALLET_SERVICE_URL=${BACKEND_WALLET_SERVICE_URL}
+      - WALLET_SERVICE_SERVERS=${BACKEND_WALLET_SERVICE_SERVERS}
+      - UDAAN_API_BASE_URL=${BACKEND_UDAAN_API_BASE_URL}
+      - UDAAN_API_KEY=${BACKEND_UDAAN_API_KEY}
+      - FEIGN_CONNECT_TIMEOUT=${BACKEND_FEIGN_CONNECT_TIMEOUT}
+      - FEIGN_READ_TIMEOUT=${BACKEND_FEIGN_READ_TIMEOUT}
+    depends_on:
+      eureka-server:
+        condition: service_healthy
+    networks:
+      - retail-network
+    restart: unless-stopped
+
+  # =============================================
+  # Wallet Service - Payments & Wallet API
+  # =============================================
+  wallet-service:
+    build:
+      context: ./wallet-service
+      dockerfile: Dockerfile
+    container_name: wallet-service
+    ports:
+      - "${WALLET_SERVER_PORT}:8082"
+    environment:
+      - SERVER_PORT=8082
+      - SSL_ENABLED=${WALLET_SSL_ENABLED}
+      - DB_URL=${WALLET_DB_URL}
+      - DB_USERNAME=${WALLET_DB_USERNAME}
+      - DB_PASSWORD=${WALLET_DB_PASSWORD}
+      - DB_DRIVER=${WALLET_DB_DRIVER}
+      - HIKARI_MAX_POOL_SIZE=${WALLET_HIKARI_MAX_POOL_SIZE}
+      - HIKARI_MIN_IDLE=${WALLET_HIKARI_MIN_IDLE}
+      - HIKARI_IDLE_TIMEOUT=${WALLET_HIKARI_IDLE_TIMEOUT}
+      - HIKARI_MAX_LIFETIME=${WALLET_HIKARI_MAX_LIFETIME}
+      - HIKARI_KEEPALIVE_TIME=${WALLET_HIKARI_KEEPALIVE_TIME}
+      - HIKARI_CONNECTION_TIMEOUT=${WALLET_HIKARI_CONNECTION_TIMEOUT}
+      - JPA_DDL_AUTO=${WALLET_JPA_DDL_AUTO}
+      - JPA_SHOW_SQL=${WALLET_JPA_SHOW_SQL}
+      - HIBERNATE_DIALECT=${WALLET_HIBERNATE_DIALECT}
+      - FLYWAY_ENABLED=${WALLET_FLYWAY_ENABLED}
+      - FLYWAY_LOCATIONS=${WALLET_FLYWAY_LOCATIONS}
+      - FLYWAY_BASELINE_ON_MIGRATE=${WALLET_FLYWAY_BASELINE_ON_MIGRATE}
+      - FLYWAY_BASELINE_VERSION=${WALLET_FLYWAY_BASELINE_VERSION}
+      - FLYWAY_ENCODING=${WALLET_FLYWAY_ENCODING}
+      - FLYWAY_VALIDATE_ON_MIGRATE=${WALLET_FLYWAY_VALIDATE_ON_MIGRATE}
+      - JWT_SECRET=${WALLET_JWT_SECRET}
+      - JWT_EXPIRATION=${WALLET_JWT_EXPIRATION}
+      - LOG_LEVEL_SPRING=${WALLET_LOG_LEVEL_SPRING}
+      - LOG_LEVEL_APP=${WALLET_LOG_LEVEL_APP}
+      - SECURITY_USER_NAME=${WALLET_SECURITY_USER_NAME}
+      - SECURITY_USER_PASSWORD=${WALLET_SECURITY_USER_PASSWORD}
+      - MAIL_HOST=${WALLET_MAIL_HOST}
+      - MAIL_PORT=${WALLET_MAIL_PORT}
+      - MAIL_USERNAME=${WALLET_MAIL_USERNAME}
+      - MAIL_PASSWORD=${WALLET_MAIL_PASSWORD}
+      - MAIL_SMTP_AUTH=${WALLET_MAIL_SMTP_AUTH}
+      - MAIL_SMTP_STARTTLS_ENABLE=${WALLET_MAIL_SMTP_STARTTLS_ENABLE}
+      - MAIL_SMTP_STARTTLS_REQUIRED=${WALLET_MAIL_SMTP_STARTTLS_REQUIRED}
+      - MAIL_SMTP_CONNECTION_TIMEOUT=${WALLET_MAIL_SMTP_CONNECTION_TIMEOUT}
+      - MAIL_SMTP_TIMEOUT=${WALLET_MAIL_SMTP_TIMEOUT}
+      - MAIL_SMTP_WRITE_TIMEOUT=${WALLET_MAIL_SMTP_WRITE_TIMEOUT}
+      - MAIL_DEBUG=${WALLET_MAIL_DEBUG}
+      - FRONTEND_BASE_URL=${WALLET_FRONTEND_BASE_URL}
+      - COMMISSION_RATE=${WALLET_COMMISSION_RATE}
+      - EMAIL_RATE_LIMIT_HOURLY=${WALLET_EMAIL_RATE_LIMIT_HOURLY}
+      - EMAIL_RATE_LIMIT_DAILY=${WALLET_EMAIL_RATE_LIMIT_DAILY}
+      - PAYU_KEY=${WALLET_PAYU_KEY}
+      - PAYU_SALT=${WALLET_PAYU_SALT}
+      - PAYU_PAYMENT_URL=${WALLET_PAYU_PAYMENT_URL}
+      - PAYU_SUCCESS_URL=${WALLET_PAYU_SUCCESS_URL}
+      - PAYU_FAILURE_URL=${WALLET_PAYU_FAILURE_URL}
+      - EUREKA_DEFAULT_ZONE=${WALLET_EUREKA_DEFAULT_ZONE}
+      - EUREKA_REGISTER_WITH_EUREKA=${WALLET_EUREKA_REGISTER_WITH_EUREKA}
+      - EUREKA_FETCH_REGISTRY=${WALLET_EUREKA_FETCH_REGISTRY}
+      - EUREKA_PREFER_IP_ADDRESS=${WALLET_EUREKA_PREFER_IP_ADDRESS}
+    depends_on:
+      eureka-server:
+        condition: service_healthy
+    networks:
+      - retail-network
+    restart: unless-stopped
+
+  # =============================================
+  # AI Service - Voice Processing API
+  # =============================================
+  ai-service:
+    build:
+      context: ./ai
+      dockerfile: Dockerfile
+    container_name: ai-service
+    ports:
+      - "${AI_SERVICE_PORT}:8000"
+    environment:
+      - DB_HOST=${AI_DB_HOST}
+      - DB_PORT=${AI_DB_PORT}
+      - DB_NAME=${AI_DB_NAME}
+      - DB_USER=${AI_DB_USER}
+      - DB_PASSWORD=${AI_DB_PASSWORD}
+      - ENV=${AI_ENV}
+      - BACKEND_API_URL=${AI_BACKEND_API_URL}
+      - AI_SERVICE_USERNAME=${AI_SERVICE_USERNAME}
+      - AI_SERVICE_PASSWORD=${AI_SERVICE_PASSWORD}
+      - PGSSLMODE=${AI_SSLMODE}
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - retail-network
+    restart: unless-stopped
+
+  # =============================================
+  # Admin Panel - Web Dashboard
+  # =============================================
+  admin-panel:
+    build:
+      context: ./Admin-Panel
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_BASE_URL=${VITE_API_BASE_URL}
+        - VITE_BACKEND_URL=${VITE_BACKEND_URL}
+        - VITE_WALLET_API_BASE_URL=${VITE_WALLET_API_BASE_URL}
+        - VITE_ADMIN_USERNAME=${VITE_ADMIN_USERNAME}
+        - VITE_ADMIN_PASSWORD=${VITE_ADMIN_PASSWORD}
+    container_name: admin-panel
+    ports:
+      - "${ADMIN_PANEL_PORT}:5173"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - retail-network
+    restart: unless-stopped
+
+# =============================================
+# Networks
+# =============================================
+networks:
+  retail-network:
+    driver: bridge

@@ -1,0 +1,11 @@
+target/
+.git/
+.gitignore
+*.md
+*.txt
+.env.local
+.mvn/
+mvnw
+mvnw.cmd
+clear-loans.sql
+test_output.txt

@@ -212,11 +212,21 @@ public class SecurityConfig {
         return http.build();
     }
 
+    @Value("${app.frontend.base-url:http://localhost:5173}")
+    private String frontendBaseUrl;
+
     @Bean
     public org.springframework.web.cors.CorsConfigurationSource corsConfigurationSource() {
         org.springframework.web.cors.CorsConfiguration configuration = new org.springframework.web.cors.CorsConfiguration();
-        configuration.setAllowedOrigins(java.util.List.of("http://localhost:5173", "http://localhost:8081",
-                "http://127.0.0.1:5173", "http://localhost:3000")); // Allow frontend
+        java.util.List<String> origins = new java.util.ArrayList<>(java.util.List.of(
+                "http://localhost:5173", "http://localhost:8081",
+                "http://127.0.0.1:5173", "http://localhost:3000",
+                "https://retailbilling.ltd", "https://www.retailbilling.ltd"));
+        if (frontendBaseUrl != null && !frontendBaseUrl.isBlank()
+                && !origins.contains(frontendBaseUrl)) {
+            origins.add(frontendBaseUrl);
+        }
+        configuration.setAllowedOrigins(origins);
         configuration.setAllowedMethods(java.util.List.of("GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"));
         configuration.setAllowedHeaders(java.util.List.of("*"));
         configuration.setAllowCredentials(true);
