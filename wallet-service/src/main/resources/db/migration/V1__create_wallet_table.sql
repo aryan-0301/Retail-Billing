@@ -6,7 +6,6 @@ CREATE TABLE wallet (
                         created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
                         updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
 
-                        CONSTRAINT uq_wallet_user_id UNIQUE (user_id),
                         CONSTRAINT chk_balance_positive CHECK (balance >= 0)
 );
 

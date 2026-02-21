@@ -13,4 +13,6 @@ bower_components
 psd
 thumb
 sketch
+.env
+.env.example
 

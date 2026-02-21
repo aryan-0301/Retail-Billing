@@ -45,8 +45,11 @@ function getDefaultBaseUrl(port: number = 9090) {
   return 'https://api.retailbilling.ltd';
 }
 
-// Get wallet service base URL (port 8082)
 function getWalletBaseUrl(): string {
+  const envWallet = (process.env.EXPO_PUBLIC_WALLET_API_BASE_URL || '').trim();
+  console.log('[Wallet ENV]', envWallet);
+  if (envWallet) return envWallet;  // ← use env if set
+
   const isDev = process.env.EXPO_PUBLIC_ENV === 'development' ||
     process.env.NODE_ENV === 'development' ||
     __DEV__;
@@ -55,7 +58,6 @@ function getWalletBaseUrl(): string {
     return getDefaultBaseUrl(8082);
   }
 
-  // Production wallet service URL
   return 'https://wallet.retailbilling.ltd';
 }
 

@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestParam;
 
-@FeignClient(name = "RetailBillingSystem", url = "http://localhost:9090", contextId = "BackEndClient")
+@FeignClient(name = "RetailBillingSystem", url = "${backend.service.url:http://backend:9090}", contextId = "BackEndClient")
 public interface BackEndClient {
 
     @GetMapping("/api/internal/reports/loan-user-kyc/{loanId}")

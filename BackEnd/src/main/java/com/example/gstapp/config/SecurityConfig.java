@@ -215,17 +215,44 @@ public class SecurityConfig {
     @Value("${app.frontend.base-url:http://localhost:5173}")
     private String frontendBaseUrl;
 
+    @Value("${DEPLOY_HOST:localhost}")
+    private String deployHost;
+
+    @Value("${DEPLOY_PROTOCOL:http}")
+    private String deployProtocol;
+
     @Bean
     public org.springframework.web.cors.CorsConfigurationSource corsConfigurationSource() {
         org.springframework.web.cors.CorsConfiguration configuration = new org.springframework.web.cors.CorsConfiguration();
-        java.util.List<String> origins = new java.util.ArrayList<>(java.util.List.of(
+
+        // Build dynamic origins based on deployment configuration
+        java.util.List<String> origins = new java.util.ArrayList<>();
+
+        // Add deployment-specific origins
+        String baseOrigin = deployProtocol + "://" + deployHost;
+        origins.add(baseOrigin);
+        origins.add(baseOrigin + ":5173");
+        origins.add(baseOrigin + ":9090");
+        origins.add(baseOrigin + ":8082");
+
+        // Add www variant if not localhost/IP
+        if (!deployHost.contains("localhost") && !deployHost.matches("\\d+\\.\\d+\\.\\d+\\.\\d+")) {
+            origins.add(deployProtocol + "://www." + deployHost);
+        }
+
+        // Add localhost variants for development
+        origins.addAll(java.util.List.of(
                 "http://localhost:5173", "http://localhost:8081",
                 "http://127.0.0.1:5173", "http://localhost:3000",
-                "https://retailbilling.ltd", "https://www.retailbilling.ltd"));
+                "http://localhost:9090", "http://localhost:8082"
+        ));
+
+        // Add frontend base URL from config
         if (frontendBaseUrl != null && !frontendBaseUrl.isBlank()
                 && !origins.contains(frontendBaseUrl)) {
             origins.add(frontendBaseUrl);
         }
+
         configuration.setAllowedOrigins(origins);
         configuration.setAllowedMethods(java.util.List.of("GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"));
         configuration.setAllowedHeaders(java.util.List.of("*"));

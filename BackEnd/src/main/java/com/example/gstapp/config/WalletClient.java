@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 @FeignClient(
         name = "wallet-service",
-        url = "${wallet-service.url:http://localhost:8082}",
+        url = "${wallet-service.url:http://wallet-service:8082}",
         configuration = FeignConfig.class
 )
 public interface WalletClient {

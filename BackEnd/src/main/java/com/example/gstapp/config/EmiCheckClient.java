@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 
 @FeignClient(
         name = "wallet-emi-check-service",
-        url = "${wallet-service.url:http://localhost:8082}",
+        url = "${wallet-service.url:http://wallet-service:8082}",
         configuration = FeignConfig.class
 )
 public interface EmiCheckClient {
