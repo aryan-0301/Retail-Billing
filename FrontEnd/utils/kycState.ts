@@ -13,10 +13,11 @@ export function getKycState(status: KycStatusResponse | null | undefined): KycSt
     if (!status) return 'NOT_STARTED';
 
     const kycVerified = Boolean(status.fullyVerified || status.verificationStatus === 'VERIFIED' || status.verificationStatus === 'APPROVED');
-    const udaanOk = Boolean(status.udaanRegistrationStatus === 'COMPLETED');
+    const udaanOk = Boolean(status.udaanRegistrationStatus === 'COMPLETED' || status.fullyVerified);
+
+    if (kycVerified && udaanOk) return 'COMPLETED';
 
     if (kycVerified) {
-        if (udaanOk) return 'COMPLETED';
         if (status.udaanRegistrationStatus === 'FAILED') return 'UDAAN_FAILED';
         return 'VERIFIED_PENDING_UDAAN';
     }
