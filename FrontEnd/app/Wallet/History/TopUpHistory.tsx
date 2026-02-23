@@ -17,15 +17,11 @@ export const TopUpHistory = () => {
         setError(null);
         try {
             const data = await getWalletTransactions();
-            console.log(`🔍 [TopUpHistory] Total transactions from API: ${data.length}`);
-            const uniqueUserIds = [...new Set(data.map(d => d.userId))];
-            console.log(`🔍 [TopUpHistory] Unique userIds in response: ${JSON.stringify(uniqueUserIds)}`);
+            // Backend already returns filtered data for the current user
             const topUps = data.filter(item =>
                 (item.transactionGroup === 'WALLET_TOPUP' || item.type === 'CREDIT') &&
-                // Ensure it's not a commission or loan disbursement if those are also CREDIT
                 !item.subType?.includes('COMMISSION')
             );
-            // Sort by date descending
             topUps.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
             setHistory(topUps);
         } catch (error) {

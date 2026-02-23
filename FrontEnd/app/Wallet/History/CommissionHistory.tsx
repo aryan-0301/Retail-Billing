@@ -51,8 +51,9 @@ export const CommissionHistory = () => {
             if (installmentsResult.status === 'fulfilled') {
                 const installments = installmentsResult.value;
                 if (Array.isArray(installments)) {
+                    // Backend already returns filtered data for the current user
                     installments.forEach(inst => {
-                        if (inst && inst.installmentId) { // Check for valid object
+                        if (inst && inst.installmentId) {
                             combined.push({
                                 id: `INST-${inst.installmentId}`,
                                 type: 'INSTALLMENT',
@@ -73,8 +74,9 @@ export const CommissionHistory = () => {
             if (entriesResult.status === 'fulfilled') {
                 const entries = entriesResult.value;
                 if (Array.isArray(entries)) {
+                    // Backend already returns filtered data for the current user
                     entries.forEach(entry => {
-                        if (entry && entry.id) { // Check for valid object
+                        if (entry && entry.id) {
                             combined.push({
                                 id: `ENTRY-${entry.id}`,
                                 type: 'COMMISSION',
@@ -83,7 +85,7 @@ export const CommissionHistory = () => {
                                 description: entry.description || 'Commission',
                                 reference: entry.referenceId,
                                 status: 'COMPLETED',
-                                invoiceId: entry.invoiceId // Map invoiceId
+                                invoiceId: entry.invoiceId
                             });
                         }
                     });
