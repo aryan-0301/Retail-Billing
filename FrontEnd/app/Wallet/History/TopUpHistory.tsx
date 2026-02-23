@@ -17,6 +17,9 @@ export const TopUpHistory = () => {
         setError(null);
         try {
             const data = await getWalletTransactions();
+            console.log(`🔍 [TopUpHistory] Total transactions from API: ${data.length}`);
+            const uniqueUserIds = [...new Set(data.map(d => d.userId))];
+            console.log(`🔍 [TopUpHistory] Unique userIds in response: ${JSON.stringify(uniqueUserIds)}`);
             const topUps = data.filter(item =>
                 (item.transactionGroup === 'WALLET_TOPUP' || item.type === 'CREDIT') &&
                 // Ensure it's not a commission or loan disbursement if those are also CREDIT
