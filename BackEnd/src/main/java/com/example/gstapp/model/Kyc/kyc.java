@@ -149,4 +149,8 @@ public class kyc {
     public boolean isBankVerified() {
         return bankVerified != null && bankVerified;
     }
+
+    public boolean isVerified() {
+        return verified != null && verified;
+    }
 }
