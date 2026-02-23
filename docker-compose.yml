@@ -239,6 +239,20 @@ services:
       - retail-network
     restart: unless-stopped
 
+  # =============================================
+  # Landing Page - Static Website
+  # =============================================
+  landing-page:
+    build:
+      context: ./Landing-Page
+      dockerfile: Dockerfile
+    container_name: landing-page
+    ports:
+      - "${LANDING_PAGE_PORT}:80"
+    networks:
+      - retail-network
+    restart: unless-stopped
+
 # =============================================
 # Networks
 # =============================================
