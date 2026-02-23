@@ -16,15 +16,11 @@ export const TopUpHistory = () => {
         setLoading(true);
         setError(null);
         try {
+            // GET /wallet/transactions — backend returns only current user's data
             const data = await getWalletTransactions();
-            console.log(`🔍 [TopUpHistory] Total from API: ${data.length}, UserIds: ${JSON.stringify([...new Set(data.map(d => d.userId))])}`);
-            // Backend already returns filtered data for the current user
-            const topUps = data.filter(item =>
-                (item.transactionGroup === 'WALLET_TOPUP' || item.type === 'CREDIT') &&
-                !item.subType?.includes('COMMISSION')
-            );
-            topUps.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-            setHistory(topUps);
+            // Sort by date descending, display everything from the endpoint
+            data.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+            setHistory(data);
         } catch (error) {
             console.error('Failed to load wallet top-up history:', error);
             setError('Failed to load top-up history.');
