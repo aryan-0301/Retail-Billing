@@ -4,6 +4,7 @@ import { getWalletEntries, WalletEntryDTO } from '../../../services/walletServic
 import { getInvoice } from '../../../services/invoice';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
+import { getUserData } from '../../../utils/auth';
 
 export const CommissionHistory = () => {
     const router = useRouter();
@@ -19,11 +20,16 @@ export const CommissionHistory = () => {
         setLoading(true);
         setError(null);
         try {
+            const user = await getUserData();
+            const userId = user?.id;
+
             // GET /wallet/entries — backend returns only current user's commission data
             const data = await getWalletEntries();
+            const filteredData = userId ? data.filter(item => item.userId === userId) : data;
+
             // Sort by date descending, display everything from the endpoint
-            data.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-            setHistory(data);
+            filteredData.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+            setHistory(filteredData);
         } catch (error) {
             console.error('Failed to load commission history:', error);
             setError('Failed to load commission history.');
