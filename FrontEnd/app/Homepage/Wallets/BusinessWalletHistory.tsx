@@ -12,23 +12,70 @@ import { router, useNavigation } from "expo-router";
 import { useFocusEffect } from "@react-navigation/native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import WalletHeader from "./components/WalletHeader";
-import { getUserData } from "../../../utils/auth";
-import { getWalletHistory, type BusinessWalletHistoryDTO } from "../../../services/walletService";
+
+import { getWalletTransactions, getWalletEntries, type WalletTransactionDTO, type WalletEntryDTO } from "../../../services/walletService";
 import Footer from "../../../components/App_Components/Footer";
 
 const BusinessWalletHistory: React.FC = () => {
   const navigation = useNavigation();
-  const [history, setHistory] = React.useState<BusinessWalletHistoryDTO[]>([]);
+  type UnifiedHistoryItem = {
+    id: string;
+    transactionType: string;
+    commissionAmount: number;
+    totalAmountOfSale: number;
+    invoiceNumber: string;
+    date: string;
+    time: string;
+    createdAt: string;
+  };
+  const [history, setHistory] = React.useState<UnifiedHistoryItem[]>([]);
   const [loading, setLoading] = React.useState(true);
 
   const loadHistory = React.useCallback(async () => {
     try {
       setLoading(true);
-      const userData = await getUserData();
-      if (userData?.id) {
-        const walletHistory = await getWalletHistory();
-        setHistory(walletHistory);
+      const [transactions, entries] = await Promise.allSettled([
+        getWalletTransactions(),
+        getWalletEntries(),
+      ]);
+
+      const combined: UnifiedHistoryItem[] = [];
+
+      if (transactions.status === 'fulfilled') {
+        transactions.value.forEach((tx: WalletTransactionDTO) => {
+          const createdAt = tx.createdAt ? String(tx.createdAt) : '';
+          combined.push({
+            id: `tx-${tx.transactionId}`,
+            transactionType: tx.type === 'CREDIT' ? 'WALLET_TOPUP' : 'INVOICE_DEDUCTION',
+            commissionAmount: Number(tx.amount) || 0,
+            totalAmountOfSale: Number(tx.amount) || 0,
+            invoiceNumber: tx.referenceId || tx.transactionGroup || '',
+            date: createdAt.split('T')[0] || '',
+            time: createdAt.split('T')[1]?.substring(0, 5) || '',
+            createdAt,
+          });
+        });
       }
+
+      if (entries.status === 'fulfilled') {
+        entries.value.forEach((entry: WalletEntryDTO) => {
+          const createdAt = entry.createdAt ? String(entry.createdAt) : '';
+          combined.push({
+            id: `entry-${entry.id}`,
+            transactionType: 'INVOICE_DEDUCTION',
+            commissionAmount: Number(entry.amount) || 0,
+            totalAmountOfSale: Number(entry.amount) || 0,
+            invoiceNumber: entry.invoiceId ? String(entry.invoiceId) : '',
+            date: createdAt.split('T')[0] || '',
+            time: createdAt.split('T')[1]?.substring(0, 5) || '',
+            createdAt,
+          });
+        });
+      }
+
+      // Sort by date descending
+      combined.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+      setHistory(combined);
     } catch (error) {
       console.error("Error loading wallet history:", error);
     } finally {
