@@ -171,6 +171,7 @@ public class WalletController {
         status.put("fullyVerified", isKycFullyVerified(kycRecord));
         status.put("verificationStatus", kycRecord.getVerificationStatus());
         status.put("rejectionReason", kycRecord.getRejectionReason());
+        status.put("udaanRegistrationStatus", user.getUdaanRegistrationStatus());
 
         return ResponseEntity.ok(status);
     }

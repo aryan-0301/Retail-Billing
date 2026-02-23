@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
-import { submitFinalKyc } from '@/services/kycService';
+import { submitFinalKyc, getKycStatus } from '@/services/kycService';
 import { postKycSuccessRedirect } from '@/utils/kycNavigation';
 
 export default function KYCCompletion() {
@@ -24,6 +24,22 @@ export default function KYCCompletion() {
             setSubmitting(false);
         }
     };
+
+    useEffect(() => {
+        let isMounted = true;
+        const checkStatus = async () => {
+            try {
+                const status = await getKycStatus();
+                if (isMounted && status.udaanRegistrationStatus === 'FAILED') {
+                    setError('Previous registration attempt failed. Please try submitting again.');
+                }
+            } catch (err) {
+                console.error('Error fetching status in completion:', err);
+            }
+        };
+        checkStatus();
+        return () => { isMounted = false; };
+    }, []);
 
     return (
         <SafeAreaView style={styles.centerContainer}>

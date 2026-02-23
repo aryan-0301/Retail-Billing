@@ -60,6 +60,12 @@ export const navigateToCorrectWorkflow = async (alreadyOnDashboard: boolean = fa
             const kycStatus = await getKycStatus();
             const kycState = getKycState(kycStatus);
             if (kycState === 'COMPLETED') {
+                if (kycStatus.udaanRegistrationStatus === 'FAILED') {
+                    console.log('[NavigationGuard] KYC complete but Udaan failed. Redirecting to Completion.');
+                    workflowCache = null;
+                    router.replace('/KYC/completion');
+                    return false;
+                }
                 console.log('[NavigationGuard] Wallet funded, KYC complete. Redirecting to Dashboard.');
                 workflowCache = { passed: true, at: Date.now() };
                 router.replace('/User-pages/HomePage');

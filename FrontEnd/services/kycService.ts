@@ -6,6 +6,7 @@ export type KycStatusResponse = {
     fullyVerified?: boolean;
     kycSubmitted?: boolean;
     verificationStatus?: string;
+    udaanRegistrationStatus?: string;
     message?: string;
 };
 
@@ -18,7 +19,7 @@ export const getKycStatus = async (): Promise<KycStatusResponse> => {
         }
         return data as KycStatusResponse;
     } catch (error: any) {
-        return { aadhaarVerified: false, bankVerified: false, kycSubmitted: false };
+        return { aadhaarVerified: false, bankVerified: false, kycSubmitted: false, udaanRegistrationStatus: 'NOT_STARTED' };
     }
 };
 
