@@ -65,10 +65,10 @@ export default function OTPVerificationScreen() {
             console.log("Validating email parameter:", email);
             console.log("Email type:", typeof email);
             console.log("Email includes @:", email?.includes('@'));
-            
+
             // Handle case where email might be an array (from router params)
             const emailValue = Array.isArray(email) ? email[0] : email;
-            
+
             // Check if email parameter is actually an email (contains @ symbol)
             if (emailValue && typeof emailValue === 'string' && emailValue.includes('@')) {
                 // It's a valid email, use it directly
@@ -76,7 +76,7 @@ export default function OTPVerificationScreen() {
                 setDisplayEmail(emailValue);
                 return;
             }
-            
+
             // If it doesn't contain @, it's likely a username - try to fetch the actual email
             if (emailValue && typeof emailValue === 'string' && !emailValue.includes('@')) {
                 console.log("Email parameter is actually a username, attempting to fetch email");
@@ -106,7 +106,7 @@ export default function OTPVerificationScreen() {
                     // Fall through to show generic message
                 }
             }
-            
+
             // If fetching fails or email is not available, set to empty string
             // This will trigger the generic message display
             console.log("No valid email available, showing generic message");
@@ -224,11 +224,25 @@ export default function OTPVerificationScreen() {
                 };
 
                 await storeUserData(userData);
-                // Successful verification -> Check if they need Top-up or KYC
+
+                // STRICT REDIRECTION AFTER LOGIN
+                // Using bits from backend response directly for speed
+                const kycVerified = Boolean(data.isKycVerified);
+                const udaanRegistered = Boolean(data.udaanRegistered);
+
+                console.log("[OTP] Redirection check:", { kycVerified, udaanRegistered, redirectTo });
+
                 if (redirectTo) {
                     router.replace(redirectTo as any);
+                } else if (!kycVerified) {
+                    console.log("[OTP] KYC Not Verified -> Redirecting to Overview");
+                    router.replace('/KYC/overview');
+                } else if (!udaanRegistered) {
+                    console.log("[OTP] KYC Verified but Udaan Pending/Failed -> Redirecting to Completion");
+                    router.replace('/KYC/completion');
                 } else {
-                    await navigateToCorrectWorkflow();
+                    console.log("[OTP] Fully Verified -> Redirecting to Home");
+                    router.replace('/User-pages/HomePage');
                 }
             } else {
                 throw new Error("Authentication failed. No token received.");
@@ -335,90 +349,90 @@ export default function OTPVerificationScreen() {
         <SafeAreaView style={styles.container} edges={['top', 'bottom']}>
             <KeyboardScreen contentContainerStyle={styles.scrollContent} bounces={false}>
 
-                    <View style={styles.header}>
-                        <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
-                            <Ionicons name="arrow-back" size={24} color="#333" />
-                        </TouchableOpacity>
+                <View style={styles.header}>
+                    <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
+                        <Ionicons name="arrow-back" size={24} color="#333" />
+                    </TouchableOpacity>
+                </View>
+
+                <View style={styles.iconContainer}>
+                    <LinearGradient
+                        colors={['#c6040a', '#ff6b6b']}
+                        style={styles.iconCircle}
+                    >
+                        <Ionicons name="shield-checkmark" size={48} color="#fff" />
+                    </LinearGradient>
+                </View>
+
+                <Text style={styles.title}>Verify OTP</Text>
+                <Text style={styles.subtitle}>
+                    An OTP has been sent to your registered email
+                </Text>
+                {displayEmail ? (
+                    <Text style={styles.emailText}>{displayEmail}</Text>
+                ) : null}
+
+                <Animated.View style={[styles.formContainer, { transform: [{ translateX: shakeAnim }] }]}>
+                    <View style={styles.otpContainer}>
+                        {otp.map((digit, index) => (
+                            <View
+                                key={index}
+                                style={[
+                                    styles.otpInputWrapper,
+                                    digit ? styles.otpInputFilled : null,
+                                    error ? styles.otpInputError : null,
+                                ]}
+                            >
+                                <TextInput
+                                    ref={(ref) => { if (ref) inputRefs.current[index] = ref; }}
+                                    style={styles.otpInput}
+                                    value={digit}
+                                    onChangeText={(text) => handleOtpChange(text, index)}
+                                    onKeyPress={({ nativeEvent }) => handleKeyPress(nativeEvent.key, index)}
+                                    keyboardType="number-pad"
+                                    maxLength={1}
+                                    selectTextOnFocus
+                                    editable={!isLoading}
+                                />
+                            </View>
+                        ))}
                     </View>
 
-                    <View style={styles.iconContainer}>
-                        <LinearGradient
-                            colors={['#c6040a', '#ff6b6b']}
-                            style={styles.iconCircle}
-                        >
-                            <Ionicons name="shield-checkmark" size={48} color="#fff" />
-                        </LinearGradient>
-                    </View>
-
-                    <Text style={styles.title}>Verify OTP</Text>
-                    <Text style={styles.subtitle}>
-                        An OTP has been sent to your registered email
-                    </Text>
-                    {displayEmail ? (
-                        <Text style={styles.emailText}>{displayEmail}</Text>
+                    {error ? (
+                        <View style={styles.errorContainer}>
+                            {/* Removed alert-circle icon per user request "remove ! note" */}
+                            <Text style={styles.errorText}>{error}</Text>
+                        </View>
                     ) : null}
 
-                    <Animated.View style={[styles.formContainer, { transform: [{ translateX: shakeAnim }] }]}>
-                        <View style={styles.otpContainer}>
-                            {otp.map((digit, index) => (
-                                <View
-                                    key={index}
-                                    style={[
-                                        styles.otpInputWrapper,
-                                        digit ? styles.otpInputFilled : null,
-                                        error ? styles.otpInputError : null,
-                                    ]}
-                                >
-                                    <TextInput
-                                        ref={(ref) => { if (ref) inputRefs.current[index] = ref; }}
-                                        style={styles.otpInput}
-                                        value={digit}
-                                        onChangeText={(text) => handleOtpChange(text, index)}
-                                        onKeyPress={({ nativeEvent }) => handleKeyPress(nativeEvent.key, index)}
-                                        keyboardType="number-pad"
-                                        maxLength={1}
-                                        selectTextOnFocus
-                                        editable={!isLoading}
-                                    />
-                                </View>
-                            ))}
-                        </View>
+                    <AuthPrimaryButton
+                        label="Verify OTP"
+                        onPress={() => handleVerify()}
+                        loading={isLoading}
+                        disabled={isLoading || otp.some((digit) => !digit)}
+                    />
 
-                        {error ? (
-                            <View style={styles.errorContainer}>
-                                {/* Removed alert-circle icon per user request "remove ! note" */}
-                                <Text style={styles.errorText}>{error}</Text>
-                            </View>
-                        ) : null}
+                    <View style={styles.resendContainer}>
+                        <Text style={styles.resendText}>Didn't receive the code? </Text>
+                        {isActive ? (
+                            <Text style={styles.resendCountdown}>Resend in {formatted}</Text>
+                        ) : (
+                            <TouchableOpacity
+                                onPress={handleResend}
+                                disabled={isResending}
+                                activeOpacity={0.7}
+                            >
+                                {isResending ? (
+                                    <ActivityIndicator size="small" color="#c6040a" />
+                                ) : (
+                                    <Text style={styles.resendButton}>Resend OTP</Text>
+                                )}
+                            </TouchableOpacity>
+                        )}
+                    </View>
+                </Animated.View>
 
-                        <AuthPrimaryButton
-                            label="Verify OTP"
-                            onPress={() => handleVerify()}
-                            loading={isLoading}
-                            disabled={isLoading || otp.some((digit) => !digit)}
-                        />
-
-                        <View style={styles.resendContainer}>
-                            <Text style={styles.resendText}>Didn't receive the code? </Text>
-                            {isActive ? (
-                                <Text style={styles.resendCountdown}>Resend in {formatted}</Text>
-                            ) : (
-                                <TouchableOpacity
-                                    onPress={handleResend}
-                                    disabled={isResending}
-                                    activeOpacity={0.7}
-                                >
-                                    {isResending ? (
-                                        <ActivityIndicator size="small" color="#c6040a" />
-                                    ) : (
-                                        <Text style={styles.resendButton}>Resend OTP</Text>
-                                    )}
-                                </TouchableOpacity>
-                            )}
-                        </View>
-                    </Animated.View>
-
-                    {/* Simple Alert for Resend Success */}
+                {/* Simple Alert for Resend Success */}
 
             </KeyboardScreen>
         </SafeAreaView>

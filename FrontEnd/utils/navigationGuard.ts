@@ -59,30 +59,35 @@ export const navigateToCorrectWorkflow = async (alreadyOnDashboard: boolean = fa
         const kycStatus = await getKycStatus();
         const kycState = getKycState(kycStatus);
 
-        if (kycState === 'UDAAN_FAILED') {
-            console.log('[NavigationGuard] Udaan failed. Forcing redirection to Completion.');
-            workflowCache = null;
-            router.replace('/KYC/completion');
-            return false;
-        }
+        console.log('[NavigationGuard] Current KYC State:', kycState);
 
-        if (!alreadyOnDashboard) {
-            if (kycState === 'COMPLETED') {
-                console.log('[NavigationGuard] Wallet funded, KYC complete. Redirecting to Dashboard.');
+        // STRICT REDIRECTION RULES:
+        // 1. kycVerified: false → overview.tsx
+        // 2. kycVerified: true && udaanRegistered: false → completion.tsx
+        // 3. kycVerified: true && udaanRegistered: true → HomePage
+
+        if (kycState === 'COMPLETED') {
+            if (!alreadyOnDashboard) {
+                console.log('[NavigationGuard] All checks passed. Redirecting to Dashboard.');
                 workflowCache = { passed: true, at: Date.now() };
                 router.replace('/User-pages/HomePage');
-            } else {
-                console.log('[NavigationGuard] Wallet funded, KYC incomplete. Redirecting to KYC Overview.');
-                workflowCache = null;
-                router.replace('/KYC/overview');
             }
             return true;
         }
 
-        // We are already on dashboard: just return true for other states (if not UDAAN_FAILED)
-        workflowCache = { passed: true, at: Date.now() };
-        console.log('[NavigationGuard] Already on Dashboard.');
-        return true;
+        // Blocking Dashboard access if state is not COMPLETED
+        workflowCache = null;
+
+        if (kycState === 'VERIFIED_PENDING_UDAAN' || kycState === 'UDAAN_FAILED') {
+            console.log('[NavigationGuard] Verified but Udaan pending/failed. Forcing Completion page.');
+            router.replace('/KYC/completion');
+            return false;
+        }
+
+        // Default for NOT_STARTED or AADHAAR_DONE
+        console.log('[NavigationGuard] KYC incomplete. Forcing Overview page.');
+        router.replace('/KYC/overview');
+        return false;
 
     } catch (error: any) {
         console.error('[NavigationGuard] Error checking status (might be 401):', error.message);
