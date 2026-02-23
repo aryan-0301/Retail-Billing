@@ -26,4 +26,6 @@ public interface WalletRepository extends JpaRepository<Wallet, Long> {
 
     List<Wallet> findByCommissionGreaterThanOrderByUpdatedAtDesc(java.math.BigDecimal amount);
 
+    List<Wallet> findByUserIdAndCommissionGreaterThanOrderByUpdatedAtDesc(Long userId, java.math.BigDecimal amount);
+
 }

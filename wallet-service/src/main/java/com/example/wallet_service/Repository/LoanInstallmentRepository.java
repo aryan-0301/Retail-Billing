@@ -38,4 +38,9 @@ public interface LoanInstallmentRepository extends JpaRepository<LoanInstallment
                         +
                         "FROM LoanInstallment i JOIN i.loan l WHERE i.status = 'PAID' ORDER BY i.dueDate DESC")
         List<LoanInstallmentDTO> findAllInstallmentDetails();
+
+        @Query("SELECT new com.example.wallet_service.dto.LoanInstallmentDTO(i.id, l.id, i.installmentNumber, i.dueDate, CAST(i.status AS string), i.emiAmount, i.paidDate) "
+                        +
+                        "FROM LoanInstallment i JOIN i.loan l WHERE i.status = 'PAID' AND l.userId = :userId ORDER BY i.dueDate DESC")
+        List<LoanInstallmentDTO> findInstallmentDetailsByUserId(@Param("userId") Long userId);
 }

@@ -166,8 +166,9 @@ public class WalletService {
         }
 
         @Transactional(readOnly = true)
-        public java.util.List<com.example.wallet_service.dto.WalletEntryDTO> getWalletEntries() {
-                return walletRepo.findByCommissionGreaterThanOrderByUpdatedAtDesc(BigDecimal.ZERO).stream()
+        public java.util.List<com.example.wallet_service.dto.WalletEntryDTO> getWalletEntries(Long userId) {
+                return walletRepo.findByUserIdAndCommissionGreaterThanOrderByUpdatedAtDesc(userId, BigDecimal.ZERO)
+                                .stream()
                                 .map(wallet -> com.example.wallet_service.dto.WalletEntryDTO.builder()
                                                 .id(wallet.getId())
                                                 .userId(wallet.getUserId())
