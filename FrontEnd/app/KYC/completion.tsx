@@ -16,9 +16,8 @@ export default function KYCCompletion() {
         setError(null);
         try {
             await submitFinalKyc();
-            // Redirect to OTP verification page instead of home
-            // @ts-ignore
-            router.replace('/KYC/kyc-otp-verification');
+            // Success: Redirect to home/dashboard
+            await postKycSuccessRedirect();
         } catch (err: any) {
             console.error('Final KYC submit error:', err);
             setError(err.message || 'Submission failed. Please try again.');
@@ -30,28 +29,19 @@ export default function KYCCompletion() {
         <SafeAreaView style={styles.centerContainer}>
             <View style={styles.card}>
                 <View style={styles.successCircle}>
-                    <Ionicons name="checkmark-done" size={48} color="#fff" />
+                    <Ionicons name="shield-checkmark" size={48} color="#fff" />
                 </View>
 
-                <Text style={styles.title}>KYC Verified</Text>
+                <Text style={styles.title}>All Set!</Text>
                 <Text style={styles.subtitle}>
-                    Your KYC details have been verified. Click below to submit and verify OTP.
+                    Your verification details are ready. Click below to complete your registration.
                 </Text>
 
                 {error && (
-                    <Text style={{ color: 'red', marginBottom: 10, textAlign: 'center' }}>{error}</Text>
+                    <View style={styles.errorBox}>
+                        <Text style={styles.errorText}>{error}</Text>
+                    </View>
                 )}
-
-                <View style={styles.summaryList}>
-                    <View style={styles.summaryItem}>
-                        <Text style={styles.summaryText}>Aadhaar</Text>
-                        <Ionicons name="checkmark-circle" size={20} color="#10B981" />
-                    </View>
-                    <View style={styles.summaryItem}>
-                        <Text style={styles.summaryText}>Bank Account</Text>
-                        <Ionicons name="checkmark-circle" size={20} color="#10B981" />
-                    </View>
-                </View>
 
                 <TouchableOpacity
                     style={styles.buttonContainer}
@@ -62,7 +52,7 @@ export default function KYCCompletion() {
                         {submitting ? (
                             <ActivityIndicator color="#fff" />
                         ) : (
-                            <Text style={styles.buttonText}>Submit</Text>
+                            <Text style={styles.buttonText}>Submit & Continue</Text>
                         )}
                     </LinearGradient>
                 </TouchableOpacity>
@@ -95,16 +85,7 @@ const styles = StyleSheet.create({
         width: 80,
         height: 80,
         borderRadius: 40,
-        backgroundColor: '#10B981',
-        justifyContent: 'center',
-        alignItems: 'center',
-        marginBottom: 24,
-    },
-    errorCircle: {
-        width: 80,
-        height: 80,
-        borderRadius: 40,
-        backgroundColor: '#EF4444',
+        backgroundColor: '#c6040a',
         justifyContent: 'center',
         alignItems: 'center',
         marginBottom: 24,
@@ -122,22 +103,17 @@ const styles = StyleSheet.create({
         textAlign: 'center',
         marginBottom: 40,
     },
-    summaryList: {
+    errorBox: {
+        backgroundColor: '#FEF2F2',
+        padding: 12,
+        borderRadius: 8,
+        marginBottom: 20,
         width: '100%',
-        marginBottom: 32,
     },
-    summaryItem: {
-        flexDirection: 'row',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        paddingVertical: 12,
-        borderBottomWidth: 1,
-        borderBottomColor: '#F1F5F9',
-    },
-    summaryText: {
-        fontSize: 16,
-        color: '#334155',
-        fontWeight: '500',
+    errorText: {
+        color: '#EF4444',
+        fontSize: 14,
+        textAlign: 'center',
     },
     buttonContainer: {
         width: '100%',
