@@ -55,17 +55,19 @@ export const navigateToCorrectWorkflow = async (alreadyOnDashboard: boolean = fa
             }
         }
 
-        // 2. Wallet funded: check KYC state for post-login redirect only
+        // 2. Wallet funded: check KYC state
+        const kycStatus = await getKycStatus();
+        const kycState = getKycState(kycStatus);
+
+        if (kycState === 'UDAAN_FAILED') {
+            console.log('[NavigationGuard] Udaan failed. Forcing redirection to Completion.');
+            workflowCache = null;
+            router.replace('/KYC/completion');
+            return false;
+        }
+
         if (!alreadyOnDashboard) {
-            const kycStatus = await getKycStatus();
-            const kycState = getKycState(kycStatus);
             if (kycState === 'COMPLETED') {
-                if (kycStatus.udaanRegistrationStatus === 'FAILED') {
-                    console.log('[NavigationGuard] KYC complete but Udaan failed. Redirecting to Completion.');
-                    workflowCache = null;
-                    router.replace('/KYC/completion');
-                    return false;
-                }
                 console.log('[NavigationGuard] Wallet funded, KYC complete. Redirecting to Dashboard.');
                 workflowCache = { passed: true, at: Date.now() };
                 router.replace('/User-pages/HomePage');
@@ -77,6 +79,7 @@ export const navigateToCorrectWorkflow = async (alreadyOnDashboard: boolean = fa
             return true;
         }
 
+        // We are already on dashboard: just return true for other states (if not UDAAN_FAILED)
         workflowCache = { passed: true, at: Date.now() };
         console.log('[NavigationGuard] Already on Dashboard.');
         return true;
