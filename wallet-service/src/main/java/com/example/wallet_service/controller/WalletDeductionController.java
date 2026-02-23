@@ -74,33 +74,39 @@ public class WalletDeductionController {
     }
 
     /**
-     * Get all successful wallet transactions (id, amount, completedAt)
+     * Get all successful wallet transactions (id, amount, completedAt) for the
+     * authenticated user
      */
     @GetMapping("/transactions")
-    public ResponseEntity<List<WalletTransactionDTO>> getSuccessfulTransactions() {
-        log.info("Fetching all successful wallet transactions");
-        List<WalletTransactionDTO> transactions = walletTransactionRepository.findByStatus("SUCCESS");
-        log.info("Found {} successful transactions", transactions.size());
+    public ResponseEntity<List<WalletTransactionDTO>> getSuccessfulTransactions(java.security.Principal principal) {
+        Long userId = Long.parseLong(principal.getName());
+        log.info("Fetching successful wallet transactions for user: {}", userId);
+        List<WalletTransactionDTO> transactions = walletTransactionRepository.findByStatusAndUserId("SUCCESS", userId);
+        log.info("Found {} successful transactions for user: {}", transactions.size(), userId);
         return ResponseEntity.ok(transactions);
     }
 
     /**
-     * Get all loan installment details (paidDate, emiAmount, status)
+     * Get all loan installment details (paidDate, emiAmount, status) for the
+     * authenticated user
      */
     @GetMapping("/installments")
-    public ResponseEntity<List<LoanInstallmentDTO>> getLoanInstallments() {
-        log.info("Fetching all loan installment details");
-        List<LoanInstallmentDTO> installments = loanInstallmentRepository.findAllInstallmentDetails();
-        log.info("Found {} installments", installments.size());
+    public ResponseEntity<List<LoanInstallmentDTO>> getLoanInstallments(java.security.Principal principal) {
+        Long userId = Long.parseLong(principal.getName());
+        log.info("Fetching loan installment details for user: {}", userId);
+        List<LoanInstallmentDTO> installments = loanInstallmentRepository.findInstallmentDetailsByUserId(userId);
+        log.info("Found {} installments for user: {}", installments.size(), userId);
         return ResponseEntity.ok(installments);
     }
 
     /**
-     * Get raw wallet entries (debug/audit)
+     * Get raw wallet entries (debug/audit) for the authenticated user
      */
     @GetMapping("/entries")
-    public ResponseEntity<List<com.example.wallet_service.dto.WalletEntryDTO>> getWalletEntries() {
-        log.info("Fetching all wallet entries");
-        return ResponseEntity.ok(walletService.getWalletEntries());
+    public ResponseEntity<List<com.example.wallet_service.dto.WalletEntryDTO>> getWalletEntries(
+            java.security.Principal principal) {
+        Long userId = Long.parseLong(principal.getName());
+        log.info("Fetching wallet entries for user: {}", userId);
+        return ResponseEntity.ok(walletService.getWalletEntries(userId));
     }
 }

@@ -20,4 +20,12 @@ public interface WalletTransactionRepository
                         "FROM WalletTransaction wt " +
                         "WHERE wt.status = :status ORDER BY wt.createdAt DESC")
         List<WalletTransactionDTO> findByStatus(String status);
+
+        @Query("SELECT new com.example.wallet_service.dto.WalletTransactionDTO(wt.id, wt.userId, wt.amount, CAST(wt.type AS string), wt.source, wt.remarks, wt.txnId, wt.source, wt.createdAt, wt.updatedAt) "
+                        +
+                        "FROM WalletTransaction wt " +
+                        "WHERE wt.status = :status AND wt.userId = :userId ORDER BY wt.createdAt DESC")
+        List<WalletTransactionDTO> findByStatusAndUserId(
+                        @org.springframework.data.repository.query.Param("status") String status,
+                        @org.springframework.data.repository.query.Param("userId") Long userId);
 }
