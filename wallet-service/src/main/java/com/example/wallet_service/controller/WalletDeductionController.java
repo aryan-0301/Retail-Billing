@@ -8,6 +8,7 @@ import com.example.wallet_service.dto.WalletTransactionDTO;
 import com.example.wallet_service.Repository.LoanInstallmentRepository;
 import com.example.wallet_service.Repository.WalletTransactionRepository;
 import com.example.wallet_service.service.WalletService;
+import com.example.wallet_service.util.JwtUtil;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
@@ -25,6 +26,7 @@ public class WalletDeductionController {
     private final WalletService walletService;
     private final WalletTransactionRepository walletTransactionRepository;
     private final LoanInstallmentRepository loanInstallmentRepository;
+    private final JwtUtil jwtUtil;
 
     /**
      * Deduct commission when invoice is created
@@ -112,9 +114,6 @@ public class WalletDeductionController {
         log.info("Fetching wallet entries for user: {}", userId);
         return ResponseEntity.ok(walletService.getWalletEntries(userId));
     }
-
-    @org.springframework.beans.factory.annotation.Autowired
-    private com.example.wallet_service.util.JwtUtil jwtUtil;
 
     private Long extractUserIdSafely(jakarta.servlet.http.HttpServletRequest request,
             java.security.Principal principal) {

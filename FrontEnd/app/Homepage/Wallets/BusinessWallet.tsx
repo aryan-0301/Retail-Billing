@@ -21,10 +21,12 @@ import {
   getBusinessWallet,
   setLoanBalance,
   payLoanAmount,
-  getWalletHistory,
+  getWalletTransactions,
+  getWalletEntries,
   getNewWalletBalance,
   type BusinessWalletDTO,
-  type BusinessWalletHistoryDTO,
+  type WalletTransactionDTO,
+  type WalletEntryDTO,
 } from "../../../services/walletService";
 import { saveWalletTransaction } from "../../../services/walletTransactionStorage";
 import { formatNumberAsYouType, parseFormattedNumber, formatNumberDisplay } from "../../../utils/numberFormatter";
@@ -52,7 +54,8 @@ const BusinessWallet: React.FC = () => {
 
   // Debit / Commission Wallet State
   const [commissionBalance, setCommissionBalance] = React.useState<number>(0);
-  const [recentTransactions, setRecentTransactions] = React.useState<BusinessWalletHistoryDTO[]>([]);
+  type RecentTx = { id: string; transactionType: string; commissionAmount: number; totalAmountOfSale: number; date: string; createdAt: string; };
+  const [recentTransactions, setRecentTransactions] = React.useState<RecentTx[]>([]);
   const [loading, setLoading] = React.useState(true);
   const { showAlert } = useAppAlert();
 
@@ -104,10 +107,39 @@ const BusinessWallet: React.FC = () => {
         console.warn("BusinessWallet: Failed to fetch new balance:", err);
       }
 
-      // 3. Update History
+      // 3. Update History from wallet-service (filtered by current user)
       try {
-        const historyData = await getWalletHistory();
-        setRecentTransactions(historyData.slice(0, 3));
+        const [txRes, entRes] = await Promise.allSettled([
+          getWalletTransactions(),
+          getWalletEntries(),
+        ]);
+        const combined: RecentTx[] = [];
+        if (txRes.status === 'fulfilled') {
+          txRes.value.forEach((tx: WalletTransactionDTO) => {
+            combined.push({
+              id: `tx-${tx.transactionId}`,
+              transactionType: tx.type === 'CREDIT' ? 'WALLET_TOPUP' : 'INVOICE_DEDUCTION',
+              commissionAmount: Number(tx.amount) || 0,
+              totalAmountOfSale: Number(tx.amount) || 0,
+              date: tx.createdAt ? String(tx.createdAt).split('T')[0] : '',
+              createdAt: tx.createdAt ? String(tx.createdAt) : '',
+            });
+          });
+        }
+        if (entRes.status === 'fulfilled') {
+          entRes.value.forEach((entry: WalletEntryDTO) => {
+            combined.push({
+              id: `entry-${entry.id}`,
+              transactionType: 'INVOICE_DEDUCTION',
+              commissionAmount: Number(entry.amount) || 0,
+              totalAmountOfSale: Number(entry.amount) || 0,
+              date: entry.createdAt ? String(entry.createdAt).split('T')[0] : '',
+              createdAt: entry.createdAt ? String(entry.createdAt) : '',
+            });
+          });
+        }
+        combined.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+        setRecentTransactions(combined.slice(0, 3));
       } catch (err) {
         console.log("Error loading recent history:", err);
       }

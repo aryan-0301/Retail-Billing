@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { View, Text, StyleSheet, FlatList, ActivityIndicator, TouchableOpacity } from 'react-native';
 import { getWalletTransactions, WalletTransactionDTO } from '../../../services/walletService';
 import { Ionicons } from '@expo/vector-icons';
+import { getUserData } from '../../../utils/auth';
 
 export const TopUpHistory = () => {
     const [history, setHistory] = useState<WalletTransactionDTO[]>([]);
@@ -16,15 +17,16 @@ export const TopUpHistory = () => {
         setLoading(true);
         setError(null);
         try {
+            const user = await getUserData();
+            const userId = user?.id;
+
+            // GET /wallet/transactions — backend returns only current user's data
             const data = await getWalletTransactions();
-            const topUps = data.filter(item =>
-                (item.transactionGroup === 'WALLET_TOPUP' || item.type === 'CREDIT') &&
-                // Ensure it's not a commission or loan disbursement if those are also CREDIT
-                !item.subType?.includes('COMMISSION')
-            );
-            // Sort by date descending
-            topUps.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-            setHistory(topUps);
+            const filteredData = userId ? data.filter(item => item.userId === userId) : data;
+
+            // Sort by date descending, display everything from the endpoint
+            filteredData.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+            setHistory(filteredData);
         } catch (error) {
             console.error('Failed to load wallet top-up history:', error);
             setError('Failed to load top-up history.');

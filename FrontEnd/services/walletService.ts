@@ -216,7 +216,10 @@ export async function getWalletHistory(): Promise<BusinessWalletHistoryDTO[]> {
 
 export async function getWalletTransactions(): Promise<WalletTransactionDTO[]> {
   try {
+    console.log('🔵 [getWalletTransactions] Calling:', walletApi.defaults.baseURL + '/wallet/transactions');
     const res = await walletApi.get<any>('/wallet/transactions');
+    console.log('🟢 [getWalletTransactions] Status:', res.status, '| Count:', Array.isArray(res.data) ? res.data.length : 'not array');
+    console.log('🟢 [getWalletTransactions] Response headers userId:', res.config?.headers?.Authorization ? 'token present' : 'NO TOKEN!');
     // Handle potential response wrappers
     if (Array.isArray(res.data)) {
       return res.data;
@@ -228,7 +231,7 @@ export async function getWalletTransactions(): Promise<WalletTransactionDTO[]> {
     console.warn('[getWalletTransactions] Unexpected response format:', res.data);
     return [];
   } catch (error: any) {
-    console.error('[getWalletTransactions] Error:', error);
+    console.error('[getWalletTransactions] Error:', error?.response?.status, error?.response?.data || error.message);
     throw error;
   }
 }
@@ -254,7 +257,9 @@ export async function getWalletInstallments(): Promise<WalletInstallmentDTO[]> {
 
 export async function getWalletEntries(): Promise<WalletEntryDTO[]> {
   try {
+    console.log('🔵 [getWalletEntries] Calling:', walletApi.defaults.baseURL + '/wallet/entries');
     const res = await walletApi.get<any>('/wallet/entries');
+    console.log('🟢 [getWalletEntries] Status:', res.status, '| Count:', Array.isArray(res.data) ? res.data.length : 'not array');
     // Handle potential response wrappers
     if (Array.isArray(res.data)) {
       return res.data;
@@ -266,7 +271,7 @@ export async function getWalletEntries(): Promise<WalletEntryDTO[]> {
     console.warn('[getWalletEntries] Unexpected response format:', res.data);
     return [];
   } catch (error: any) {
-    console.error('[getWalletEntries] Error:', error);
+    console.error('[getWalletEntries] Error:', error?.response?.status, error?.response?.data || error.message);
     throw error;
   }
 }
