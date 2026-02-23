@@ -17,6 +17,7 @@ export const TopUpHistory = () => {
         setError(null);
         try {
             const data = await getWalletTransactions();
+            console.log(`🔍 [TopUpHistory] Total from API: ${data.length}, UserIds: ${JSON.stringify([...new Set(data.map(d => d.userId))])}`);
             // Backend already returns filtered data for the current user
             const topUps = data.filter(item =>
                 (item.transactionGroup === 'WALLET_TOPUP' || item.type === 'CREDIT') &&
