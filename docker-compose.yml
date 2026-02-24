@@ -244,7 +244,7 @@ services:
   # =============================================
   landing-page:
     build:
-      context: ./Landing-Page
+      context: ./LandingPage
       dockerfile: Dockerfile
     container_name: landing-page
     ports:
