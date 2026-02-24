@@ -1,8 +1,3 @@
-# ================================
-# BackEnd - Production Dockerfile
-# ================================
-
-# ---------- Build Stage ----------
 FROM maven:3.9-eclipse-temurin-17 AS build
 WORKDIR /app
 
@@ -18,8 +13,11 @@ RUN mvn clean package -DskipTests -B
 FROM eclipse-temurin:17-jre
 WORKDIR /app
 
+# Install wget for healthcheck (standard temurin doesn't have it by default)
+RUN apt-get update && apt-get install -y wget && rm -rf /var/lib/apt/lists/*
+
 # Create non-root user
-RUN addgroup -S appgroup && adduser -S appuser -G appgroup
+RUN groupadd -r appgroup && useradd -r -g appgroup -d /app -s /sbin/nologin appuser
 
 # Copy the built JAR
 COPY --from=build /app/target/RetailBillingSystem-1.0.jar app.jar
