@@ -99,6 +99,13 @@ services:
       - UDAAN_API_KEY=${BACKEND_UDAAN_API_KEY}
       - FEIGN_CONNECT_TIMEOUT=${BACKEND_FEIGN_CONNECT_TIMEOUT}
       - FEIGN_READ_TIMEOUT=${BACKEND_FEIGN_READ_TIMEOUT}
+
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:9090/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 90s
     depends_on:
       eureka-server:
         condition: service_healthy
@@ -234,7 +241,7 @@ services:
   # =============================================
   landing-page:
     build:
-      context: ./Landing-Page
+      context: ./LandingPage
       dockerfile: Dockerfile
     container_name: landing-page
     ports:

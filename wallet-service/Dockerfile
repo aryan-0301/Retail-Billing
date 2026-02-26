@@ -19,7 +19,8 @@ FROM eclipse-temurin:17-jre
 WORKDIR /app
 
 # Create non-root user
-RUN addgroup -S appgroup && adduser -S appuser -G appgroup
+#RUN addgroup -S appgroup && adduser -S appuser -G appgroup
+RUN groupadd -r appgroup && useradd -r -g appgroup appuser
 
 # Copy the built JAR
 COPY --from=build /app/target/wallet-service-0.0.1-SNAPSHOT.jar app.jar

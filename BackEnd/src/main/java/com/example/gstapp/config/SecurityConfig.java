@@ -27,11 +27,10 @@ public class SecurityConfig {
     private boolean sslEnabled;
 
     private static final String[] PUBLIC_URLS = {
+            "/",
             "/actuator/health",
             "/actuator/info",
             // Auth endpoints
-            "/actuator/health",
-            "/actuator/info",
             "/api/v1/auth/register",
             "/api/v1/auth/login",
             "/api/v1/auth/forgot-password",
@@ -94,6 +93,7 @@ public class SecurityConfig {
         http
                 .cors(org.springframework.security.config.Customizer.withDefaults())
                 .csrf().disable()
+                .requiresChannel(channel -> channel.anyRequest().requiresInsecure())
                 .httpBasic(org.springframework.security.config.Customizer.withDefaults()) // Enable HTTP Basic Auth for
                                                                                           // Admin Panel
                 .authorizeHttpRequests(auth -> auth
