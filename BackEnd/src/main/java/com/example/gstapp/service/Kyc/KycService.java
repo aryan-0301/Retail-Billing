@@ -273,6 +273,86 @@ public class KycService {
     /**
      * Final KYC Submission
      */
+//    public FinalKycSubmitResponse submitFinal(Long userId) {
+//        kyc kyc = kycRepo.findByUserId(userId)
+//                .orElseThrow(() -> new RuntimeException("KYC not found"));
+//
+//        if (!kyc.isAadhaarVerified() || !kyc.isBankVerified()) {
+//            throw new RuntimeException("Complete all verifications first");
+//        }
+//
+//        User user = userRepository.findById(userId)
+//                .orElseThrow(() -> new UsernameNotFoundException(USER_NOT_FOUND_GENERIC));
+//
+//        // Check if already completed
+//        if ("COMPLETED".equals(user.getUdaanRegistrationStatus())) {
+//            log.info("Udaan registration already completed for user: {}", userId);
+//
+//            // Just in case it wasn't marked verified locally
+//            if (!kyc.isVerified()) {
+//                kyc.setVerified(true);
+//                kyc.setVerificationStatus("VERIFIED");
+//                kyc.setVerifiedAt(LocalDateTime.now());
+//                kycRepo.save(kyc);
+//            }
+//
+//            return new FinalKycSubmitResponse(
+//                    kyc.getId(),
+//                    true,
+//                    "VERIFIED",
+//                    kyc.getVerifiedAt()
+//            );
+//        }
+//
+//        UdaanRegisterRequest registerRequest = UdaanRegisterRequest.builder()
+//                .name(user.getUsername())
+//                .email(user.getEmail())
+//                .projectCode("RETAIL")
+//                .externalUserId(String.valueOf(userId))
+//                .phone_number(user.getPhoneNumber())
+//                .build();
+//
+//        try {
+//            log.info("Initiating Udaan registration for user: {}", userId);
+//            UdaanRegisterResponse udaanResponse = udaanClient.register(apiKey, registerRequest);
+//
+//            if (udaanResponse.isSuccess()) {
+//                user.setUdaanUserId(udaanResponse.getData().getUserId());
+//                user.setUdaanRegistrationStatus("COMPLETED");
+//                userRepository.save(user);
+//
+//                // NOW mark KYC as fully verified
+//                kyc.setVerified(true);
+//                kyc.setVerificationStatus("VERIFIED");
+//                kyc.setVerifiedAt(LocalDateTime.now());
+//                kycRepo.save(kyc);
+//
+//                log.info("User Registered Successfully To Udaan and KYC marked VERIFIED");
+//            } else {
+//                user.setUdaanRegistrationStatus("FAILED");
+//                userRepository.save(user);
+//
+//                log.error("Udaan Registration failed: {}", udaanResponse.getMessage());
+//                // KYC remains NOT verified locally (verified=false)
+//            }
+//
+//        } catch (FeignException e) {
+//            log.error("Udaan registration API call failed: Status={}, Body={}",
+//                    e.status(), e.contentUTF8());
+//
+//            user.setUdaanRegistrationStatus("FAILED");
+//            userRepository.save(user);
+//        }
+//
+//        return new FinalKycSubmitResponse(
+//                kyc.getId(),
+//                kyc.isVerified(),
+//                kyc.isVerified() ? "VERIFIED" : "UDAAN_FAILED",
+//                kyc.getVerifiedAt()
+//        );
+//    }
+
+
     public FinalKycSubmitResponse submitFinal(Long userId) {
         kyc kyc = kycRepo.findByUserId(userId)
                 .orElseThrow(() -> new RuntimeException("KYC not found"));
@@ -281,77 +361,20 @@ public class KycService {
             throw new RuntimeException("Complete all verifications first");
         }
 
-        User user = userRepository.findById(userId)
-                .orElseThrow(() -> new UsernameNotFoundException(USER_NOT_FOUND_GENERIC));
+        kyc.setVerified(true);
+        kyc.setVerificationStatus("VERIFIED");
+        kyc.setVerifiedAt(LocalDateTime.now());
+        kycRepo.save(kyc);
 
-        // Check if already completed
-        if ("COMPLETED".equals(user.getUdaanRegistrationStatus())) {
-            log.info("Udaan registration already completed for user: {}", userId);
-            
-            // Just in case it wasn't marked verified locally
-            if (!kyc.isVerified()) {
-                kyc.setVerified(true);
-                kyc.setVerificationStatus("VERIFIED");
-                kyc.setVerifiedAt(LocalDateTime.now());
-                kycRepo.save(kyc);
-            }
-
-            return new FinalKycSubmitResponse(
-                    kyc.getId(),
-                    true,
-                    "VERIFIED",
-                    kyc.getVerifiedAt()
-            );
-        }
-
-        UdaanRegisterRequest registerRequest = UdaanRegisterRequest.builder()
-                .name(user.getUsername())
-                .email(user.getEmail())
-                .projectCode("RETAIL")
-                .externalUserId(String.valueOf(userId))
-                .phone_number(user.getPhoneNumber())
-                .build();
-
-        try {
-            log.info("Initiating Udaan registration for user: {}", userId);
-            UdaanRegisterResponse udaanResponse = udaanClient.register(apiKey, registerRequest);
-
-            if (udaanResponse.isSuccess()) {
-                user.setUdaanUserId(udaanResponse.getData().getUserId());
-                user.setUdaanRegistrationStatus("COMPLETED");
-                userRepository.save(user);
-
-                // NOW mark KYC as fully verified
-                kyc.setVerified(true);
-                kyc.setVerificationStatus("VERIFIED");
-                kyc.setVerifiedAt(LocalDateTime.now());
-                kycRepo.save(kyc);
-
-                log.info("User Registered Successfully To Udaan and KYC marked VERIFIED");
-            } else {
-                user.setUdaanRegistrationStatus("FAILED");
-                userRepository.save(user);
-                
-                log.error("Udaan Registration failed: {}", udaanResponse.getMessage());
-                // KYC remains NOT verified locally (verified=false)
-            }
-
-        } catch (FeignException e) {
-            log.error("Udaan registration API call failed: Status={}, Body={}",
-                    e.status(), e.contentUTF8());
-
-            user.setUdaanRegistrationStatus("FAILED");
-            userRepository.save(user);
-        }
+        log.info("KYC marked as VERIFIED for user: {}", userId);
 
         return new FinalKycSubmitResponse(
                 kyc.getId(),
-                kyc.isVerified(),
-                kyc.isVerified() ? "VERIFIED" : "UDAAN_FAILED",
+                true,
+                "VERIFIED",
                 kyc.getVerifiedAt()
         );
     }
-
 
     public UdaanBalanceResponse getEarningsByPhoneNumber(String udaanUserId) {
 
